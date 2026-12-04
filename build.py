@@ -9,7 +9,7 @@ Pakai:
 Susunan syarah:
   syarah/buku.json            -> pengantar buku (biografi asy-Syahrastani, kedudukan kitab, metode, cara baca) + peta seluruh kitab
   syarah/tokoh.json           -> {"kunci": {"ar": "…", "w": "w. 131 H", "ket": "…"}} untuk popup tokoh <b class="tkh" data-t="kunci">
-  syarah/07/bab.json          -> isian halaman pembuka bab: kn, id, intro, kartu, pohon, banding, ks, ls, hd, catatan
+  syarah/07/bab.json          -> isian halaman pembuka bab: kn, id, intro, kartu, pohon, banding, ks, hd, catatan
   syarah/07/07-003.json       -> isian satu halaman (PANDUAN §4)
 Jilid: jilid.json = [{"nama", "file", "dari", "sampai"}] (nomor bab).
 """
@@ -19,8 +19,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 P = lambda *a: os.path.join(ROOT, *a)
 
 UNIT_FIELDS = {'id', 'title', 'jn', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'catatan'}
-MAB_FIELDS = {'kn', 'id', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ls', 'hd', 'catatan'}
-HTML_FIELDS = {'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ls'}
+MAB_FIELDS = {'kn', 'id', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'hd', 'catatan'}
+HTML_FIELDS = {'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'pohon', 'banding', 'ks'}
 JENIS = {'firqah', 'tokoh', 'masalah', 'munazharah', 'bayan'}
 VOID = {'br', 'img', 'hr', 'rect', 'path', 'circle', 'line', 'ellipse', 'polygon', 'polyline', 'use', 'stop'}
 FN = re.compile(r'<sup class="fn">(\d+)</sup>')
@@ -70,7 +70,7 @@ def merge(J, MB, U):
                 if S.get('kn') != kn: errors.append('%02d/bab.json: "kn" harus %d' % (kn, kn))
                 for f in S:
                     if f not in MAB_FIELDS: errors.append('%02d/bab.json: isian tidak dikenal "%s"' % (kn, f))
-                for f in ('intro', 'kartu', 'pohon', 'banding', 'ks', 'ls'):
+                for f in ('intro', 'kartu', 'pohon', 'banding', 'ks'):
                     if S.get(f):
                         e = tag_balance(S[f])
                         if e: errors.append('%02d/bab.json %s: %s' % (kn, f, '; '.join(e)))

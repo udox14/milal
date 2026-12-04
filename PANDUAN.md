@@ -112,7 +112,6 @@ Pemecahan halaman hanya untuk kenyamanan baca. **Setiap halaman wajib memuat sem
   "pohon": "<figure class=\"viz\"><p class=\"vt\">…</p><svg data-bentuk=\"pohon\" …>…</svg><figcaption>…</figcaption></figure>",
   "banding": "<p>…sepakat/berbeda/menambah dibanding Maqalat, al-Farq, al-Fishal…</p><figure class=\"dalil\">…</figure>",
   "ks": "<ol class=\"ksl\"><li>…</li></ol>",
-  "ls": "<ol class=\"ls\"><li><p>…soal…</p><details><summary>Kunci</summary><p>…</p></details></li></ol>",
   "hd": {"0": "1. Washiliyah", "1": "2. Hudzailiyah"},
   "catatan": ""
 }
@@ -121,7 +120,7 @@ Pemecahan halaman hanya untuk kenyamanan baca. **Setiap halaman wajib memuat sem
 - `kartu`: **wajib** untuk bab berjenis bukan `bayan` (lihat `ambil.py N`, "jenis bab"). Baris `<dt>` minimal: **Tokoh, Masa, Wilayah, Status kini** (boleh tambah Induk, Julukan, Kitab rujukan, dll.).
 - `pohon`: satu visual cabang-cabang bab (bentuk `pohon` / `sungai` / `radial` / `simpul` / `timeline` / `peta` / `kosmos`).
 - `banding` ≥ 800 huruf dengan minimal 1 kutipan dari **tiap** kitab pembanding yang dipetakan untuk bab itu (lihat `ambil.py N --banding`). Bab tanpa padanan boleh mengosongkannya.
-- `ks`: 4–8 butir. `ls`: minimal 5 soal (campuran pilihan ganda, isian singkat, uraian), masing-masing dengan `<details><summary>Kunci</summary>…</details>`.
+- `ks`: 4–8 butir kesimpulan. **Tanpa latihan soal** (keputusan Udox: al-Milal bukan bahan ujian; yang bukan dari kitab dibatasi pada alat bantu memahami).
 - `hd`: terjemah **semua** judul di bab (indeks dari `ambil.py N`).
 
 ### `syarah/buku.json` (sekali)
@@ -312,7 +311,7 @@ Isi yang diharapkan (pilih yang relevan, minimal 400 huruf):
 1. Sumber matan: edisi 'Abdul 'Aziz al-Wakil (Mu'assasat al-Halabi, 3 jilid) dari korpus OpenITI (`0548Shahrastani.MilalWaNihal.Shamela0011812-ara1`), dipilih karena berharakat tanda baca dan bersub-judul. Nomor rujukan catatan kaki muhaqqiq dibuang.
 2. Halaman: satu firqah/tokoh/masalah per halaman; yang panjang dipecah di batas alami, yang pendek digabung dengan saudaranya (±2.200 huruf, maks ±3.600) → **238 halaman** dalam **34 bab**.
 3. **Setiap halaman lengkap**: matan + terjemah, ringkasan, kosakata, penjelasan + ≥ 1 SVG, peta posisi, tanggapan Ahlussunnah + dalil, catatan tahqiq, pelajaran, miskonsepsi. Kualitas tidak boleh dikurangi karena pemecahan.
-4. Halaman pembuka bab: pengantar + peta isi, kartu identitas (bab firqah/tokoh), pohon cabang, perbandingan dengan kitab pembanding, kesimpulan, latihan soal.
+4. Halaman pembuka bab: pengantar + peta isi, kartu identitas (bab firqah/tokoh), pohon cabang, perbandingan dengan kitab pembanding, kesimpulan. Tanpa latihan soal.
 5. Harakat Opsi B (sebagian), seperti seri sebelumnya.
 6. Jenis: firqah / tokoh / masalah / munazharah / bayan. Tanpa tier A/B/C.
 7. Pembanding yang boleh dikutip Arab: Maqalat al-Islamiyyin, al-Farq bayna al-Firaq, al-Fishal.

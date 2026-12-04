@@ -1,7 +1,7 @@
 # PROGRES Syarah *al-Milal wan-Nihal*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-05 06:50 WIB_
+_Diperbarui build.py, 2026-12-05 06:56 WIB_
 
 - Halaman berterjemah: **1 / 238** · bersyarah: **1**
 - Takhrij riwayat tercatat: 1 · bab.json selesai: B02
@@ -15,7 +15,7 @@ _Diperbarui build.py, 2026-12-05 06:50 WIB_
    - Pembanding: Maqalat al-Islamiyyin (ed. Ritter), al-Farq bayna al-Firaq, al-Fishal (OpenITI). Peta padanan per bab di `sumber/banding-peta.json`.
    - Alat: `ambil.py`, `cari.py` (termasuk `cari.py milal` untuk rujuk silang), `cek_mutu.py` (AMBANG **DRAF v0.1**), `build.py`, template + tema Zamrud Tinta + Kunyit, 3 jilid.
 2. **SAMPEL SELESAI (2026-12-05):** `syarah/02/bab.json` (Mu'tazilah) + `syarah/02/02-002.json` (Washiliyah) lulus `cek_mutu.py 2` → 0; build Jilid 1 OK. Ini **acuan emas** untuk semua halaman berikutnya: tiru struktur, kedalaman, nada, dan cara memakai kitab pembanding. Koreksi sumber pertama dicatat di `sumber/koreksi.json` (Abul Husain al-Bashri, باقة بقل, dll.).
-3. ~~Berikutnya: SAMPEL~~ → `syarah/buku.json` boleh menyusul; sampel = `syarah/02/bab.json` (Mu'tazilah: intro, kartu, pohon, banding, ks, ls, hd) + `syarah/02/02-002.json` (**Washiliyah**, L=4.101, `!kr`). Lulus `cek_mutu.py 2` dan `cek_mutu.py 02-002` → 0, build, lalu minta persetujuan Udox. Setelah disetujui: kunci PANDUAN v1.0 dan AMBANG.
+3. ~~Berikutnya: SAMPEL~~ → `syarah/buku.json` boleh menyusul; sampel = `syarah/02/bab.json` (Mu'tazilah: intro, kartu, pohon, banding, ks, hd) + `syarah/02/02-002.json` (**Washiliyah**, L=4.101, `!kr`). Lulus `cek_mutu.py 2` dan `cek_mutu.py 02-002` → 0, build, lalu minta persetujuan Udox. Setelah disetujui: kunci PANDUAN v1.0 dan AMBANG.
 
 ## Rencana urutan pengerjaan
 Bab 2–8 (firqah Islam, Jilid 1) → Bab 0–1 (muqaddimah) → Bab 9–18 (Ahlul Kitab, Majusi, Shabi'ah) → Bab 19–25 (filsuf) → Bab 26–33 (Arab, India). Bisa diubah Udox.

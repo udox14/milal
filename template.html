@@ -88,7 +88,7 @@
 
 <script>
 /* BAGIAN: pengelompokan bab (Muqaddimah, Bagian I, Bagian II). BAB: bab dalam file ini.
-   Bab: kn, bg, jb, ar, id, heads[{i,lv,ar,id,u}], intro, kartu, pohon, banding, ks, ls, u[].
+   Bab: kn, bg, jb, ar, id, heads[{i,lv,ar,id,u}], intro, kartu, pohon, banding, ks, u[].
    Halaman: id ("02-002"), hp, pg, mt (matan), jn, tar.
    Syarah (bertahap): title, tr, rk, mf+mfn, ex, pp (peta posisi), ah (tanggapan Ahlussunnah), tk (takhrij [{r,s,d}]), kr (catatan tahqiq), is, nt.
    BUKU: pengantar + peta. TOKOH: {kunci:{ar,w,ket}} untuk <b class="tkh" data-t>. */
@@ -258,7 +258,7 @@ function render(i,push){
         (by.x||[]).forEach(u=>s+=li(u));
         k.heads.forEach(hd=>{const us=by[hd.i]||[];const first=us[0]||(hd.u&&k.u.find(u=>u.id===hd.u))||k.u.find(u=>u.hp!=null&&u.hp>hd.i);const key=first?first.id:'k'+k.kn;const sub=hd.id||(us.length===1&&us[0].title?us[0].title:'');s+=`<li class="lv${hd.lv}"><a href="#${key}" data-key="${key}"><span class="htxt"><span class="tar" lang="ar">${esc(hd.ar)}</span>${sub?`<span class="tid">${esc(sub)}</span>`:''}</span>${us.length>1?`<span class="cnt">${us.length}</span>`:''}</a></li>`;});
         return s;})()+`</ul></section>`+
-      pr('p-ex','Perbandingan dengan Kitab Firaq Lain',k.banding)+pr('p-ex p-ks','Kesimpulan Bab',k.ks)+pr('p-ex','Latihan Soal',k.ls)+`</article>`;
+      pr('p-ex','Perbandingan dengan Kitab Firaq Lain',k.banding)+pr('p-ex p-ks','Kesimpulan Bab',k.ks)+`</article>`;
     crumb=`<b>${esc(k.id)}</b>`;
   }else{
     const u=k.u[x.u],P=headPath(k,u.hp);
@@ -316,7 +316,7 @@ const IDX=[];
 UNITS.forEach((x,i)=>{
   const k=KITAB[x.k];
   if(x.t==='b')IDX.push([i,strip(BUKU.pengantar)]);
-  else if(x.t==='k')IDX.push([i,k.id+' '+k.ar+' '+['intro','kartu','ks','banding','ls'].map(f=>strip(k[f])).join(' ')+' '+k.heads.map(h=>h.ar+' '+(h.id||'')).join(' ')]);
+  else if(x.t==='k')IDX.push([i,k.id+' '+k.ar+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+k.heads.map(h=>h.ar+' '+(h.id||'')).join(' ')]);
   else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>n.h),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['tr','rk','mf','ex','pp','ah','kr','is','nt'].map(f=>strip(u[f]))].join(' ')]);}
 });
 const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);

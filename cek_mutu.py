@@ -58,7 +58,7 @@ JARGON = re.compile(r'\b(epistemolog\w*|ontolog\w*|eksistensial\w*|pedagogi\w*|r
                     r'diskursus|paradigma\w*|konstruk\w*|thought experiment|kooptasi|narasi besar|wacana kritis|heresiograf\w*|doksograf\w*)\b', re.I)
 CODE_RX = re.compile(r'\b\d{2}-\d{3}\b|\bunit\b|\bhalaman\b', re.I)
 EJAAN = [(re.compile(r'\btobat\b', re.I), 'taubat'), (re.compile(r'\bAl-?Quran\b|\bAlquran\b|\bal-Quran\b'), "Al-Qur'an")]
-READER_FIELDS = ('title', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'banding', 'ks', 'ls')
+READER_FIELDS = ('title', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'banding', 'ks')
 PP_HDR = '<div class="tbl pp"><table><tr><th>Masalah</th><th>Pendapat yang dibahas</th><th>Ahlussunnah</th><th>Keterangan</th></tr>'
 KARTU_DT = ('Tokoh', 'Masa', 'Wilayah', 'Status kini')
 
@@ -439,8 +439,8 @@ def check_bab(kn, lengkap):
     def bad(code, msg=''): iss.append('[%s] %02d/bab.json%s' % (code, kn, (': ' + msg) if msg else ''))
     if S.get('kn') != kn: bad('KN')
     for k in S:
-        if k not in ('kn', 'id', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ls', 'hd', 'catatan'): bad('FIELD', 'isian tidak dikenal "%s"' % k)
-    gaya('bab', {k: S.get(k) for k in ('intro', 'kartu', 'banding', 'ks', 'ls')}, bad)
+        if k not in ('kn', 'id', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'hd', 'catatan'): bad('FIELD', 'isian tidak dikenal "%s"' % k)
+    gaya('bab', {k: S.get(k) for k in ('intro', 'kartu', 'banding', 'ks')}, bad)
     if not S.get('id') or len(S['id']) < 4: bad('ID', 'judul Indonesia bab')
     intro = S.get('intro', '')
     pm = re.search(r'<div class="peta">(.*?)</div>\s*$', intro, re.S)
@@ -464,14 +464,10 @@ def check_bab(kn, lengkap):
             if not re.search(r'<cite>[^<]*%s' % alat.BANDING[key]['cite'].pattern, bd): bad('BANDING %s' % key.upper(), 'minimal 1 kutipan %s' % alat.BANDING[key]['nama'])
     ks = S.get('ks', '')
     if not ks.startswith('<ol class="ksl">') or not (4 <= ks.count('<li') <= 8): bad('KS', 'ks = <ol class="ksl"> 4–8 butir')
-    ls = S.get('ls', '')
-    n = ls.count('<li')
-    if not ls.startswith('<ol class="ls">') or n < 5: bad('LATIHAN', 'ls = <ol class="ls"> minimal 5 soal (ada %d)' % n)
-    if n and ls.count('<details') < n: bad('LATIHAN KUNCI', 'tiap soal wajib <details><summary>Kunci</summary>…</details>')
     hd = S.get('hd') or {}
     miss = [str(h['i']) for h in m['heads'] if str(h['i']) not in hd]
     if miss: bad('HD MISSING', 'terjemah judul belum ada untuk indeks %s' % ','.join(miss[:20]))
-    for fk in ('intro', 'kartu', 'pohon', 'banding', 'ks', 'ls'):
+    for fk in ('intro', 'kartu', 'pohon', 'banding', 'ks'):
         h = S.get(fk, '')
         tb = tag_balance(h)
         if tb: bad('HTML ERR', '%s %s' % (fk, tb[:4]))
