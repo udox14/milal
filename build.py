@@ -124,7 +124,7 @@ def slim(m):
 def render(J, sub, BK, TK, title):
     tpl = open(P('template.html'), encoding='utf-8').read()
     style = open(P('style.css'), encoding='utf-8').read()
-    used = set(re.findall(r'data-t="([^"]+)"', js(sub) + js(BK)))
+    used = set(re.findall(r'data-t=\\?"([^"\\]+)', js(sub) + js(BK)))
     out = (tpl.replace('{{STYLE}}', style).replace('{{BAGIAN}}', js(J['BAGIAN'])).replace('{{BAB}}', js([slim(m) for m in sub]))
            .replace('{{BUKU}}', js(BK)).replace('{{TOKOH}}', js({k: v for k, v in TK.items() if k in used})))
     out = out.replace("<title>al-Milal wan-Nihal</title>", "<title>al-Milal wan-Nihal · %s</title>" % title, 1)
