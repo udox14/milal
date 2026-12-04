@@ -99,8 +99,8 @@ Pemecahan halaman hanya untuk kenyamanan baca. **Setiap halaman wajib memuat sem
 | `pp` | Peta Posisi | tabel 4 kolom persis (§6): tiap masalah yang dibahas di halaman ini, pendapat yang dibahas, posisi Ahlussunnah, keterangan (firqah lain yang sepakat/berbeda, catatan). |
 | `ah` | Tanggapan Ahlussunnah | posisi Asy'ari–Maturidi atas pendapat di halaman ini **dengan dalil**: ayat (`<span class="ay">`), kutipan pembanding (`figure.dalil`), atau `<div class="hujjah">` untuk dalil akal. Adil, santun, tanpa polemik. |
 | `kr` | Catatan Tahqiq | wajib di setiap halaman (§11): nisbah, sumber, kekeliruan, perkembangan sesudahnya. |
-| `is` | Pelajaran dan Pengajaran | faedah, dan **cara mengajarkannya** (analogi, contoh kelas, kekeliruan siswa yang lazim). `.cards` / `.kasus`. |
-| `nt` | Miskonsepsi | `<section class="nb nb-k">` berisi `.kr` (Keliru / Yang benar) |
+| `is` | Pelajaran dan Pengajaran | faedah (`.cards`) dan **analogi untuk mengajarkannya** (`<div class="kasus"><b>Analogi untuk mengajarkan</b>…</div>`). **Kekeliruan yang lazim tidak ditaruh di sini**, tetapi di `nt`. |
+| `nt` | Miskonsepsi | `<section class="nb nb-k">` berisi `.kr` (Keliru / Yang benar): **semua** kekeliruan yang lazim, termasuk salah paham siswa/pembaca. |
 
 ### `syarah/NN/bab.json` (halaman pembuka bab)
 ```json

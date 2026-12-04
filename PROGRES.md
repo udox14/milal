@@ -1,7 +1,7 @@
 # PROGRES Syarah *al-Milal wan-Nihal*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-05 06:56 WIB_
+_Diperbarui build.py, 2026-12-05 06:59 WIB_
 
 - Halaman berterjemah: **1 / 238** · bersyarah: **1**
 - Takhrij riwayat tercatat: 1 · bab.json selesai: B02

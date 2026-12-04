@@ -400,6 +400,8 @@ def check_unit(uid, S):
     need_is = max(A['is_min'], int(A['is_r'] * L))
     if is_ and alat.text_len(is_) < need_is: bad('IS SHORT', '%d < %d' % (alat.text_len(is_), need_is))
     if is_ and jn == 'bayan' and 'class="cards"' not in is_: bad('IS CARDS', 'jenis bayan wajib .cards')
+    if re.search(r'(?i)(kekeliruan|kesalahan) (siswa|pembaca|yang (lazim|sering|umum))|salah paham', re.sub(r'<[^>]+>', ' ', is_)):
+        bad('IS KELIRU', 'kekeliruan yang lazim dipindah ke miskonsepsi (nt), bukan di pelajaran (is)')
     # miskonsepsi
     nt = S.get('nt', '')
     if 'class="nb nb-k"' not in nt or nt.count('class="kr"') < A['kr_nt']:
