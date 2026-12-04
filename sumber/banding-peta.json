@@ -1,0 +1,20 @@
+{
+ "_ket": "Peta bab al-Milal -> rentang baris (0-based, [dari, sampai)) di kitab pembanding. Disusun 2026-12-05 dari judul & pencarian kata kunci; boleh diperhalus.",
+ "00": {"farq": [[39, 312, "Bab 1-2: hadits iftiraq umat dan pembagian firqah secara global"]]},
+ "01": {"farq": [[115, 322, "Bab 2: firqah umat secara global dan siapa yang tidak termasuk"]]},
+ "02": {"maqalat": [[2257, 2472, "Maqalat al-Mu'tazilah (tauhid dll.)"]], "farq": [[1450, 2994, "Fasal 3: Qadariyah Mu'tazilah"]], "fisal": [[22070, 22432, "Syana'i' al-Mu'tazilah"]]},
+ "03": {"maqalat": [[4129, 4238, "Jahmiyah, Dhirariyah, Husainiyah (Najjar), Bakriyah"]], "farq": [[3077, 3184, "Fasal 5-6: Najjariyah, Jahmiyah, Bakriyah, Dhirariyah"]]},
+ "04": {"maqalat": [[4255, 4405, "Qaul Ashhabul Hadits wa Ahlus Sunnah; Kullabiyah"], [3054, 4130, "Ikhtilaf fit-tajsim"]], "farq": [[3183, 3450, "Fasal 7-8: Karramiyah, Musyabbihah"], [4754, 5430, "Ushul yang disepakati Ahlus Sunnah"]]},
+ "05": {"maqalat": [[1258, 1906, "Maqalat al-Khawarij"]], "farq": [[836, 1451, "Fasal 2: firqah Khawarij"]], "fisal": [[21973, 22071, "Syana'i' al-Khawarij"]]},
+ "06": {"maqalat": [[1905, 2258, "Ikhtilaf al-Murji'ah"]], "farq": [[2993, 3078, "Fasal 4: Murji'ah"]], "fisal": [[22431, 23078, "Syana'i' al-Murji'ah"]]},
+ "07": {"maqalat": [[113, 1259, "Maqalat asy-Syi'ah"]], "farq": [[322, 837, "Fasal 1: firqah Rafidhah"], [3449, 4401, "Bab 4: ghulat, hululiyah, Bathiniyah"]], "fisal": [[21695, 21974, "Syana'i' asy-Syi'ah"]]},
+ "10": {"fisal": [[2456, 5687, "al-Kalam 'ala al-Yahud dan kritik Taurat"]]},
+ "11": {"fisal": [[1190, 1638, "al-Kalam 'ala an-Nashara"], [5686, 7787, "Kritik Injil"]]},
+ "13": {"fisal": [[833, 1191, "Yang mengatakan pencipta alam lebih dari satu (Majusi, dualis)"]]},
+ "14": {"fisal": [[833, 1191, "Yang mengatakan pencipta alam lebih dari satu (Majusi, Manawiyah, Daishaniyah)"]]},
+ "19": {"fisal": [[39, 834, "Bantahan atas yang berpendapat alam azali (dahriyah, filsuf)"]]},
+ "22": {"fisal": [[39, 834, "Bantahan atas yang berpendapat alam azali"]]},
+ "24": {"fisal": [[39, 834, "Bantahan atas yang berpendapat alam azali"]]},
+ "27": {"fisal": [[39, 834, "Bantahan atas yang mengingkari pencipta"], [1722, 1958, "Yang mengingkari kenabian"]]},
+ "29": {"fisal": [[1722, 1958, "al-Barahimah yang mengingkari kenabian"], [2254, 2354, "Tanasukh"]]}
+}
