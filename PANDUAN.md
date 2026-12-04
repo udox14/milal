@@ -63,7 +63,7 @@ Target per chat: kira-kira 3–5 halaman (rata-rata ±2.700 huruf matan). Akhir 
 ## 4. Format file
 
 ### Prinsip: setiap halaman lengkap
-Pemecahan halaman hanya untuk kenyamanan baca. **Setiap halaman wajib memuat semua komponen** di bawah ini, dengan kedalaman penuh. Kalau satu firqah dipecah jadi lima halaman, penjelasannya juga lima kali lipat, bukan isi yang sama disebar ke lima halaman. Setiap halaman harus bisa dibaca sendiri: hal penting yang sudah dijelaskan di halaman lain diringkas ulang secukupnya dengan rujuk silang ("lihat bahasan Washiliyah"), bukan "lihat halaman sebelumnya". Isi kitab tidak boleh dikurangi sedikit pun; yang boleh hanya menambah.
+Pemecahan halaman hanya untuk kenyamanan baca. **Setiap halaman wajib memuat semua komponen** di bawah ini, dengan kedalaman penuh. Kalau satu firqah dipecah jadi lima halaman, penjelasannya juga lima kali lipat, bukan isi yang sama disebar ke lima halaman. Setiap halaman harus bisa dibaca sendiri: hal penting yang sudah dijelaskan di halaman lain diringkas ulang secukupnya dengan rujuk silang ("lihat bahasan Washiliyah"), bukan "lihat halaman sebelumnya". (Kata "halaman" hanya dipakai di dokumen kerja ini; di teks pembaca selalu "bahasan"/"uraian", §8.) Isi kitab tidak boleh dikurangi sedikit pun; yang boleh hanya menambah.
 
 ### `syarah/NN/NN-UUU.json`
 ```json
@@ -213,7 +213,7 @@ Untuk halaman yang bukan firqah (muqaddimah, filsafat, tradisi Arab), kolom kedu
 
 - Bahasa Indonesia baku yang **natural, hangat, mengalir**, seperti guru yang menerangkan di kelas. Bukan terjemahan kaku, bukan makalah jurnal.
 - **Dilarang jargon akademis Barat** (*epistemologis, ontologis, eksistensial, pedagogis, retoris, dialektis, hermeneutik, diskursus, paradigma, konstruksi, heresiografi, doksografi*, dll.; `cek_mutu` memeriksanya). Istilah Arab dipakai dengan arti sederhananya langsung.
-- **Dilarang menyebut kata "unit" maupun kode internal (`02-002`)** di teks pembaca. Pakai **"bahasan"**, **"halaman"**, **"bagian"**, atau nama firqahnya.
+- **Dilarang menyebut kata "unit", "halaman", maupun kode internal (`02-002`)** di teks pembaca (keputusan Udox: pembaca tidak perlu tahu bahwa teks dipecah per halaman). Pakai **"bahasan"**, **"pembahasan"**, **"uraian"**, **"bagian"**, atau nama firqah/tokohnya ("uraian Washiliyah ini", "bahasan Nazhzhamiyah nanti"). `cek_mutu` memeriksanya.
 - Ejaan baku: **Al-Qur'an**, **taubat**, *Ahlussunnah wal Jama'ah*, *Mu'tazilah*, *Khawarij*, *Syiah*, *Murji'ah*, *Jabriyah*, *Shifatiyah*, *Asy'ariyah*, *Karramiyah*, *Musyabbihah*, *Isma'iliyah*, *Imamiyah*, *Zaidiyah*, *Ibadhiyah*, *Majusi*, *Shabi'ah*, *Barahimah*. Istilah baru dicatat di `PROGRES.md`.
 - Transliterasi miring `<em>`: *'ain* = ', *hamzah* = ', *al-* bersambung (*asy-Syahrastani*, *an-Nazhzham*), tanpa titik/garis diakritik. Nama lazim pakai ejaan Indonesia.
 - Arab di prosa: `<span lang="ar">…</span>`. Lafaz yang dibahas: `<span class="ai" lang="ar">`.

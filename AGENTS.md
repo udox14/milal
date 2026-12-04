@@ -34,7 +34,7 @@ Aturan ini melengkapi `PANDUAN.md` dan `PROGRES.md` (ketiganya wajib dibaca di a
 - Hanya kelas resmi `sv-*`, tanpa `#hex`, tanpa teks keluar bentuk atau saling tumpuk.
 
 ## 7. Gaya bahasa dan format
-- Ramah pembaca umum, guru, dan siswa: hangat, natural, **tanpa jargon akademis Barat**, **tanpa kata "unit" maupun kode internal** di teks pembaca.
+- Ramah pembaca umum, guru, dan siswa: hangat, natural, **tanpa jargon akademis Barat**, **tanpa kata "unit", "halaman", maupun kode internal** di teks pembaca; pakai "bahasan", "pembahasan", "uraian", atau nama firqahnya.
 - Ejaan: **Al-Qur'an**, **taubat**, nama firqah sesuai daftar istilah baku di `PROGRES.md`. Transliterasi gaya seri (PANDUAN §8).
 - Kosakata `mf`: persis `<table><tr><th>Lafaz</th><th>Arti</th><th>Keterangan</th></tr>…`, **tanpa** `<thead>`/`<tbody>`; `mfn` = jumlah baris data.
 - Peta posisi `pp`: header persis PANDUAN §6.

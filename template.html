@@ -137,7 +137,7 @@ function uItem(u){
 let th=(BUKU&&BUKU.pengantar)?`<div class="kit"><div class="kit-h"><a href="#pengantar" data-key="pengantar"><span class="kid">Pengantar Buku</span><span class="kn">asy-Syahrastani dan kitabnya</span></a></div></div>`:'',lastRb=-1;
 KITAB.forEach((k,ki)=>{
   if(k.bg!==lastRb){const r=BAGIAN[k.bg];th+=`<div class="rubu-h"><span>${esc(r.id)}</span><span class="ar" lang="ar">${esc(r.ar)}</span></div>`;lastRb=k.bg;}
-  th+=`<div class="kit" id="kit${ki}"><div class="kit-h"><a href="#k${k.kn}" data-key="k${k.kn}"><span class="kar" lang="ar">${esc(k.ar)}</span><span class="kid">${esc(k.id)}</span><span class="kn">${k.u.length} halaman</span></a><button class="ktog" aria-label="Buka-tutup ${esc(k.id)}" data-kit="${ki}">${chev}</button></div><div class="kit-b" data-k="${ki}"></div></div>`;
+  th+=`<div class="kit" id="kit${ki}"><div class="kit-h"><a href="#k${k.kn}" data-key="k${k.kn}"><span class="kar" lang="ar">${esc(k.ar)}</span><span class="kid">${esc(k.id)}</span><span class="kn">${k.u.length} bahasan</span></a><button class="ktog" aria-label="Buka-tutup ${esc(k.id)}" data-kit="${ki}">${chev}</button></div><div class="kit-b" data-k="${ki}"></div></div>`;
 });
 toc.insertAdjacentHTML('beforeend',th);
 const built={};
@@ -151,7 +151,7 @@ function buildKit(ki){
       const u=by.x[0];
       h+=`<div class="kgroup" id="kg${ki}-x"><div class="khead"><a href="#${u.id}" data-key="${u.id}" data-own="1">${u.title?`<span class="kid">${esc(u.title)}</span>`:`<span class="kar" lang="ar">${esc(u.tar)}</span>`}<span class="kn"><span class="pd${hasSyarah(u)?' ok':''}" title="${hasSyarah(u)?'Syarah tersedia':'Syarah menyusul'}"></span>${esc(u.id.slice(3))}</span></a></div></div>`;
     }else{
-      h+=`<div class="kgroup open" id="kg${ki}-x"><div class="khead"><a href="#${by.x[0].id}" data-key="${by.x[0].id}"><span class="kid">Pembuka</span><span class="kn">${by.x.length} halaman</span></a><button class="ktog" data-g="${ki}-x">${chev}</button></div><ul class="slist">${by.x.map(uItem).join('')}</ul></div>`;
+      h+=`<div class="kgroup open" id="kg${ki}-x"><div class="khead"><a href="#${by.x[0].id}" data-key="${by.x[0].id}"><span class="kid">Pembuka</span><span class="kn">${by.x.length} bahasan</span></a><button class="ktog" data-g="${ki}-x">${chev}</button></div><ul class="slist">${by.x.map(uItem).join('')}</ul></div>`;
     }
   }
   k.heads.forEach(hd=>{
@@ -162,7 +162,7 @@ function buildKit(ki){
       return;
     }
     const first=us[0]||(hd.u&&k.u.find(u=>u.id===hd.u))||k.u.find(u=>u.hp!=null&&u.hp>hd.i);
-    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length>1?us.length+' halaman':''}</span></a>${us.length>1?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length>1?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
+    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length>1?us.length+' bahasan':''}</span></a>${us.length>1?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length>1?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
   });
   box.innerHTML=h;
 }
@@ -277,7 +277,7 @@ function render(i,push){
       pr('p-kr','Catatan Tahqiq',u.kr)+
       pr('p-ex p-is','Pelajaran dan Pengajaran',u.is)+
       (u.nt?part('p-nt','Miskonsepsi dan Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
-      (!hasSyarah(u)?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Halaman ini baru memuat matan.</div></div>`:'')+
+      (!hasSyarah(u)?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Bahasan ini baru memuat matan.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
     crumb=`<b>${esc(k.id)}</b> · ${esc(unitName(x))}`;
   }
@@ -327,7 +327,7 @@ function search(v){
   if(q.length<2){toc.classList.remove('searching');hitsEl.innerHTML='';return;}
   toc.classList.add('searching');
   let top='';
-  if(/^\d{2}-\d{3}$/.test(q)&&KEYIDX[q]!=null){top=`<a class="hit" href="#${q}" data-key="${q}"><b>Halaman ${q}</b><small>${esc(unitName(UNITS[KEYIDX[q]]))}</small></a>`;}
+  if(/^\d{2}-\d{3}$/.test(q)&&KEYIDX[q]!=null){top=`<a class="hit" href="#${q}" data-key="${q}"><b>Bahasan ${q}</b><small>${esc(unitName(UNITS[KEYIDX[q]]))}</small></a>`;}
   const out=[];
   for(const [ui,txt,n] of IDXN){
     const p=n.indexOf(q);if(p<0)continue;
@@ -338,7 +338,7 @@ function search(v){
     out.push({c,html:`<a class="hit" href="#${x.key}" data-key="${x.key}"><b>${esc(unitName(x))}${x.t==='u'?' · '+esc(x.key):''}</b><small${AR.test(v)?' class="ar" lang="ar"':''}>${snip}</small></a>`});
   }
   out.sort((a,b)=>b.c-a.c);
-  hitsEl.innerHTML=top+`<div class="hits-n">${out.length?out.length+' halaman memuat kata ini'+(out.length>100?' (100 teratas)':''):(top?'':'Tidak ditemukan. Ketik tanpa harakat, misalnya "المعتزلة".')}</div>`+out.slice(0,100).map(o=>o.html).join('');
+  hitsEl.innerHTML=top+`<div class="hits-n">${out.length?out.length+' bahasan memuat kata ini'+(out.length>100?' (100 teratas)':''):(top?'':'Tidak ditemukan. Ketik tanpa harakat, misalnya "المعتزلة".')}</div>`+out.slice(0,100).map(o=>o.html).join('');
 }
 hitsEl.addEventListener('click',e=>{const a=e.target.closest('a[data-key]');if(a){e.preventDefault();go(KEYIDX[a.dataset.key]);closeNav();}});
 

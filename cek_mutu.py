@@ -56,9 +56,9 @@ POHON_BAB = {'pohon', 'sungai', 'radial', 'simpul', 'timeline', 'peta', 'kosmos'
 ALUR_MAX, SATU_MAX = 0.20, 0.35
 JARGON = re.compile(r'\b(epistemolog\w*|ontolog\w*|eksistensial\w*|pedagogi\w*|retori(s|ka)\w*|dialekti\w*|hermeneuti\w*|'
                     r'diskursus|paradigma\w*|konstruk\w*|thought experiment|kooptasi|narasi besar|wacana kritis|heresiograf\w*|doksograf\w*)\b', re.I)
-CODE_RX = re.compile(r'\b\d{2}-\d{3}\b|\bunit\b', re.I)
+CODE_RX = re.compile(r'\b\d{2}-\d{3}\b|\bunit\b|\bhalaman\b', re.I)
 EJAAN = [(re.compile(r'\btobat\b', re.I), 'taubat'), (re.compile(r'\bAl-?Quran\b|\bAlquran\b|\bal-Quran\b'), "Al-Qur'an")]
-READER_FIELDS = ('title', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt')
+READER_FIELDS = ('title', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'banding', 'ks', 'ls')
 PP_HDR = '<div class="tbl pp"><table><tr><th>Masalah</th><th>Pendapat yang dibahas</th><th>Ahlussunnah</th><th>Keterangan</th></tr>'
 KARTU_DT = ('Tokoh', 'Masa', 'Wilayah', 'Status kini')
 
@@ -230,7 +230,7 @@ def gaya(uid, S, bad):
         j = JARGON.search(t)
         if j: bad('JARGON', '%s: "%s" — pakai bahasa sehari-hari' % (f, j.group(0)))
         c = CODE_RX.search(t)
-        if c: bad('KODE INTERNAL', '%s: "%s" — sebut "bahasan"/"bagian"' % (f, c.group(0)))
+        if c: bad('KODE INTERNAL', '%s: "%s" — jangan sebut kode/"unit"/"halaman"; pakai "bahasan", "pembahasan", "uraian", atau nama firqahnya' % (f, c.group(0)))
         for rx, ok in EJAAN[:2]:
             e = rx.search(t)
             if e: bad('EJAAN', '%s: "%s" -> %s' % (f, e.group(0), ok))
@@ -440,6 +440,7 @@ def check_bab(kn, lengkap):
     if S.get('kn') != kn: bad('KN')
     for k in S:
         if k not in ('kn', 'id', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ls', 'hd', 'catatan'): bad('FIELD', 'isian tidak dikenal "%s"' % k)
+    gaya('bab', {k: S.get(k) for k in ('intro', 'kartu', 'banding', 'ks', 'ls')}, bad)
     if not S.get('id') or len(S['id']) < 4: bad('ID', 'judul Indonesia bab')
     intro = S.get('intro', '')
     pm = re.search(r'<div class="peta">(.*?)</div>\s*$', intro, re.S)
