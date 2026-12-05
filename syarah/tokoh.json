@@ -1,28 +1,1577 @@
 {
- "asy-Syahrastani": {"ar": "أبو الفتح محمد بن عبد الكريم الشهرستاني", "w": "w. 548 H", "ket": "<p>Abul Fath Muhammad bin 'Abdul Karim asy-Syahrastani (479–548 H), mutakallim Asy'ari dan faqih Syafi'i dari Syahrastan, Khurasan. Belajar kepada murid-murid al-Juwaini, mengajar di Nizhamiyah Baghdad. Karyanya antara lain <em>al-Milal wan-Nihal</em>, <em>Nihayat al-Iqdam fi 'Ilm al-Kalam</em>, dan tafsir <em>Mafatih al-Asrar</em>.</p>"},
- "Washil bin 'Atha'": {"ar": "أبو حذيفة واصل بن عطاء الغزال", "w": "80–131 H", "ket": "<p>Abu Hudzaifah Washil bin 'Atha', lahir di Madinah lalu menetap di Bashrah dan menghadiri majelis al-Hasan al-Bashri. Dikenal sebagai perintis Mu'tazilah dengan pendapat <em>al-manzilah bainal manzilatain</em>. Ia cadel pada huruf ra' dan terkenal pandai menyusun khutbah tanpa huruf itu. Dijuluki al-Ghazzal karena sering duduk di pasar pemintal benang.</p>"},
- "al-Hasan al-Bashri": {"ar": "الحسن بن أبي الحسن البصري", "w": "21–110 H", "ket": "<p>Abu Sa'id al-Hasan bin Abil Hasan Yasar al-Bashri, pemuka tabi'in di Bashrah, ahli zuhud, nasihat, dan fikih. Majelisnya di masjid Bashrah menjadi tempat bertemunya banyak ulama, termasuk Washil bin 'Atha' dan 'Amr bin 'Ubaid sebelum keduanya memisahkan diri.</p>"},
- "'Amr bin 'Ubaid": {"ar": "أبو عثمان عمرو بن عبيد بن باب", "w": "w. 144 H", "ket": "<p>Abu 'Utsman 'Amr bin 'Ubaid, tokoh Mu'tazilah generasi pertama di Bashrah bersama Washil bin 'Atha'. Dikenal sangat zuhud dan dekat dengan khalifah Abu Ja'far al-Manshur. Para ahli hadits meninggalkan riwayatnya karena paham qadarnya.</p>"},
- "Ma'bad al-Juhani": {"ar": "معبد بن عبد الله الجهني", "w": "w. ±80 H", "ket": "<p>Ma'bad al-Juhani, orang pertama yang dikenal berbicara tentang penafian qadar di Bashrah, sebagaimana disebut dalam pembuka <em>Shahih Muslim</em> (kisah Yahya bin Ya'mar). Ia dihukum mati sekitar tahun 80 H setelah ikut dalam pemberontakan Ibnul Asy'ats.</p>"},
- "Ghailan ad-Dimasyqi": {"ar": "غيلان بن مسلم الدمشقي", "w": "w. ±106 H", "ket": "<p>Ghailan ad-Dimasyqi, penyebar paham Qadariyah di Syam sesudah Ma'bad al-Juhani. Pernah didebat oleh 'Umar bin 'Abdul 'Aziz, lalu dihukum mati pada masa Hisyam bin 'Abdul Malik setelah kembali menyebarkan pahamnya.</p>"},
- "'Abdul Malik bin Marwan": {"ar": "عبد الملك بن مروان", "w": "w. 86 H", "ket": "<p>Khalifah Bani Umayyah (memerintah 65–86 H). Pada masanya Ma'bad al-Juhani dihukum dan muncul surat-menyurat tentang qadar, termasuk risalah yang dinisbahkan kepada al-Hasan al-Bashri.</p>"},
- "Hisyam bin 'Abdul Malik": {"ar": "هشام بن عبد الملك", "w": "w. 125 H", "ket": "<p>Khalifah Bani Umayyah (memerintah 105–125 H). Pada masanya Ghailan ad-Dimasyqi dihukum mati, dan Washil bin 'Atha' menyebarkan dakwahnya dari Bashrah.</p>"},
- "Abu Ja'far al-Manshur": {"ar": "أبو جعفر عبد الله بن محمد المنصور", "w": "w. 158 H", "ket": "<p>Khalifah kedua Bani 'Abbasiyah (memerintah 136–158 H), pendiri kota Baghdad. Dikenal bersahabat dengan 'Amr bin 'Ubaid dan pernah memuji kezuhudannya.</p>"},
- "Idris bin 'Abdullah": {"ar": "إدريس بن عبد الله بن الحسن", "w": "w. 175 H", "ket": "<p>Idris bin 'Abdullah bin al-Hasan al-Mutsanna, cucu al-Hasan bin 'Ali. Lolos dari pertempuran Fakh (169 H) lalu pergi ke Maghrib dan dibaiat kabilah Awrabah di Walili (172 H), mendirikan Daulah Idrisiyah. Wafat sekitar 175 H.</p>"},
- "Abul Hudzail al-'Allaf": {"ar": "أبو الهذيل محمد بن الهذيل العلاف", "w": "w. ±235 H", "ket": "<p>Abul Hudzail Muhammad bin al-Hudzail al-'Allaf, guru besar Mu'tazilah Bashrah generasi kedua dan perumus awal sistem kalam mereka. Berpendapat sifat Allah adalah Dzat-Nya sendiri: Allah mengetahui dengan ilmu yang ilmu itu adalah Dzat-Nya.</p>"},
- "an-Nazhzham": {"ar": "إبراهيم بن سيار النظام", "w": "w. ±231 H", "ket": "<p>Abu Ishaq Ibrahim bin Sayyar an-Nazhzham, murid Abul Hudzail dan guru al-Jahizh. Tokoh Mu'tazilah Bashrah yang paling banyak bersentuhan dengan filsafat; dikenal dengan pendapat-pendapat menyendiri seperti penolakan atom dan teori <em>ash-sharfah</em> dalam i'jaz Al-Qur'an.</p>"},
- "Abu 'Ali al-Jubba'i": {"ar": "أبو علي محمد بن عبد الوهاب الجبائي", "w": "w. 303 H", "ket": "<p>Abu 'Ali Muhammad bin 'Abdul Wahhab al-Jubba'i, imam Mu'tazilah Bashrah pada akhir abad ketiga hijriah. Al-Asy'ari belajar kepadanya sekitar empat puluh tahun sebelum meninggalkan Mu'tazilah. Berpendapat Allah 'alim bi dzatihi tanpa sifat ilmu yang terpisah.</p>"},
- "Abu Hasyim al-Jubba'i": {"ar": "أبو هاشم عبد السلام بن محمد الجبائي", "w": "w. 321 H", "ket": "<p>Abu Hasyim 'Abdus Salam, putra Abu 'Ali al-Jubba'i, pendiri aliran Bahsyamiyah. Terkenal dengan teori <em>ahwal</em>: keadaan-keadaan yang tidak bisa disebut ada dan tidak pula tiada, untuk menjelaskan sifat Allah tanpa menetapkan sifat yang qadim.</p>"},
- "Abul Husain al-Bashri": {"ar": "أبو الحسين محمد بن علي البصري", "w": "w. 436 H", "ket": "<p>Abul Husain Muhammad bin 'Ali al-Bashri, mutakallim Mu'tazilah di Baghdad, murid al-Qadhi 'Abdul Jabbar. Menolak teori <em>ahwal</em> Abu Hasyim dan cenderung kepada pendekatan para filsuf. Kitab ushul fikihnya, <em>al-Mu'tamad</em>, sangat berpengaruh. Jangan tertukar dengan al-Hasan al-Bashri.</p>"},
- "al-Ka'bi": {"ar": "أبو القاسم عبد الله بن أحمد الكعبي البلخي", "w": "w. 319 H", "ket": "<p>Abul Qasim al-Ka'bi al-Balkhi, imam Mu'tazilah aliran Baghdad. Kitab <em>Maqalat</em>-nya menjadi salah satu sumber utama para penulis firaq sesudahnya, termasuk al-Baghdadi dan asy-Syahrastani.</p>"},
- "al-Qadhi 'Abdul Jabbar": {"ar": "القاضي عبد الجبار بن أحمد الهمذاني", "w": "w. 415 H", "ket": "<p>Al-Qadhi Abul Hasan 'Abdul Jabbar al-Hamadzani, hakim agung di Rayy dan penyusun ensiklopedia kalam Mu'tazilah <em>al-Mughni</em> serta <em>Syarh al-Ushul al-Khamsah</em>. Karyanya menjadi rujukan utama untuk mengenal Mu'tazilah dari sumber mereka sendiri.</p>"},
- "Bisyr bin al-Mu'tamir": {"ar": "بشر بن المعتمر", "w": "w. 210 H", "ket": "<p>Bisyr bin al-Mu'tamir, pendiri aliran Mu'tazilah Baghdad. Dikenal dengan teori <em>tawallud</em> (perbuatan yang lahir dari perbuatan lain) dan syair-syair kalamnya.</p>"},
- "al-Jahizh": {"ar": "أبو عثمان عمرو بن بحر الجاحظ", "w": "w. 255 H", "ket": "<p>Abu 'Utsman 'Amr bin Bahr al-Jahizh, sastrawan besar Bashrah dan murid an-Nazhzham. Penulis <em>al-Bayan wat-Tabyin</em> dan <em>al-Hayawan</em>; dalam kalam ia termasuk Mu'tazilah dengan beberapa pendapat menyendiri.</p>"},
- "al-Ma'mun": {"ar": "عبد الله المأمون بن هارون الرشيد", "w": "w. 218 H", "ket": "<p>Khalifah 'Abbasiyah (memerintah 198–218 H). Menjadikan paham kemakhlukan Al-Qur'an sebagai kebijakan negara dan memulai <em>mihnah</em> (218 H) yang menimpa Imam Ahmad bin Hanbal dan ulama lain.</p>"},
- "al-Asy'ari": {"ar": "أبو الحسن علي بن إسماعيل الأشعري", "w": "w. 324 H", "ket": "<p>Abul Hasan 'Ali bin Isma'il al-Asy'ari, keturunan sahabat Abu Musa al-Asy'ari. Murid al-Jubba'i yang keluar dari Mu'tazilah sekitar usia empat puluh, lalu membela akidah Ahlussunnah dengan metode kalam. Karyanya antara lain <em>Maqalat al-Islamiyyin</em>, <em>al-Luma'</em>, dan <em>al-Ibanah</em>.</p>"},
- "Abu Manshur al-Maturidi": {"ar": "أبو منصور محمد بن محمد الماتريدي", "w": "w. 333 H", "ket": "<p>Abu Manshur al-Maturidi dari Samarkand, imam Ahlussunnah di kalangan Hanafiyah Asia Tengah. Karyanya <em>Kitab at-Tauhid</em> dan <em>Ta'wilat Ahlis Sunnah</em>. Bersama al-Asy'ari menjadi rujukan akidah Ahlussunnah wal Jama'ah.</p>"},
- "al-Baghdadi": {"ar": "أبو منصور عبد القاهر بن طاهر البغدادي", "w": "w. 429 H", "ket": "<p>Abu Manshur 'Abdul Qahir al-Baghdadi, mutakallim Asy'ari dan faqih Syafi'i di Naisabur. Penulis <em>al-Farq bayna al-Firaq</em> dan <em>Ushul ad-Din</em>. Gaya tulisannya tegas dan sering polemis terhadap firqah yang ia bahas.</p>"},
- "Ibnu Hazm": {"ar": "أبو محمد علي بن أحمد بن حزم الأندلسي", "w": "w. 456 H", "ket": "<p>Abu Muhammad 'Ali bin Ahmad bin Hazm dari Andalus, imam mazhab Zhahiri. Penulis <em>al-Fishal fil Milal wal Ahwa' wan Nihal</em> dan <em>al-Muhalla</em>. Kritiknya terhadap firqah-firqah tajam dan langsung.</p>"},
- "az-Zamakhsyari": {"ar": "أبو القاسم محمود بن عمر الزمخشري", "w": "w. 538 H", "ket": "<p>Abul Qasim Mahmud az-Zamakhsyari dari Khwarazm, pakar bahasa dan penulis tafsir <em>al-Kasysyaf</em>. Seorang Mu'tazili yang terang-terangan; tafsirnya dipakai luas karena keindahan analisis balaghahnya, dengan catatan atas paham i'tizalnya.</p>"},
- "Qatadah": {"ar": "قتادة بن دعامة السدوسي", "w": "w. 117 H", "ket": "<p>Abul Khaththab Qatadah bin Di'amah as-Sadusi, tabi'in ahli tafsir dan hadits di Bashrah, murid al-Hasan al-Bashri. Sebagian riwayat menyebut dialah yang pertama menamai kelompok 'Amr bin 'Ubaid sebagai Mu'tazilah.</p>"}
+ "'Abbad bin Sulaiman": {
+  "ar": "عباد بن سليمان الصيمري",
+  "w": "w. ±250 H",
+  "ket": "<p>'Abbad bin Sulaiman ash-Shaimari (juga disebut adh-Dhamiri), murid utama Hisyam bin 'Amr al-Fuwathi dari aliran Bashrah. Ia terkenal sangat berhati-hati secara berlebihan dalam menamai sifat dan perbuatan Allah, sampai menolak ucapan bahwa Allah menciptakan orang kafir atau menyebut-Nya <em>mutakallim</em>.</p>"
+ },
+ "'Abdul Karim bin 'Ajrad": {
+  "ar": "عبد الكريم بن عجرد",
+  "w": "abad ke-2 H",
+  "ket": "<p>'Abdul Karim bin 'Ajrad, pendiri cabang 'Ajaridah yang kelak banyak berkembang di wilayah Khurasan dan Sijistan. Sebagian riwayat menyebut ia berasal dari pengikut 'Athiyah bin al-Aswad (kubu Najadat), dan sebagian lain menyebut ia pernah bersama Abu Baihas. Dari murid-muridnya lahir tujuh sub-cabang dengan pandangan beragam tentang qadar dan status anak-anak.</p>"
+ },
+ "'Abdul Malik bin Marwan": {
+  "ar": "عبد الملك بن مروان",
+  "w": "w. 86 H",
+  "ket": "<p>Khalifah Bani Umayyah (memerintah 65–86 H). Pada masanya Ma'bad al-Juhani dihukum dan muncul surat-menyurat tentang qadar, termasuk risalah yang dinisbahkan kepada al-Hasan al-Bashri.</p>"
+ },
+ "'Abdullah al-Afthah": {
+  "ar": "عبد الله بن جعفر الصادق الأفطح",
+  "w": "w. 148 H",
+  "ket": "<p>Putra tertua Ja'far ash-Shadiq yang masih hidup saat ayahnya wafat, saudara sekandung Isma'il dari ibu Fathimah binti al-Husain al-Atsram. Aliran Afthahiyah meyakini imamah berpindah kepadanya karena usia tertua, namun ia wafat sekitar tujuh puluh hari sesudah ayahnya tanpa keturunan laki-laki.</p>"
+ },
+ "'Abdullah bin 'Amr bin Harb": {
+  "ar": "عبد الله بن عمرو بن حرب الكندي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Tokoh Kufah yang kepadanya aliran Harbiyah dinisbahkan; ia diklaim menerima wasiat dan perpindahan roh Abu Hasyim. Sebagian pengikutnya meninggalkannya setelah menilainya berdusta, lalu Ibnu Hazm mencatat bahwa ia kelak bertaubat dan mengikuti mazhab Shufriyah.</p>"
+ },
+ "'Abdullah bin 'Umar": {
+  "ar": "عبد الله بن عمر بن الخطاب",
+  "w": "w. 73 H",
+  "ket": "<p>Abu 'Abdirrahman 'Abdullah bin 'Umar bin al-Khaththab <em>radhiyallahu 'anhuma</em>, sahabat mulia yang terkenal sangat teguh mengikuti sunnah Nabi ﷺ dan luas ilmunya. Pada masa fitnah Perang Jamal dan Shiffin, ia memilih menahan diri dari peperangan sesama Muslim demi menjaga persatuan umat dan menghindari pertumpahan darah.</p>"
+ },
+ "'Abdullah bin al-Kawwa'": {
+  "ar": "عبد الله بن الكواء اليشكري",
+  "w": "abad ke-1 H",
+  "ket": "<p>'Abdullah bin al-Kawwa' al-Yasykuri, pemimpin awal rombongan Khawarij ketika mereka memisahkan diri ke Harura' seusai Perang Shiffin. Setelah berdialog langsung dengan Khalifah 'Ali dan Ibnu 'Abbas serta mendengar hujjah yang kuat, ia memohon keamanan dan kembali meninggalkan barisan pemberontak sebelum Perang Nahrawan.</p>"
+ },
+ "'Abdullah bin az-Zubair": {
+  "ar": "عبد الله بن الزبير بن العوام",
+  "w": "w. 73 H",
+  "ket": "<p>'Abdullah bin az-Zubair bin al-'Awwam, sahabat besar sekaligus bayi pertama yang lahir di kalangan Muhajirin di Madinah. Setelah wafatnya Yazid bin Mu'awiyah, ia dibaiat sebagai khalifah di Makkah dan menguasai Hijaz serta Irak. Pada masa pemerintahannya kaum Azariqah bangkit di Ahwaz dan Persia sebelum ia gugur tahun 73 H.</p>"
+ },
+ "'Abdullah bin Ibadh": {
+  "ar": "عبد الله بن إباض التميمي",
+  "w": "w. ±86 H",
+  "ket": "<p>'Abdullah bin Ibadh al-Murri at-Tamimi, tokoh yang namanya dinisbahkan kepada aliran Ibadhiyah. Berbasis di Bashrah pada paruh kedua abad pertama hijriah, ia dikenal karena surat-suratnya kepada Khalifah 'Abdul Malik bin Marwan serta sikapnya yang menentang kekerasan dan pengafiran mutlak kaum Azariqah terhadap kaum Muslimin di luar kelompoknya.</p>"
+ },
+ "'Abdullah bin Khabbab": {
+  "ar": "عبد الله بن خباب بن الأرت",
+  "w": "w. 38 H",
+  "ket": "<p>'Abdullah bin Khabbab bin al-Aratt, putra sahabat mulia Khabbab bin al-Aratt. Ia dicegat rombongan Khawarij dalam perjalanan menuju Nahrawan, ditanya tentang hadits fitnah serta pandangannya atas 'Utsman dan 'Ali, lalu dibunuh secara keji bersama keluarganya — peristiwa yang menjadi pemicu langsung Perang Nahrawan.</p>"
+ },
+ "'Abdullah bin Mas'ud": {
+  "ar": "عبد الله بن مسعود الهذلي",
+  "w": "w. 32 H",
+  "ket": "<p>Abu 'Abdurrahman 'Abdullah bin Mas'ud al-Hudzali, sahabat senior Nabi ﷺ yang termasuk golongan pertama masuk Islam, ahli fikih dan salah seorang guru utama qira'ah Al-Qur'an di Kufah. Nabi ﷺ pernah memuji bacaannya dan menganjurkan para sahabat mengambil Al-Qur'an darinya.</p>"
+ },
+ "'Abdullah bin Mu'awiyah": {
+  "ar": "عبد الله بن معاوية بن عبد الله بن جعفر",
+  "w": "w. ±129 H",
+  "ket": "<p>Cicit sahabat Ja'far bin Abi Thalib yang memimpin pemberontakan melawan Bani Umayyah di Kufah (127 H) lalu menguasai sebagian wilayah Persia dan Isfahan sebelum ditangkap dan dibunuh oleh Abu Muslim. Sebagian pengikutnya yang ekstrem melahirkan aliran Janahiyah yang meyakini perpindahan roh.</p>"
+ },
+ "'Abdullah bin Saba'": {
+  "ar": "عبد الله بن سبأ",
+  "w": "abad ke-1 H",
+  "ket": "<p>Tokoh abad pertama hijriah yang dalam kitab-kitab firaq klasik disebut berasal dari Yaman dan menjadi pelopor aliran Saba'iyah. Kepadanya dinisbahkan awal munculnya sikap melampaui batas terhadap 'Ali bin Abi Thalib, gagasan <em>raj'ah</em>, dan pengingkaran wafatnya beliau.</p>"
+ },
+ "'Abdullah bin Wahb ar-Rasibi": {
+  "ar": "عبد الله بن وهب الراسبي",
+  "w": "w. 38 H",
+  "ket": "<p>'Abdullah bin Wahb ar-Rasibi dari kabilah Azd, pemimpin pertama yang dibaiat oleh Muhakkimah Ula setelah mereka memisahkan diri dari pasukan Khalifah 'Ali bin Abi Thalib pasca-Tahkim Shiffin. Dijuluki <em>Dzuts Tsafinat</em> karena bekas sujudnya yang banyak. Ia memimpin pasukan Khawarij di Perang Nahrawan dan terbunuh di sana pada tahun 38 H.</p>"
+ },
+ "'Abdullah bin Yahya al-Kindi": {
+  "ar": "عبد الله بن يحيى الكندي طالب الحق",
+  "w": "w. 130 H",
+  "ket": "<p>'Abdullah bin Yahya al-Kindi yang bergelar <em>Thalibul Haqq</em>, ulama dan pemimpin Ibadhiyah di Hadhramaut dan Yaman pada masa akhir Bani Umayyah. Pada tahun 129–130 H gerakannya sempat menguasai Shan'a, Makkah, dan Madinah sebelum dikalahkan pasukan 'Abdul Malik bin Muhammad bin 'Athiyah yang dikirim Khalifah Marwan bin Muhammad.</p>"
+ },
+ "'Abdurrahman bin Muljam": {
+  "ar": "عبد الرحمن بن ملجم المرادي",
+  "w": "w. 40 H",
+  "ket": "<p>'Abdurrahman bin Muljam al-Muradi, salah seorang Khawarij yang bersekongkol seusai Perang Nahrawan untuk membunuh Khalifah 'Ali bin Abi Thalib. Ia menyerang 'Ali dengan pedang beracun ketika beliau berangkat menunaikan shalat Subuh di Kufah pada bulan Ramadhan tahun 40 H, lalu dihukum qishash atas perbuatannya.</p>"
+ },
+ "Abu 'Ali al-Jubba'i": {
+  "ar": "أبو علي محمد بن عبد الوهاب الجبائي",
+  "w": "w. 303 H",
+  "ket": "<p>Abu 'Ali Muhammad bin 'Abdul Wahhab al-Jubba'i, imam Mu'tazilah Bashrah pada akhir abad ketiga hijriah. Al-Asy'ari belajar kepadanya sekitar empat puluh tahun sebelum meninggalkan Mu'tazilah. Berpendapat Allah 'alim bi dzatihi tanpa sifat ilmu yang terpisah.</p>"
+ },
+ "Abu 'Isa al-Warraq": {
+  "ar": "أبو عيسى محمد بن هارون الوراق",
+  "w": "w. ±247 H",
+  "ket": "<p>Abu 'Isa Muhammad bin Harun al-Warraq, penulis kitab-kitab maqalat abad ketiga hijriah yang kerap dikutip al-Asy'ari, al-Baghdadi, dan asy-Syahrastani tentang firqah-firqah Syiah, dualisme, dan aliran lain. Ia pernah condong ke Mu'tazilah lalu Syiah, dan dituduh zindiq oleh sebagian mutakallimin, namun nukilan sejarahnya banyak dipakai para penulis firaq.</p>"
+ },
+ "Abu 'Ubaidah Muslim bin Abi Karimah": {
+  "ar": "أبو عبيدة مسلم بن أبي كريمة التميمي",
+  "w": "w. ±145 H",
+  "ket": "<p>Abu 'Ubaidah Muslim bin Abi Karimah at-Tamimi, murid utama Jabir bin Zaid dan imam kedua dalam silsilah keilmuan Ibadhiyah di Bashrah. Dialah yang mengorganisasi pendidikan para dai Ibadhiyah (<em>hamalatul 'ilm</em>) dan mengirim mereka ke Oman, Hadhramaut, dan Afrika Utara, sekaligus meletakkan kerangka fikih dan akidah Ibadhiyah yang teratur.</p>"
+ },
+ "Abu ash-Shabbah as-Samarqandi": {
+  "ar": "أبو الصباح السمرقندي",
+  "w": "abad ke-3/4 H",
+  "ket": "<p>Tokoh kalam dari Samarkand yang dicatat Ibnu Hazm dalam <em>al-Fishal</em> sebagai satu-satunya tokoh lain di samping Muhammad bin Karram yang membolehkan berdirinya dua imam atau lebih secara bersamaan di dunia Islam dalam satu masa.</p>"
+ },
+ "Abu Baihas": {
+  "ar": "أبو بيهس الهيصم بن جابر",
+  "w": "w. 94 H",
+  "ket": "<p>Abu Baihas al-Haisham bin Jabir dari Bani Sa'd bin Dhubai'ah, pendiri cabang Baihasiyah. Ia banyak merumuskan persoalan batas antara iman, ilmu, dan amal sehingga memicu perdebatan tajam di kalangan Khawarij. Ia diburu al-Hajjaj pada masa al-Walid bin 'Abdul Malik, ditangkap di Madinah, dan dihukum mati sekitar tahun 94 H.</p>"
+ },
+ "Abu Bakar ash-Shiddiq": {
+  "ar": "أبو بكر الصديق عبد الله بن أبي قحافة",
+  "w": "w. 13 H",
+  "ket": "<p>Sahabat paling utama Nabi ﷺ, mertua beliau, dan khalifah pertama Khulafaur Rasyidin (11–13 H). Dari jalur putranya Muhammad lalu cucunya al-Qasim lahirlah Ummu Farwah, ibu dari Ja'far ash-Shadiq, sehingga garis keturunan keduanya bertemu pada diri Imam Ja'far.</p>"
+ },
+ "Abu Bakr al-Asham": {
+  "ar": "أبو بكر عبد الرحمن بن كيسان الأصم",
+  "w": "w. ±200 H",
+  "ket": "<p>Mutakallim dan mufasir Mu'tazilah awal yang banyak menyendiri dari rekan-rekannya. Ia menolak bahwa imamah wajib secara mutlak bila umat bisa hidup adil tanpanya, mensyaratkan ijmak seluruh umat untuk sahnya imamah, dan menyelisihi Mu'tazilah dalam beberapa masalah sifat dan hukum pelaku dosa.</p>"
+ },
+ "Abu Bakr ash-Shiddiq": {
+  "ar": "أبو بكر الصديق عبد الله بن أبي قحافة",
+  "w": "w. 13 H",
+  "ket": "<p>Khalifah Rasyid pertama (memerintah 11–13 H) dan sahabat paling utama sesudah para nabi menurut Ahlussunnah. Keteguhannya menenangkan umat saat Nabi ﷺ wafat, menjaga keutuhan negara dalam perang melawan kaum murtad dan penolak zakat, serta merintis penghimpunan mushaf Al-Qur'an.</p>"
+ },
+ "Abu Dzar al-Ghifari": {
+  "ar": "أبو ذر الغفاري جندب بن جنادة",
+  "w": "w. 32 H",
+  "ket": "<p>Sahabat senior dari Bani Ghifar yang terkenal dengan kejujuran, keberanian, dan kezuhudannya yang sangat keras. Karena perbedaan pandangan tentang batas menyimpan harta dengan sebagian pejabat di Syam, ia memilih mengasingkan diri ke Rabadzah atas izin Khalifah 'Utsman hingga wafat di sana.</p>"
+ },
+ "Abu Fudaik": {
+  "ar": "أبو فديك عبد الله بن ثور القيسي",
+  "w": "w. 73 H",
+  "ket": "<p>Abu Fudaik 'Abdullah bin Tsaur al-Qaisi, salah seorang pemuka Khawarij yang memisahkan diri dari Nafi' bin al-Azraq dan ikut membaiat Najdah bin 'Amir. Ia kemudian berselisih dengan Najdah, membunuhnya di Yamamah, dan menguasai Bahrain hingga tewas dalam pertempuran melawan pasukan 'Umar bin 'Ubaidillah bin Ma'mar pada tahun 73 H.</p>"
+ },
+ "Abu Hamid az-Zauzani": {
+  "ar": "أبو حامد أحمد بن محمد الزوزني",
+  "w": "abad ke-4/5 H",
+  "ket": "<p>Penulis kitab tentang sejarah dan cabang-cabang firqah dari wilayah Zauzan di Khurasan yang kadang dijadikan sumber nukilan oleh asy-Syahrastani. Di dalam bahasan Nawusiyah, ia menukil versi berbeda yang menyandarkan keyakinan ghaibah kelompok itu kepada 'Ali bin Abi Thalib.</p>"
+ },
+ "Abu Hanifah": {
+  "ar": "الإمام أبو حنيفة النعمان بن ثابت الكوفي",
+  "w": "80–150 H",
+  "ket": "<p>Al-Imam al-A'zham Abu Hanifah an-Nu'man bin Tsabit al-Kufi, pendiri mazhab Hanafi dan salah seorang imam besar Ahlussunnah generasi tabi'in-tabi'ut tabi'in. Selain fikih, ia memiliki risalah-risalah akidah seperti <em>al-Fiqh al-Akbar</em> yang membantah Jahmiyah, Qadariyah, dan Khawarij.</p>"
+ },
+ "Abu Hasyim 'Abdullah bin Muhammad": {
+  "ar": "أبو هاشم عبد الله بن محمد بن الحنفية",
+  "w": "w. 98 H",
+  "ket": "<p>Putra sulung Muhammad bin al-Hanafiyah yang diakui sebagian besar Kaisaniyah sebagai penerus ayahnya; kepadanya aliran Hasyimiyah dinisbahkan. Ia wafat di al-Humaimah di wilayah Syarat tanpa meninggalkan keturunan, dan diklaim mewasiatkan kepemimpinan kepada Muhammad bin 'Ali al-'Abbasi.</p>"
+ },
+ "Abu Hasyim al-Jubba'i": {
+  "ar": "أبو هاشم عبد السلام بن محمد الجبائي",
+  "w": "w. 321 H",
+  "ket": "<p>Abu Hasyim 'Abdus Salam, putra Abu 'Ali al-Jubba'i, pendiri aliran Bahsyamiyah. Terkenal dengan teori <em>ahwal</em>: keadaan-keadaan yang tidak bisa disebut ada dan tidak pula tiada, untuk menjelaskan sifat Allah tanpa menetapkan sifat yang qadim.</p>"
+ },
+ "Abu Hasyim bin al-Hanafiyah": {
+  "ar": "أبو هاشم عبد الله بن محمد بن الحنفية",
+  "w": "w. 98 H",
+  "ket": "<p>Abu Hasyim 'Abdullah bin Muhammad bin al-Hanafiyah, cucu 'Ali bin Abi Thalib dan tokoh Bani Hasyim yang dihormati. Sebagian sumber Syiah dan Mu'tazilah menyebut Washil bin 'Atha' pernah belajar kepadanya di Madinah sebelum pindah ke Bashrah.</p>"
+ },
+ "Abu Ishaq al-Isfarayini": {
+  "ar": "الأستاذ أبو إسحاق إبراهيم بن محمد الإسفرائيني",
+  "w": "w. 418 H",
+  "ket": "<p>Ulama besar mazhab Asy'ari dan Syafi'i di Naisabur, salah satu tokoh yang mengokohkan akidah Ahlussunnah di Khurasan. Ia menulis kitab-kitab kalam dan ushul fikih serta menjadi guru bagi para ulama besar seperti al-Baghdadi dan al-Baihaqi.</p>"
+ },
+ "Abu Ja'far al-Iskafi": {
+  "ar": "أبو جعفر محمد بن عبد الله الإسكافي",
+  "w": "w. 240 H",
+  "ket": "<p>Abu Ja'far Muhammad bin 'Abdullah al-Iskafi, mutakallim Mu'tazilah aliran Baghdad, murid Ja'far bin Harb dan pendiri aliran Iskafiyah. Ia membedakan antara orang berakal dengan anak kecil serta orang gila dalam soal kemampuan Allah berbuat zalim, dan berpendapat Allah disebut <em>mukallim</em> (yang mengajak bicara) bukan <em>mutakallim</em>.</p>"
+ },
+ "Abu Ja'far al-Manshur": {
+  "ar": "أبو جعفر عبد الله بن محمد المنصور",
+  "w": "w. 158 H",
+  "ket": "<p>Khalifah kedua Bani 'Abbasiyah (memerintah 136–158 H), pendiri kota Baghdad. Dikenal bersahabat dengan 'Amr bin 'Ubaid dan pernah memuji kezuhudannya.</p>"
+ },
+ "Abu Kamil": {
+  "ar": "أبو كامل",
+  "w": "abad ke-2 H",
+  "ket": "<p>Tokoh Syiah ekstrem awal yang kepadanya dinisbahkan aliran Kamiliyah. Ia mengafirkan seluruh sahabat karena tidak membaiat 'Ali bin Abi Thalib, sekaligus mencela 'Ali karena tidak memerangi mereka, serta meyakini imamah sebagai cahaya yang berpindah melalui <em>tanasukh</em>.</p>"
+ },
+ "Abu Manshur al-'Ijli": {
+  "ar": "أبو منصور العجلي",
+  "w": "w. ±124 H",
+  "ket": "<p>Tokoh ghulat di Kufah dari Bani 'Ijl, pendiri aliran Manshuriyah yang juga dijuluki Kisfiyah. Setelah ditolak Muhammad al-Baqir, ia mengaku diangkat ke langit dan menerima risalah, menakwilkan perintah serta larangan agama sebagai nama-nama tokoh, lalu dihukum mati oleh Yusuf bin 'Umar ats-Tsaqafi.</p>"
+ },
+ "Abu Manshur al-Maturidi": {
+  "ar": "أبو منصور محمد بن محمد الماتريدي",
+  "w": "w. 333 H",
+  "ket": "<p>Abu Manshur al-Maturidi dari Samarkand, imam Ahlussunnah di kalangan Hanafiyah Asia Tengah. Karyanya <em>Kitab at-Tauhid</em> dan <em>Ta'wilat Ahlis Sunnah</em>. Bersama al-Asy'ari menjadi rujukan akidah Ahlussunnah wal Jama'ah.</p>"
+ },
+ "Abu Mu'adz at-Taumani": {
+  "ar": "أبو معاذ التومني",
+  "w": "w. ±211 H",
+  "ket": "<p>Abu Mu'adz at-Taumani, tokoh pendiri cabang Taumaniyah. Ia mendefinisikan iman sebagai kumpulan sifat pelindung dari kekafiran—meliputi pengenalan, pembenaran, kecintaan, keikhlasan, dan pengakuan—yang jika satu saja ditinggalkan pelakunya menjadi kafir, sementara meninggalkan kewajiban tanpa menghalalkannya tidak mengeluarkannya dari iman.</p>"
+ },
+ "Abu Musa al-Asy'ari": {
+  "ar": "أبو موسى عبد الله بن قيس الأشعري",
+  "w": "w. ±44 H",
+  "ket": "<p>Sahabat mulia asal Yaman, ahli fikih, qari bersuara indah, dan gubernur Bashrah serta Kufah pada masa 'Umar dan 'Utsman. Ia adalah kakek moyang Imam Abul Hasan al-Asy'ari; asy-Syahrastani mencatat kisah perdebatan ringkasnya dengan 'Amr bin al-'Ash soal qadar dan keadilan Allah.</p>"
+ },
+ "Abu Musa al-Murdar": {
+  "ar": "أبو موسى عيسى بن صبيح المردار",
+  "w": "w. 226 H",
+  "ket": "<p>Murid Bisyr bin al-Mu'tamir dan tokoh Mu'tazilah Baghdad yang dijuluki \"rahib Mu'tazilah\" karena kezuhudannya. Ia terkenal dengan sikap keras terhadap sesama aliran lain serta pendapat ganjilnya yang menolak bahwa kemukjizatan Al-Qur'an terletak pada kefasihan dan susunan bahasanya.</p>"
+ },
+ "Abu Muslim al-Khurasani": {
+  "ar": "أبو مسلم عبد الرحمن بن مسلم الخراساني",
+  "w": "w. 137 H",
+  "ket": "<p>Abu Muslim 'Abdurrahman bin Muslim al-Khurasani, panglima dan penggerak utama revolusi Bani 'Abbasiyah di Khurasan yang meruntuhkan kekuasaan Bani Umayyah pada tahun 132 H. Dalam pergulatan kekuasaan di Khurasan, ia sempat memanfaatkan aliansi taktis dengan Syaiban bin Salamah sebelum akhirnya menyingkirkan kekuatan Khawarij tersebut.</p>"
+ },
+ "Abu Sahl an-Naubakhti": {
+  "ar": "أبو سهل إسماعيل بن علي النوبختي",
+  "w": "w. 311 H",
+  "ket": "<p>Isma'il bin 'Ali an-Naubakhti, paman al-Hasan bin Musa an-Naubakhti dan tokoh sentral ulama Imamiyah di Baghdad pada masa Ghaibah Shughra. Ia menyusun kitab <em>at-Tanbih fi al-Imamah</em> dan berperan besar menata teori kalam Imamiyah abad keempat.</p>"
+ },
+ "Abu Syamir": {
+  "ar": "أبو شمر المرجئ القدري",
+  "w": "w. abad ke-2 H",
+  "ket": "<p>Abu Syamir al-Murji', tokoh Murji'ah Qadariyah dari Bashrah. Ia memadukan penundaan amal dari iman dengan paham <em>qadar</em> ala Mu'tazilah, bahkan memasukkan keyakinan tentang keadilan (<em>al-'adl</em>) sebagai syarat iman dan mengafirkan penentangnya.</p>"
+ },
+ "Abu Tsauban al-Murji'": {
+  "ar": "أبو ثوبان المرجئ",
+  "w": "w. abad ke-2 H",
+  "ket": "<p>Abu Tsauban al-Murji', pendiri cabang Tsaubaniyah. Ia merumuskan iman sebagai pengenalan dan pengakuan kepada Allah, para rasul-Nya, serta segala kewajiban yang tidak boleh ditinggalkan menurut akal, sambil mengeluarkan amal syariat lain yang menurut akal boleh saja tidak diwajibkan.</p>"
+ },
+ "Abu Ya'qub asy-Syahham": {
+  "ar": "أبو يعقوب يوسف بن عبد الله الشحام",
+  "w": "w. ±267 H",
+  "ket": "<p>Abu Ya'qub Yusuf bin 'Abdullah asy-Syahham, murid terkemuka Abul Hudzail al-'Allaf sekaligus guru Abu 'Ali al-Jubba'i di Bashrah. Ia menjadi penghubung antara generasi Abul Hudzail dan keluarga al-Jubba'i dalam aliran Mu'tazilah Bashrah.</p>"
+ },
+ "Abu Yusuf": {
+  "ar": "أبو يوسف يعقوب بن إبراهيم الأنصاري الكوفي",
+  "w": "113–182 H",
+  "ket": "<p>Imam Abu Yusuf Ya'qub bin Ibrahim al-Anshari, murid paling utama Imam Abu Hanifah sekaligus hakim agung (<em>Qadhil Qudhat</em>) pertama pada masa Bani 'Abbasiyah dan penulis <em>Kitab al-Kharaj</em>. Ia tegas memisahkan diri dari Bisyr al-Marisi ketika Bisyr menyebarkan paham kemakhlukan Al-Qur'an.</p>"
+ },
+ "Abul 'Abbas al-Qalanisi": {
+  "ar": "أبو العباس أحمد بن عبد الرحمن القلانسي",
+  "w": "w. akhir abad 3 H",
+  "ket": "<p>Mutakallim Ahlussunnah segenerasi atau penerus dekat Ibnu Kullab di Iraq. Ia banyak menulis bantahan terhadap Mu'tazilah—khususnya an-Nazhzham—dan ikut mematangkan cara pembuktian sifat-sifat Allah yang kelak diteruskan oleh Imam al-Asy'ari.</p>"
+ },
+ "Abul 'Abbas as-Saffah": {
+  "ar": "أبو العباس عبد الله بن محمد السفاح",
+  "w": "w. 136 H",
+  "ket": "<p>Khalifah pertama Dinasti Abbasiyah (memerintah 132–136 H), putra Muhammad bin 'Ali al-'Abbasi dan adik Ibrahim al-Imam. Ia dibaiat di Kufah setelah kemenangan pasukan Abu Muslim al-Khurasani menumbangkan pemerintahan terakhir Bani Umayyah.</p>"
+ },
+ "Abul Hudzail al-'Allaf": {
+  "ar": "أبو الهذيل محمد بن الهذيل العلاف",
+  "w": "w. ±235 H",
+  "ket": "<p>Abul Hudzail Muhammad bin al-Hudzail al-'Allaf, guru besar Mu'tazilah Bashrah generasi kedua dan perumus awal sistem kalam mereka. Berpendapat sifat Allah adalah Dzat-Nya sendiri: Allah mengetahui dengan ilmu yang ilmu itu adalah Dzat-Nya.</p>"
+ },
+ "Abul Husain al-Bashri": {
+  "ar": "أبو الحسين محمد بن علي البصري",
+  "w": "w. 436 H",
+  "ket": "<p>Abul Husain Muhammad bin 'Ali al-Bashri, mutakallim Mu'tazilah di Baghdad, murid al-Qadhi 'Abdul Jabbar. Menolak teori <em>ahwal</em> Abu Hasyim dan cenderung kepada pendekatan para filsuf. Kitab ushul fikihnya, <em>al-Mu'tamad</em>, sangat berpengaruh. Jangan tertukar dengan al-Hasan al-Bashri.</p>"
+ },
+ "Abul Husain al-Khayyath": {
+  "ar": "أبو الحسين عبد الرحيم بن محمد الخياط",
+  "w": "w. ±300 H",
+  "ket": "<p>Tokoh besar Mu'tazilah aliran Baghdad sekaligus guru al-Ka'bi. Penulis kitab <em>al-Intishar</em> untuk membela Mu'tazilah dari serangan Ibnu ar-Rawandi, dan dikenal dengan gagasannya bahwa sesuatu yang belum ada (<em>ma'dum</em>) sudah berstatus \"sesuatu\".</p>"
+ },
+ "Abul Jarud": {
+  "ar": "أبو الجارود زياد بن المنذر العبدي",
+  "w": "w. ±150 H",
+  "ket": "<p>Ziyad bin al-Mundzir al-'Abdi al-Kufi (asy-Syahrastani sempat menulisnya Ziyad bin Abi Ziyad), tokoh Kufah yang dinisbahkan kepadanya cabang Jarudiyah dari Zaidiyah. Ia menyelisihi Zaid bin 'Ali dengan berpendapat bahwa para sahabat keliru besar bahkan kafir karena tidak membaiat 'Ali.</p>"
+ },
+ "Abul Khaththab al-Asadi": {
+  "ar": "أبو الخطاب محمد بن أبي زينب الأسدي",
+  "w": "w. 138 H",
+  "ket": "<p>Pemimpin kelompok ekstrem Khaththabiyah di Kufah pada abad kedua hijriah yang semula mengaku murid Ja'far ash-Shadiq lalu melampaui batas dengan menuhankan para imam dan dirinya sendiri. Imam Ja'far ash-Shadiq secara tegas berlepas diri darinya dan melaknat ajarannya.</p>"
+ },
+ "Abul Mu'in an-Nasafi": {
+  "ar": "أبو المعين ميمون بن محمد النسفي",
+  "w": "w. 508 H",
+  "ket": "<p>Abul Mu'in Maimun bin Muhammad an-Nasafi dari Transoksiana, tokoh besar ilmu kalam mazhab Maturidiyah sesudah Abu Manshur al-Maturidi. Kitabnya <em>Tabshirat al-Adillah</em> menghimpun dan membela akidah Maturidiyah secara rinci, termasuk penjelasan mengenai peran akal dalam mengenal Allah dan kebijaksanaan ilahi.</p>"
+ },
+ "adh-Dhahhak bin Qais asy-Syaibani": {
+  "ar": "الضحاك بن قيس الشيباني",
+  "w": "w. 128 H",
+  "ket": "<p>Adh-Dhahhak bin Qais asy-Syaibani, panglima besar Khawarij Shufriyah yang memimpin pemberontakan luas pada masa akhir Bani Umayyah. Pasukannya sempat menguasai Kufah dan Mosul sebelum akhirnya ia gugur dalam pertempuran melawan pasukan Khalifah Marwan bin Muhammad di Kafartuta tahun 128 H.</p>"
+ },
+ "Ahmad al-Hujaimi": {
+  "ar": "أحمد الهجيمي",
+  "w": "abad ke-3 H",
+  "ket": "<p>Tokoh dari kalangan ahli ibadah di Bashrah yang disebut al-Asy'ari dan asy-Syahrastani bersama kelompok Hasyawiyah yang tergelincir ke paham tasybih. Ia dinisbahi pendapat bahwa orang-orang mukhlis dapat melihat, menyentuh, dan berpelukan dengan Tuhannya di dunia maupun di akhirat.</p>"
+ },
+ "Ahmad bin al-Kayyal": {
+  "ar": "أحمد بن الكيال",
+  "w": "abad ke-3 H",
+  "ket": "<p>Dai asal kawasan Khurasan atau Transoxiana yang mula-mula menyeru untuk seorang tokoh Ahlul Bait pasca-Ja'far ash-Shadiq. Setelah ditolak karena ajarannya yang ganjil tentang tiga alam dan lima tempat rohani, ia mengaku imam dan al-Qa'im serta menulis risalah Arab dan Persia sebelum dibunuh oleh pihak yang semula mengikutinya.</p>"
+ },
+ "Ahmad bin Ayyub bin Manus": {
+  "ar": "أحمد بن أيوب بن مانوس (أو بانوش)",
+  "w": "abad ke-3 H",
+  "ket": "<p>Ahmad bin Ayyub bin Manus (dalam <em>al-Farq</em> ditulis Ibnu Banusy), murid an-Nazhzham dan teman sezaman Ahmad bin Khabith. Ia sepakat dengan paham <em>tanasukh</em> dan penciptaan serentak, tetapi menyelisihi Ibnu Khabith dengan menyatakan bahwa bila giliran jiwa jatuh ke tubuh binatang, beban taklif gugur dan keadaan itu murni menjadi alam balasan.</p>"
+ },
+ "Ahmad bin Hamad al-Khalili": {
+  "ar": "أحمد بن حمد الخليلي",
+  "w": "l. 1361 H / 1942 M",
+  "ket": "<p>Syaikh Ahmad bin Hamad al-Khalili, Mufti Agung Kesultanan Oman masa kini dan salah seorang ulama paling muktabar dalam tradisi Ibadhiyah kontemporer. Melalui karya-karya akidah dan tafsirnya seperti <em>al-Haqq ad-Damigh</em> dan <em>Jawahir at-Tafsir</em>, beliau menegaskan persaudaraan umat Islam serta menolak pelabelan Ibadhiyah sebagai Khawarij ekstrem.</p>"
+ },
+ "Ahmad bin Hanbal": {
+  "ar": "أحمد بن محمد بن حنبل الشيباني",
+  "w": "164–241 H",
+  "ket": "<p>Abu 'Abdillah Ahmad bin Hanbal, imam ahli hadits di Baghdad dan pendiri mazhab Hanbali, penyusun <em>al-Musnad</em>. Ia terkenal teguh mempertahankan akidah bahwa Al-Qur'an adalah kalam Allah bukan makhluk pada masa ujian (<em>mihnah</em>), serta menjadi rujukan utama manhaj Salaf dalam penetapan sifat tanpa tasybih.</p>"
+ },
+ "Ahmad bin Khabith": {
+  "ar": "أحمد بن خابط (أو حائط)",
+  "w": "w. ±232 H",
+  "ket": "<p>Ahmad bin Khabith (dalam <em>al-Farq</em> disebut Ahmad bin Ha'ith), murid an-Nazhzham di Bashrah yang menyimpang jauh dari Mu'tazilah induk. Ia mencampurkan i'tizal dengan keyakinan reinkarnasi (<em>tanasukh</em>), anggapan dua pencipta (Allah yang qadim dan al-Masih yang baru), serta dakwaan bahwa setiap jenis hewan memiliki rasul dari jenisnya sendiri.</p>"
+ },
+ "'Aisyah binti Abi Bakr": {
+  "ar": "أم المؤمنين عائشة بنت أبي بكر الصديق",
+  "w": "w. 58 H",
+  "ket": "<p>Ummul Mukminin, istri Nabi ﷺ dan putri Abu Bakr ash-Shiddiq, salah satu perawi hadits dan ahli fikih paling terkemuka dari kalangan sahabat. Keikutsertaannya menuju Bashrah sebelum Perang Jamal dimaksudkan untuk mendamaikan umat dan menuntut keadilan atas darah 'Utsman, dan ia sangat menyesali terjadinya pertumpahan darah itu.</p>"
+ },
+ "Akhnas bin Qais": {
+  "ar": "أخنس بن قيس",
+  "w": "abad ke-2 H",
+  "ket": "<p>Akhnas bin Qais, tokoh sempalan Tsa'alibah yang mendirikan cabang Akhnasiyah. Ia menyelisihi induknya dengan bersikap tawaqquf (menangguhkan penilaian) terhadap penduduk <em>dar taqiyyah</em> hingga terbukti keimanan atau kekufuran mereka secara langsung, serta mengharamkan pembunuhan dan pencurian secara sembunyi-sembunyi.</p>"
+ },
+ "al-'Allamah al-Hilli": {
+  "ar": "العلامة الحسن بن يوسف بن المطهر الحلي",
+  "w": "w. 726 H",
+  "ket": "<p>Jamaluddin al-Hasan bin Yusuf al-Hilli, ulama besar fikih dan kalam Imamiyah abad kedelapan hijriah penulis <em>Minhaj al-Karamah</em> dan <em>al-Bab al-Hadi 'Asyar</em>. Rumusan akidahnya menjadi rujukan baku pengajaran kalam Imamiyah Itsna 'Asyariyah sesudahnya.</p>"
+ },
+ "al-'Attabi": {
+  "ar": "العتابي",
+  "w": "w. awal abad ke-3 H",
+  "ket": "<p>Tokoh kalam dari kalangan Murji'ah Qadariyah yang dicatat asy-Syahrastani dalam barisan penganut definisi iman model Abu Tsauban bersama Ghailan, Abu Syamir, Muwais bin 'Imran, dan Muhammad bin Syabib.</p>"
+ },
+ "al-A'masy": {
+  "ar": "أبو محمد سليمان بن مهران الأعمش",
+  "w": "w. 148 H",
+  "ket": "<p>Sulaiman bin Mihran al-A'masy, imam hadits dan qira'ah terkemuka di Kufah. Para ahli hadits sepakat atas ketsiqahannya dalam riwayat; ia dikenal memiliki kecenderungan <em>tasyayyu'</em> ringan khas Kufah tanpa celaan terhadap para sahabat Nabi ﷺ.</p>"
+ },
+ "al-Ahnaf bin Qais": {
+  "ar": "الأحنف بن قيس التميمي",
+  "w": "w. 67 H",
+  "ket": "<p>Abu Bahr al-Ahnaf bin Qais at-Tamimi, pemimpin kabilah Tamim di Bashrah dan tabi'in mulia yang menjadi perumpamaan dalam kesabaran dan kelembutan sikap. Pada masa Perang Shiffin ia turut meredam ketegangan ketika 'Urwah bin Hudair menyerang tunggangan al-Asy'ats bin Qais sehingga bentrokan antarkabilah terhindarkan.</p>"
+ },
+ "al-Anshari": {
+  "ar": "أبو القاسم سلمان بن ناصر الأنصاري النيسابوري",
+  "w": "w. 512 H",
+  "ket": "<p>Abul Qasim Salman bin Nashir al-Anshari an-Naisaburi, murid langsung Imamul Haramain al-Juwaini dan guru utama asy-Syahrastani dalam ilmu kalam dan tafsir. Dikenal lewat karyanya <em>al-Ghunyah fi al-Kalam</em> dan syarah atas <em>al-Irsyad</em>.</p>"
+ },
+ "al-Asy'ari": {
+  "ar": "أبو الحسن علي بن إسماعيل الأشعري",
+  "w": "w. 324 H",
+  "ket": "<p>Abul Hasan 'Ali bin Isma'il al-Asy'ari, keturunan sahabat Abu Musa al-Asy'ari. Murid al-Jubba'i yang keluar dari Mu'tazilah sekitar usia empat puluh, lalu membela akidah Ahlussunnah dengan metode kalam. Karyanya antara lain <em>Maqalat al-Islamiyyin</em>, <em>al-Luma'</em>, dan <em>al-Ibanah</em>.</p>"
+ },
+ "al-Asy'ats bin Qais": {
+  "ar": "الأشعث بن قيس الكندي",
+  "w": "w. 40 H",
+  "ket": "<p>Pemuka kabilah Kindah di Kufah yang memimpin sayap pasukan dalam Perang Shiffin di pihak 'Ali bin Abi Thalib. Ia termasuk tokoh yang mendesak diterimanya tawaran tahkim demi menghentikan pertumpahan darah, dan kelak tetap berada di barisan 'Ali saat kaum Khawarij memisahkan diri.</p>"
+ },
+ "al-Baghdadi": {
+  "ar": "أبو منصور عبد القاهر بن طاهر البغدادي",
+  "w": "w. 429 H",
+  "ket": "<p>Abu Manshur 'Abdul Qahir al-Baghdadi, mutakallim Asy'ari dan faqih Syafi'i di Naisabur. Penulis <em>al-Farq bayna al-Firaq</em> dan <em>Ushul ad-Din</em>. Gaya tulisannya tegas dan sering polemis terhadap firqah yang ia bahas.</p>"
+ },
+ "al-Baqillani": {
+  "ar": "القاضي أبو بكر محمد بن الطيب الباقلاني",
+  "w": "w. 403 H",
+  "ket": "<p>Hakim Maliki dan ulama besar generasi penerus mazhab Asy'ari di Baghdad, penulis <em>at-Tamhid</em> dan <em>I'jaz al-Qur'an</em>. Ia berperan sangat besar merapikan dasar-dasar penalaran ilmu kalam Ahlussunnah dan menjadi rujukan utama para mutakallim sesudahnya.</p>"
+ },
+ "al-Fadhl al-Haditsi": {
+  "ar": "الفضل الحدثي",
+  "w": "abad ke-3 H",
+  "ket": "<p>Al-Fadhl al-Haditsi (atau al-Hadatsi), murid an-Nazhzham yang sering disebut berdampingan dengan Ahmad bin Khabith dalam menyebarkan paham <em>tanasukh</em> dan gagasan al-Masih sebagai pencipta kedua. Al-Ka'bi membela al-Haditsi dari sebagian tuduhan Ibnur Rawandi karena berbaik sangka kepadanya, namun kitab-kitab firaq umumnya tetap mengelompokkannya bersama Ibnu Khabith.</p>"
+ },
+ "al-Fadhl ar-Raqasyi": {
+  "ar": "الفضل بن عيسى الرقاشي",
+  "w": "w. ±140 H",
+  "ket": "<p>Al-Fadhl bin 'Isa ar-Raqasyi, penceramah dan mutakallim Bashrah abad ke-2 H yang memadukan paham <em>qadar</em> dengan <em>irja'</em>. Ia disebut asy-Syahrastani termasuk kelompok yang sepakat dengan Abu Tsauban dalam mengeluarkan amal dari hakikat iman.</p>"
+ },
+ "al-Fadhl bin Syadzan": {
+  "ar": "أبو محمد الفضل بن شاذان النيسابوري",
+  "w": "w. 260 H",
+  "ket": "<p>Abu Muhammad al-Fadhl bin Syadzan an-Naisaburi, mutakallim dan ahli hadits terkemuka Syiah Imamiyah di Khurasan pada abad ketiga hijriah. Menyusun puluhan kitab pembelaan akidah Imamiyah, termasuk kitab <em>al-Idhah</em> yang mengkritik berbagai aliran kalam.</p>"
+ },
+ "al-Ghazali": {
+  "ar": "أبو حامد محمد بن محمد الغزالي",
+  "w": "w. 505 H",
+  "ket": "<p>Hujjatul Islam Abu Hamid al-Ghazali, ulama besar Asy'ari dan Syafi'i, pengajar di Nizhamiyah Baghdad. Karyanya antara lain <em>al-Iqtishad fil I'tiqad</em>, <em>Faisal at-Tafriqah</em>, <em>Tahafut al-Falasifah</em>, dan <em>Ihya' 'Ulumiddin</em>.</p>"
+ },
+ "al-Hadi ilal Haqq": {
+  "ar": "الهادي إلى الحق يحيى بن الحسين",
+  "w": "w. 298 H",
+  "ket": "<p>Yahya bin al-Husain al-Hadi ilal Haqq, cucu al-Qasim ar-Rassi yang mendirikan pemerintahan dan mazhab fikih Zaidiyah (al-Hadawiyah) di Sha'dah, Yaman utara, pada 284 H. Ajarannya memadukan kecintaan kepada Ahlul Bait, keadilan dalam kalam, dan sikap moderat terhadap para sahabat.</p>"
+ },
+ "al-Hajjaj bin Yusuf": {
+  "ar": "الحجاج بن يوسف الثقفي",
+  "w": "w. 95 H",
+  "ket": "<p>Abu Muhammad al-Hajjaj bin Yusuf ats-Tsaqafi, gubernur Irak dan wilayah timur pada masa Khalifah 'Abdul Malik bin Marwan dan al-Walid. Ia dikenal sangat keras dan tegas dalam pemerintahan; pada masa jabatannya al-Muhallab bin Abi Shufrah dan Sufyan bin al-Abrad berhasil menumpas tuntas pasukan Azariqah.</p>"
+ },
+ "al-Harits al-Muhasibi": {
+  "ar": "أبو عبد الله الحارث بن أسد المحاسبي",
+  "w": "w. 243 H",
+  "ket": "<p>Ulama besar tasawuf dan akidah di Baghdad, penulis <em>ar-Ri'ayah li Huquqillah</em> dan <em>Fahm al-Qur'an</em>. Ia membela akidah salaf dalam sifat Allah melawan Mu'tazilah dengan dalil Al-Qur'an dan nalar yang tenang, seraya menekankan penyucian hati dan muhasabah diri.</p>"
+ },
+ "al-Harits bin Mazyad al-Ibadhi": {
+  "ar": "الحارث بن مزيد الإباضي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Al-Harits bin Mazyad al-Ibadhi, pendiri cabang kecil Haritsiyah yang memisahkan diri dari arus utama Ibadhiyah. Berbeda dengan jumhur Ibadhiyah yang sejalan dengan Ahlussunnah dalam menetapkan bahwa Allah pencipta perbuatan hamba dan <em>istitha'ah</em> bersamaan dengan perbuatan, ia mengikuti pandangan qadar Mu'tazilah.</p>"
+ },
+ "al-Hasan al-'Askari": {
+  "ar": "أبو محمد الحسن بن علي العسكري الزكي",
+  "w": "w. 260 H",
+  "ket": "<p>Putra 'Ali al-Hadi yang dijuluki al-'Askari (karena tinggal di kawasan markas tentara Samarra) dan az-Zaki, imam kesebelas dalam keyakinan Imamiyah Itsna 'Asyariyah. Wafatnya pada usia muda di Samarra tanpa putra yang dikenal luas oleh umum memicu perpecahan lebih dari sebelas golongan di kalangan Imamiyah.</p>"
+ },
+ "al-Hasan al-Bashri": {
+  "ar": "الحسن بن أبي الحسن البصري",
+  "w": "21–110 H",
+  "ket": "<p>Abu Sa'id al-Hasan bin Abil Hasan Yasar al-Bashri, pemuka tabi'in di Bashrah, ahli zuhud, nasihat, dan fikih. Majelisnya di masjid Bashrah menjadi tempat bertemunya banyak ulama, termasuk Washil bin 'Atha' dan 'Amr bin 'Ubaid sebelum keduanya memisahkan diri.</p>"
+ },
+ "al-Hasan al-Uthrusy": {
+  "ar": "الناصر للحق الحسن بن علي الأطروش",
+  "w": "w. 304 H",
+  "ket": "<p>An-Nashir lil-Haqq al-Hasan bin 'Ali al-Uthrusy, keturunan 'Ali Zainal 'Abidin yang menyebarkan Islam dan mazhab Zaidiyah di wilayah Dailam dan Thabaristan (pesisir selatan Laut Kaspia). Ia mendirikan pemerintahan Zaidiyah di kawasan itu dan menjadi salah satu imam besar cabang Kaspia.</p>"
+ },
+ "al-Hasan ash-Shabbah": {
+  "ar": "الحسن بن علي الصباح",
+  "w": "w. 518 H",
+  "ket": "<p>Pemimpin Isma'iliyah Nizariyah yang merebut benteng Alamut di Persia utara pada 483 H dan merumuskan <em>ad-Da'wah al-Jadidah</em> (Dakwah Baru) atau paham <em>Ta'limiyah</em>. Asy-Syahrastani menutup bab Syiah dengan memaparkan empat pasal argumennya dari risalah berbahasa Persia miliknya.</p>"
+ },
+ "al-Hasan bin 'Ali": {
+  "ar": "الحسن بن علي بن أبي طالب",
+  "w": "w. 49 H",
+  "ket": "<p>Abu Muhammad al-Hasan bin 'Ali radhiyallahu 'anhuma, cucu sulung Nabi ﷺ dari Fathimah az-Zahra'. Beliau menyerahkan kekhilafahan kepada Mu'awiyah pada 41 H (Tahun Persatuan) demi menjaga darah kaum Muslimin; dimuliakan Ahlussunnah dan menjadi imam kedua dalam tradisi Imamiyah.</p>"
+ },
+ "al-Hasan bin 'Ali bin Fadhdhal": {
+  "ar": "الحسن بن علي بن فضال التيمي الكوفي",
+  "w": "w. 224 H",
+  "ket": "<p>Faqih dan ahli hadits terkemuka Syiah Kufah dari kalangan Fathiyah yang sangat dihormati keilmuannya hingga ulama Itsna 'Asyariyah tetap menerima riwayatnya. Karena beliau wafat tahun 224 H, penyebutannya dalam sengketa pasca-al-'Askari (260 H) kemungkinan besar merujuk kepada putra-putranya.</p>"
+ },
+ "al-Hasan bin Muhammad bin al-Hanafiyah": {
+  "ar": "الحسن بن محمد بن علي بن أبي طالب (ابن الحنفية)",
+  "w": "w. ±100 H",
+  "ket": "<p>Al-Hasan bin Muhammad bin 'Ali bin Abi Thalib, cucu 'Ali bin Abi Thalib dari jalur Muhammad bin al-Hanafiyah. Ia dipandang sebagai perumus awal gagasan <em>irja'</em> politis lewat risalah <em>Kitab al-Irja'</em> yang menyerukan penundaan vonis atas sahabat yang terlibat fitnah perang saudara tanpa memisahkan amal dari kewajiban agama.</p>"
+ },
+ "al-Hasan bin Shalih bin Hayy": {
+  "ar": "الحسن بن صالح بن حي الهمداني الكوفي",
+  "w": "w. 167 H",
+  "ket": "<p>Ahli fikih, ahli ibadah, dan perawi hadits Kufah yang haditsnya diriwayatkan dalam <em>Shahih Muslim</em>. Kitab-kitab firaq menisbahkan aliran Shalihiyah–Butriyah kepadanya, namun Ibnu Hazm membantah keras nisbah itu berdasarkan kesaksian Hisyam bin al-Hakam bahwa ia meyakini imamah sah bagi seluruh Quraisy.</p>"
+ },
+ "al-Hasan bin Zaid ad-Da'i": {
+  "ar": "الداعي الكبير الحسن بن زيد العلوي",
+  "w": "w. 270 H",
+  "ket": "<p>Ad-Da'i al-Kabir al-Hasan bin Zaid dari keturunan al-Hasan bin 'Ali, pendiri pemerintahan Zaidiyah pertama di Thabaristan (250 H). Dalam daftar tokoh Zaidiyah pada <em>al-Milal</em>, namanya sempat tertulis al-Husain bin Zaid karena kekeliruan penyalinan.</p>"
+ },
+ "al-Husain al-Karabisi": {
+  "ar": "أبو علي الحسين بن علي الكرابيسي",
+  "w": "w. 245 H",
+  "ket": "<p>Abu 'Ali al-Husain bin 'Ali al-Karabisi, faqih besar mazhab Syafi'i dan ahli kalam di Baghdad, murid Imam asy-Syafi'i. Ia menyusun kitab tentang pendapat-pendapat Khawarij yang menjadi rujukan al-Asy'ari, Ibnu Hazm, dan asy-Syahrastani saat mencatat kejanggalan ajaran Maimuniyah.</p>"
+ },
+ "al-Husain an-Najjar": {
+  "ar": "أبو عبد الله الحسين بن محمد النجار",
+  "w": "w. ±220 H",
+  "ket": "<p>Pendiri aliran Najjariyah di Rayy. Ia berada di jalur tengah antara Mu'tazilah dan Jabriyah murni: sejalan dengan Mu'tazilah dalam menafikan sifat-sifat qadim dan menolak ru'yatullah, tetapi menegaskan bahwa Allahlah pencipta seluruh perbuatan hamba.</p>"
+ },
+ "al-Husain bin 'Ali": {
+  "ar": "الحسين بن علي بن أبي طالب",
+  "w": "w. 61 H",
+  "ket": "<p>Abu 'Abdillah al-Husain bin 'Ali radhiyallahu 'anhuma, cucu Nabi ﷺ dari Fathimah az-Zahra'. Gugur syahid di Karbala pada 10 Muharram 61 H. Tragedi Karbala menjadi titik balik sejarah dan perasaan yang amat mendalam bagi perkembangan gerakan-gerakan Syiah sesudahnya.</p>"
+ },
+ "al-Husain bin Muhammad an-Najjar": {
+  "ar": "أبو عبد الله الحسين بن محمد النجار",
+  "w": "w. ±220 H",
+  "ket": "<p>Abu 'Abdullah al-Husain bin Muhammad an-Najjar, pendiri aliran Najjariyah (disebut Husainiyah oleh al-Asy'ari) yang berpengaruh besar di Rayy dan sekitarnya. Ia dikenal sebagai tokoh Jabriyah pertengahan yang memadukan penafian sifat ala Mu'tazilah dengan keyakinan bahwa perbuatan hamba diciptakan oleh Allah dan diusahakan oleh hamba.</p>"
+ },
+ "al-Isfarayini": {
+  "ar": "أبو المظفر طاهر بن محمد الإسفراييني",
+  "w": "w. 471 H",
+  "ket": "<p>Abul Muzhaffar Syahfur bin Thahir al-Isfarayini, ulama Asy'ari dan ahli firaq dari Khurasan, penulis <em>at-Tabshir fi ad-Din</em>. Karyanya meringkas dan merapikan pemetaan tujuh puluh tiga firqah dengan kerangka yang sejalan dengan al-Baghdadi.</p>"
+ },
+ "al-Iskafi": {
+  "ar": "أبو جعفر محمد بن عبد الله الإسكافي",
+  "w": "w. 240 H",
+  "ket": "<p>Abu Ja'far Muhammad bin 'Abdullah al-Iskafi, mutakallim Mu'tazilah Baghdad dari lingkaran murid Ja'far bin Harb dan al-Murdar. Ia dikenal berdebat dengan al-Jahizh dalam masalah imamah dan berpendapat bahwa Allah tidak dinamai <em>mutakallim</em> (yang berbicara pada dzat-Nya), melainkan <em>mukallim</em>.</p>"
+ },
+ "al-Ja'd bin Dirham": {
+  "ar": "الجعد بن درهم",
+  "w": "w. ±124 H",
+  "ket": "<p>Al-Ja'd bin Dirham, perintis awal paham penafian sifat-sifat Allah dan kemakhlukan Al-Qur'an yang kemudian diserap oleh Jahm bin Shafwan. Ia mengingkari sifat khullah bagi Nabi Ibrahim dan kalam bagi Nabi Musa, lalu dihukum mati oleh gubernur Irak Khalid bin 'Abdullah al-Qasri di Wasith pada akhir masa Bani Umayyah.</p>"
+ },
+ "al-Jahizh": {
+  "ar": "أبو عثمان عمرو بن بحر الجاحظ",
+  "w": "w. 255 H",
+  "ket": "<p>Abu 'Utsman 'Amr bin Bahr al-Jahizh, sastrawan besar Bashrah dan murid an-Nazhzham. Penulis <em>al-Bayan wat-Tabyin</em> dan <em>al-Hayawan</em>; dalam kalam ia termasuk Mu'tazilah dengan beberapa pendapat menyendiri.</p>"
+ },
+ "al-Juwaini": {
+  "ar": "إمام الحرمين أبو المعالي عبد الملك الجويني",
+  "w": "419–478 H",
+  "ket": "<p>Imamul Haramain Abul Ma'ali 'Abdul Malik al-Juwaini, tokoh terkemuka mazhab Syafi'i dan Asy'ariyah di Naisabur, guru Imam al-Ghazali dan guru para guru asy-Syahrastani. Karyanya seperti <em>al-Irsyad</em> dan <em>asy-Syamil</em> menandai kematangan kalam Asy'ari generasi pertengahan.</p>"
+ },
+ "al-Ka'bi": {
+  "ar": "أبو القاسم عبد الله بن أحمد الكعبي البلخي",
+  "w": "w. 319 H",
+  "ket": "<p>Abul Qasim al-Ka'bi al-Balkhi, imam Mu'tazilah aliran Baghdad. Kitab <em>Maqalat</em>-nya menjadi salah satu sumber utama para penulis firaq sesudahnya, termasuk al-Baghdadi dan asy-Syahrastani.</p>"
+ },
+ "al-Khalidi": {
+  "ar": "الخالدي",
+  "w": "w. abad ke-3 H",
+  "ket": "<p>Tokoh kalam dari rumpun Murji'ah Qadariyah yang disebut asy-Syahrastani sejajar dengan Muhammad bin Syabib dan ash-Shalihi. Ia memadukan penundaan amal dari hakikat iman dengan pandangan Qadariyah bahwa perbuatan hamba berasal dari daya hamba sendiri.</p>"
+ },
+ "al-Khashibi": {
+  "ar": "أبو عبد الله الحسين بن حمدان الخصيبي",
+  "w": "w. 346 H",
+  "ket": "<p>Abu 'Abdillah al-Husain bin Hamdan al-Khashibi, tokoh penting yang menyebarkan dan menyusun ajaran tradisi Nushairiyah di kawasan Syam, khususnya di bawah perlindungan penguasa Hamdaniyah di Aleppo. Ia dianggap mata rantai utama yang menghubungkan ajaran Muhammad bin Nushair dengan komunitas di pesisir Syam.</p>"
+ },
+ "al-Khaththabi": {
+  "ar": "أبو سليمان حمد بن محمد الخطابي",
+  "w": "319–388 H",
+  "ket": "<p>Abu Sulaiman Hamd bin Muhammad al-Khaththabi dari Bust, Khurasan, ahli hadits, bahasa, dan fikih Syafi'i. Penulis <em>Ma'alim as-Sunan</em> (syarah <em>Sunan Abi Dawud</em>) dan <em>A'lam al-Hadits</em> (syarah <em>Shahih al-Bukhari</em>), yang banyak dirujuk dalam menjelaskan makna iman, Islam, dan hadits-hadits akidah.</p>"
+ },
+ "al-Khayyath": {
+  "ar": "أبو الحسين عبد الرحيم بن محمد الخياط",
+  "w": "w. ±300 H",
+  "ket": "<p>Abul Husain 'Abdur Rahim bin Muhammad al-Khayyath, imam Mu'tazilah aliran Baghdad dan guru al-Ka'bi. Penulis kitab <em>al-Intishar</em> yang membela tokoh-tokoh Mu'tazilah dari tuduhan Ibnu ar-Rawandi, termasuk menafsirkan ulang pendapat Abul Hudzail dan an-Nazhzham.</p>"
+ },
+ "al-Kulaini": {
+  "ar": "أبو جعفر محمد بن يعقوب الكليني",
+  "w": "w. 329 H",
+  "ket": "<p>Abu Ja'far Muhammad bin Ya'qub al-Kulaini, penyusun kitab <em>al-Kafi</em> yang menjadi salah satu dari empat kitab hadits utama (<em>al-Kutub al-Arba'ah</em>) di kalangan Syiah Imamiyah Itsna 'Asyariyah.</p>"
+ },
+ "al-Ma'mun": {
+  "ar": "عبد الله المأمون بن هارون الرشيد",
+  "w": "w. 218 H",
+  "ket": "<p>Khalifah 'Abbasiyah (memerintah 198–218 H). Menjadikan paham kemakhlukan Al-Qur'an sebagai kebijakan negara dan memulai <em>mihnah</em> (218 H) yang menimpa Imam Ahmad bin Hanbal dan ulama lain.</p>"
+ },
+ "al-Mahdi al-Murtadha": {
+  "ar": "المهدي لدين الله أحمد بن يحيى المرتضى",
+  "w": "w. 840 H",
+  "ket": "<p>Ahmad bin Yahya al-Murtadha, imam dan ahli fikih agung Zaidiyah Yaman penulis ensiklopedia fikih perbandingan <em>al-Bahr az-Zakhkhar</em> dan kitab <em>al-Azhar</em>. Karyanya menjadi rujukan utama untuk mengenal akidah dan fikih Zaidiyah dari ulama mereka sendiri.</p>"
+ },
+ "al-Mas'udi": {
+  "ar": "أبو الحسن علي بن الحسين المسعودي",
+  "w": "w. 346 H",
+  "ket": "<p>Abul Hasan 'Ali bin al-Husain al-Mas'udi, sejarawan dan ahli geografi Muslim penulis <em>Muruj adz-Dzahab</em> dan <em>at-Tanbih wal-Isyraf</em>. Ia banyak menguraikan pembagian bumi ke dalam tujuh iklim serta watak bangsa-bangsa besar dunia.</p>"
+ },
+ "al-Mu'tashim": {
+  "ar": "أبو إسحاق محمد المعتصم بالله بن هارون الرشيد",
+  "w": "w. 227 H",
+  "ket": "<p>Khalifah kedelapan Bani 'Abbasiyah (memerintah 218–227 H) sesudah saudaranya al-Ma'mun. Ia meneruskan kebijakan <em>mihnah</em> tentang kemakhlukan Al-Qur'an dan pada masanya pula Imam Ahmad bin Hanbal diuji serta dipenjara.</p>"
+ },
+ "al-Mufadhdhal bin 'Umar": {
+  "ar": "المفضل بن عمر الجعفي الكوفي",
+  "w": "w. ±180 H",
+  "ket": "<p>Tokoh Syiah Kufah yang dekat dengan Ja'far ash-Shadiq lalu menjadi pembela utama imamah Musa al-Kazhim, sehingga salah satu nama kelompok Musawiyah adalah Mufadhdhaliyah. Ulama rijal Imamiyah sendiri berbeda tajam dalam menilai kredibilitasnya karena keterkaitan riwayatnya dengan kalangan ekstrem.</p>"
+ },
+ "al-Mughirah bin Sa'id": {
+  "ar": "المغيرة بن سعيد العجلي",
+  "w": "w. 119 H",
+  "ket": "<p>Tokoh Kufah pendiri aliran Mughiriyah yang termasuk kelompok ghulat awal dan mengaku mengetahui nama Allah yang agung serta menyebarkan ajaran penyerupaan Tuhan. Ia ditangkap dan dihukum mati bersama Bayan bin Sam'an oleh Khalid bin 'Abdullah al-Qasri pada 119 H.</p>"
+ },
+ "al-Muhallab bin Abi Shufrah": {
+  "ar": "المهلب بن أبي صفرة الأزدي",
+  "w": "w. 82 H",
+  "ket": "<p>Abu Sa'id al-Muhallab bin Abi Shufrah al-Azdi, panglima perang cerdas dan berpengalaman asal Oman yang berbasis di Bashrah. Ia ditunjuk oleh penduduk Bashrah dan 'Abdullah bin az-Zubair, lalu ditetapkan oleh al-Hajjaj, untuk memimpin perang panjang menumpas pemberontakan Azariqah di Ahwaz, Persia, dan Kirman hingga tuntas.</p>"
+ },
+ "al-Mukhtar ats-Tsaqafi": {
+  "ar": "المختار بن أبي عبيد الثقفي",
+  "w": "w. 67 H",
+  "ket": "<p>Pemimpin pemberontakan di Kufah (66–67 H) yang menuntut balas atas gugurnya al-Husain bin 'Ali dengan mengatasnamakan Muhammad bin al-Hanafiyah. Dalam kitab-kitab firaq, kepadanya dinisbahkan aliran Mukhtariyah dari Kaisaniyah serta awal kemunculan paham <em>bada'</em>.</p>"
+ },
+ "al-Muqanna'": {
+  "ar": "هاشم بن حكيم (المقنع الخراساني)",
+  "w": "w. ±163 H",
+  "ket": "<p>Hasyim bin Hakim, mantan pengikut Razamiyah di Khurasan yang selalu menutupi wajahnya dengan cadar dan mengaku sebagai jelmaan ketuhanan setelah Abu Muslim. Ia memimpin pemberontakan kaum Mubayyidhah di Transoksiana selama belasan tahun sebelum dikalahkan pasukan Khalifah al-Mahdi.</p>"
+ },
+ "al-Musta'li Billah": {
+  "ar": "المستعلي بالله أحمد بن المستنصر",
+  "w": "w. 495 H",
+  "ket": "<p>Putra bungsu al-Mustanshir Billah yang naik takhta sebagai khalifah kesembilan Daulah Fathimiyah di Mesir pada 487 H. Pendukungnya membentuk cabang Isma'iliyah Musta'liyah yang kelak berpusat di Yaman dan berkembang menjadi komunitas Bohra di India dan Afrika Timur.</p>"
+ },
+ "al-Mustanshir Billah": {
+  "ar": "المستنصر بالله معد بن علي الفاطمي",
+  "w": "w. 487 H",
+  "ket": "<p>Khalifah kedelapan Daulah Fathimiyah di Mesir yang memerintah hampir enam puluh tahun (427–487 H). Pada masanya al-Hasan ash-Shabbah berkunjung ke Mesir; wafatnya memicu perpecahan besar Isma'iliyah antara pendukung putranya Nizar (Nizariyah) dan al-Musta'li (Musta'liyah).</p>"
+ },
+ "al-Mutawakkil": {
+  "ar": "المتوكل على الله جعفر بن المعتصم",
+  "w": "w. 247 H",
+  "ket": "<p>Khalifah 'Abbasiyah (memerintah 232–247 H) yang mengakhiri masa <em>mihnah</em> (pemaksaan paham kemakhlukan Al-Qur'an) dan membela ulama hadits serta Ahlussunnah. Pada awal pemerintahannya, pamor politik Mu'tazilah mulai surut.</p>"
+ },
+ "al-Qa'im bi Amrillah": {
+  "ar": "القائم بأمر الله محمد بن عبيد الله",
+  "w": "w. 334 H",
+  "ket": "<p>Abul Qasim Muhammad bin 'Ubaidullah, khalifah kedua Daulah Fathimiyah di Maghrib (memerintah 322–334 H) sekaligus imam kedua belas dalam silsilah Isma'iliyah. Pada masanya kekuasaan Fathimiyah dikonsolidasikan di Afrika Utara sebelum kelak meluas ke Mesir.</p>"
+ },
+ "al-Qadhi 'Abdul Jabbar": {
+  "ar": "القاضي عبد الجبار بن أحمد الهمذاني",
+  "w": "w. 415 H",
+  "ket": "<p>Al-Qadhi Abul Hasan 'Abdul Jabbar al-Hamadzani, hakim agung di Rayy dan penyusun ensiklopedia kalam Mu'tazilah <em>al-Mughni</em> serta <em>Syarh al-Ushul al-Khamsah</em>. Karyanya menjadi rujukan utama untuk mengenal Mu'tazilah dari sumber mereka sendiri.</p>"
+ },
+ "al-Qadhi an-Nu'man": {
+  "ar": "القاضي أبو حنيفة النعمان بن محمد المغربي",
+  "w": "w. 363 H",
+  "ket": "<p>Hakim agung Daulah Fathimiyah dan perumus utama fikih Isma'iliyah, penulis kitab <em>Da'a'im al-Islam</em>. Dalam karyanya ia menegaskan kewajiban menjalankan syariat lahiriah bersama pemahaman batinnya, sekaligus menolak kecenderungan menghapus ibadah.</p>"
+ },
+ "al-Qasim ar-Rassi": {
+  "ar": "القاسم بن إبراهيم الرسي",
+  "w": "w. 246 H",
+  "ket": "<p>Al-Qasim bin Ibrahim ar-Rassi, ulama dan imam besar Zaidiyah abad ketiga hijriah dari keturunan al-Hasan bin 'Ali. Karya-karyanya dalam tauhid dan ushul agama menjadi fondasi pemikiran Zaidiyah klasik serta jembatan menuju mazhab Zaidiyah di Yaman.</p>"
+ },
+ "al-Walid bin 'Abdul Malik": {
+  "ar": "الوليد بن عبد الملك",
+  "w": "w. 96 H",
+  "ket": "<p>Al-Walid bin 'Abdul Malik, khalifah keenam Bani Umayyah (memerintah 86–96 H). Pada masanya wilayah Islam meluas hingga Andalus dan Transoksiana; dalam urusan dalam negeri ia memerintahkan gubernurnya di Madinah mengeksekusi Abu Baihas sekitar tahun 94 H.</p>"
+ },
+ "al-Yaman bin Ri'ab": {
+  "ar": "اليمان بن رئاب",
+  "w": "w. akhir abad ke-2 H",
+  "ket": "<p>Penulis kitab maqalat awal dari kalangan Khawarij Baihasiah yang kemudian sering dinukil oleh al-Asy'ari dan asy-Syahrastani dalam merekam ajaran aliran-aliran kalam terdahulu, termasuk riwayat tentang 'Ubaid al-Mukta'ib dan para pengikutnya.</p>"
+ },
+ "al-Yaman bin Ribab": {
+  "ar": "اليمان بن رباب الخارجي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Al-Yaman bin Ribab, penulis kitab maqalat dan pemikir dari kalangan Khawarij yang kerap dikutip al-Asy'ari dan asy-Syahrastani. Catatan-catatannya tentang rincian pandangan Baihasiyah, Shufriyah, dan Syabibiyah menjadi salah satu sumber penting bagi para penulis kitab firaq.</p>"
+ },
+ "'Ali al-Aswari": {
+  "ar": "علي الأسواري",
+  "w": "w. ±240 H",
+  "ket": "<p>'Ali al-Aswari, murid terkemuka an-Nazhzham dan salah seorang tokoh Mu'tazilah Bashrah abad ketiga hijriah yang mendirikan aliran Aswariyah. Ia mengikuti pendapat an-Nazhzham bahwa Allah tidak disifati mampu berbuat kezaliman, lalu menambahkan bahwa Allah juga tidak disifati mampu melakukan apa yang telah diketahui-Nya tidak akan Dia lakukan.</p>"
+ },
+ "'Ali al-Hadi": {
+  "ar": "أبو الحسن علي بن محمد الهادي النقي",
+  "w": "w. 254 H",
+  "ket": "<p>Putra Muhammad al-Jawad yang bergelar al-Hadi dan an-Naqi, imam kesepuluh dalam keyakinan Imamiyah Itsna 'Asyariyah. Beliau dipindahkan oleh khalifah al-Mutawakkil dari Madinah ke Samarra dan hidup dalam pengawasan hingga wafat serta dimakamkan di Samarra.</p>"
+ },
+ "'Ali ar-Ridha": {
+  "ar": "أبو الحسن علي بن موسى الرضا",
+  "w": "w. 203 H",
+  "ket": "<p>'Ali bin Musa al-Kazhim, ulama besar Ahlul Bait yang dihormati lintas mazhab dan diakui sebagai imam kedelapan oleh Syiah Imamiyah Itsna 'Asyariyah. Khalifah al-Ma'mun sempat mengangkatnya sebagai putra mahkota di Khurasan sebelum ia wafat di Thus pada tahun 203 H.</p>"
+ },
+ "'Ali bin Abi Thalib": {
+  "ar": "علي بن أبي طالب رضي الله عنه",
+  "w": "w. 40 H",
+  "ket": "<p>Khalifah keempat kaum Muslimin, sepupu dan menantu Nabi ﷺ, serta salah satu sahabat yang dijamin masuk surga. Ahlussunnah bersepakat menetapkan keabsahan kekhalifahannya dan menilai beliau berada di pihak yang benar dalam perselisihan melawan Mu'awiyah di Shiffin.</p>"
+ },
+ "'Ali Zainal 'Abidin": {
+  "ar": "علي بن الحسين بن علي بن أبي طالب (زين العابدين)",
+  "w": "w. 94 H",
+  "ket": "<p>'Ali bin al-Husain bin 'Ali bin Abi Thalib, cicit Nabi ﷺ yang selamat dari peristiwa Karbala karena sedang sakit. Ia ulama besar Madinah yang dikenal sangat saleh dan ahli ibadah hingga dijuluki <em>Zainal 'Abidin</em> serta dihormati tinggi oleh Ahlussunnah maupun kalangan Syiah.</p>"
+ },
+ "'Ammar as-Sabathi": {
+  "ar": "عمار بن موسى الساباطي الكوفي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Periwayat hadits dan faqih Syiah Kufah yang mulanya mengikuti aliran Fathiyah ('Abdullah al-Afthah) sehingga al-Asy'ari menyebut kelompok itu 'Ammariyah, lalu dalam laporan asy-Syahrastani disebut ikut berkumpul mendukung Musa al-Kazhim setelah wafatnya 'Abdullah.</p>"
+ },
+ "'Amr bin 'Ubaid": {
+  "ar": "أبو عثمان عمرو بن عبيد بن باب",
+  "w": "w. 144 H",
+  "ket": "<p>Abu 'Utsman 'Amr bin 'Ubaid, tokoh Mu'tazilah generasi pertama di Bashrah bersama Washil bin 'Atha'. Dikenal sangat zuhud dan dekat dengan khalifah Abu Ja'far al-Manshur. Para ahli hadits meninggalkan riwayatnya karena paham qadarnya.</p>"
+ },
+ "'Amr bin al-'Ash": {
+  "ar": "أبو عبد الله عمرو بن العاص السهمي",
+  "w": "w. 43 H",
+  "ket": "<p>Sahabat Nabi ﷺ yang dikenal cerdas dalam diplomasi dan panglima penaklukan Mesir. Dalam kisah yang dinukil asy-Syahrastani, ia mengajukan pertanyaan kritis tentang qadar kepada Abu Musa al-Asy'ari dan terdiam menerima jawabannya.</p>"
+ },
+ "'Amr bin Dzarr": {
+  "ar": "أبو ذر عمرو بن ذر الهمداني الكوفي",
+  "w": "w. 153 H",
+  "ket": "<p>'Amr bin Dzarr bin 'Abdillah al-Hamdani, ulama hadits dan pemberi nasihat yang sangat fasih di Kufah, putra Dzarr bin 'Abdillah. Ia dikenal tsiqah dalam riwayat meski dicatat oleh sebagian ulama rijal memiliki pandangan <em>irja'</em> seperti kalangan fuqaha Kufah.</p>"
+ },
+ "'Amr bin Murrah": {
+  "ar": "أبو عبد الله عمرو بن مرة الجملي الكوفي",
+  "w": "w. 116 H",
+  "ket": "<p>Abu 'Abdillah 'Amr bin Murrah al-Jamali al-Kufi, tabi'in terpercaya dan perawi hadits utama dalam kutubus sittah. Meski sebagian sumber rijal menyinggung adanya sikap <em>irja'</em> padanya dalam arti tidak mengafirkan pelaku dosa besar, para imam hadits bersepakat atas kejujuran dan ketsiqahannya.</p>"
+ },
+ "an-Najjar": {
+  "ar": "أبو عبد الله الحسين بن محمد النجار",
+  "w": "w. ±220 H",
+  "ket": "<p>Abu 'Abdillah al-Husain bin Muhammad an-Najjar, pendiri aliran Najjariyah di Rayy. Ia mengambil jalan tengah yang khas: dalam sifat Allah cenderung mendekati Mu'tazilah, namun dalam penciptaan perbuatan hamba ia menolak Qadariyah dan menetapkan perbuatan hamba diciptakan Allah.</p>"
+ },
+ "an-Naubakhti": {
+  "ar": "أبو محمد الحسن بن موسى النوبختي",
+  "w": "w. ±310 H",
+  "ket": "<p>Abu Muhammad al-Hasan bin Musa an-Naubakhti, mutakallim dan penulis kitab <em>Firaq asy-Syi'ah</em> dari kalangan Imamiyah sendiri. Karyanya menjadi rujukan penting untuk membandingkan laporan kitab firaq Ahlussunnah tentang cabang-cabang Syiah awal.</p>"
+ },
+ "an-Nazhzham": {
+  "ar": "إبراهيم بن سيار النظام",
+  "w": "w. ±231 H",
+  "ket": "<p>Abu Ishaq Ibrahim bin Sayyar an-Nazhzham, murid Abul Hudzail dan guru al-Jahizh. Tokoh Mu'tazilah Bashrah yang paling banyak bersentuhan dengan filsafat; dikenal dengan pendapat-pendapat menyendiri seperti penolakan atom dan teori <em>ash-sharfah</em> dalam i'jaz Al-Qur'an.</p>"
+ },
+ "ar-Raghib al-Ashfahani": {
+  "ar": "أبو القاسم الحسين بن محمد الراغب الأصفهاني",
+  "w": "w. ±502 H",
+  "ket": "<p>Abul Qasim al-Husain bin Muhammad ar-Raghib al-Ashfahani, pakar bahasa Arab, sastra, dan tafsir dari Isfahan yang menetap di Baghdad. Karyanya <em>al-Mufradat fi Gharib al-Qur'an</em> menjadi rujukan utama para ulama untuk membedakan nuansa makna kosakata Al-Qur'an seperti <em>din</em>, <em>millah</em>, <em>syir'ah</em>, dan <em>minhaj</em>.</p>"
+ },
+ "as-Sam'ani": {
+  "ar": "أبو سعد عبد الكريم بن محمد السمعاني",
+  "w": "506–562 H",
+  "ket": "<p>Abu Sa'd 'Abdul Karim as-Sam'ani dari Marw, ahli hadits dan sejarawan besar penulis <em>al-Ansab</em>. Ia sezaman dan pernah bertemu langsung dengan asy-Syahrastani; catatannya menjadi salah satu sumber awal mengenai isu kecenderungan asy-Syahrastani kepada Isma'iliyah.</p>"
+ },
+ "as-Sayyid al-Himyari": {
+  "ar": "إسماعيل بن محمد الحميري (السيد الحميري)",
+  "w": "w. 173 H",
+  "ket": "<p>Penyair Syiah ternama di Kufah dan Bashrah pada akhir masa Umayyah hingga awal Abbasiyah. Semula ia penganut Kaisaniyah yang meyakini Muhammad bin al-Hanafiyah masih hidup di Gunung Radhwa, lalu menurut sumber Imamiyah ia beralih mengikuti Ja'far ash-Shadiq.</p>"
+ },
+ "ash-Shahib bin 'Abbad": {
+  "ar": "أبو القاسم إسماعيل الصاحب بن عباد",
+  "w": "w. 385 H",
+  "ket": "<p>Wazir besar Dinasti Buwaihi di Rayy dan Isfahan, sastrawan ulung, dan pelindung utama ulama Mu'tazilah abad keempat hijriah—termasuk mengangkat al-Qadhi 'Abdul Jabbar menjadi hakim agung. Pada masanya ilmu kalam Mu'tazilah mengalami puncak dukungan politik terakhir sebelum meredup.</p>"
+ },
+ "asy-Shahib bin 'Abbad": {
+  "ar": "الصاحب إسماعيل بن عباد",
+  "w": "w. 385 H",
+  "ket": "<p>Isma'il bin 'Abbad ath-Thalaqani, sastrawan besar dan wazir Bani Buwaih di Rayy dan Isfahan. Ia penganut setia Mu'tazilah aliran Bahsyamiyah yang menunjuk al-Qadhi 'Abdul Jabbar sebagai hakim agung sehingga mazhab Abu Hasyim tersebar luas.</p>"
+ },
+ "asy-Sya'bi": {
+  "ar": "أبو عمرو عامر بن شراحيل الشعبي",
+  "w": "w. 103 H",
+  "ket": "<p>Abu 'Amr 'Amir bin Syarahil asy-Sya'bi, pemuka tabi'in, ahli fikih, dan qadhi Kufah yang bertemu ratusan sahabat. Ia justru dikenal sering melontarkan kritik tajam terhadap kalangan ghulat Syiah, sehingga penyebutannya sebagai bagian dari Syiah dalam daftar klasik perlu ditahqiq.</p>"
+ },
+ "asy-Syahrastani": {
+  "ar": "أبو الفتح محمد بن عبد الكريم الشهرستاني",
+  "w": "w. 548 H",
+  "ket": "<p>Abul Fath Muhammad bin 'Abdul Karim asy-Syahrastani (479–548 H), mutakallim Asy'ari dan faqih Syafi'i dari Syahrastan, Khurasan. Belajar kepada murid-murid al-Juwaini, mengajar di Nizhamiyah Baghdad. Karyanya antara lain <em>al-Milal wan-Nihal</em>, <em>Nihayat al-Iqdam fi 'Ilm al-Kalam</em>, dan tafsir <em>Mafatih al-Asrar</em>.</p>"
+ },
+ "asy-Syaikh al-Mufid": {
+  "ar": "الشيخ المفيد محمد بن محمد بن النعمان",
+  "w": "w. 413 H",
+  "ket": "<p>Abu 'Abdillah Muhammad bin Muhammad an-Nu'man yang bergelar asy-Syaikh al-Mufid, tokoh besar kalam dan fikih Imamiyah di Baghdad. Melalui karya seperti <em>Awa'il al-Maqalat</em>, ia memadukan akidah imamah Imamiyah dengan metode kalam rasional yang dekat dengan Mu'tazilah Baghdad.</p>"
+ },
+ "asy-Syaikh ash-Shaduq": {
+  "ar": "أبو جعفر محمد بن علي بن بابويه القمي الصدوق",
+  "w": "w. 381 H",
+  "ket": "<p>Ulama hadits dan akidah terkemuka Imamiyah Itsna 'Asyariyah dari Qum, penulis <em>Man La Yahdhuruhu al-Faqih</em>, <em>al-I'tiqadat</em>, dan <em>Kamal ad-Din wa Tamam an-Ni'mah</em>. Ia berjasa besar merumuskan pembelaan riwayat atas doktrin kegaiban imam kedua belas dan batas-batas <em>taqiyyah</em> serta <em>bada'</em>.</p>"
+ },
+ "asy-Syaikh ath-Thusi": {
+  "ar": "أبو جعفر محمد بن الحسن الطوسي",
+  "w": "w. 460 H",
+  "ket": "<p>Abu Ja'far Muhammad bin al-Hasan ath-Thusi yang bergelar Syaikh ath-Tha'ifah di kalangan Imamiyah. Ia menyusun dua dari empat kitab hadits utama Imamiyah, tafsir <em>at-Tibyan</em>, dan kitab kalam; ia juga menegaskan keutuhan Al-Qur'an dan mendirikan pusat keilmuan Najaf.</p>"
+ },
+ "asy-Syari'i": {
+  "ar": "أبو محمد الحسن بن محمد الشريعي",
+  "w": "abad ke-3 H",
+  "ket": "<p>Tokoh ghulat abad ketiga hijriah yang kepadanya dinisbahkan aliran Syari'iyah. Menurut al-Asy'ari dan al-Baghdadi, ia mengajarkan paham <em>hulul</em> pada lima sosok Ahlul Bait dan mengaku memperoleh kedudukan khusus, lalu diikuti oleh sebagian tokoh sesudahnya seperti an-Numairi.</p>"
+ },
+ "asy-Syarif al-Murtadha": {
+  "ar": "الشريف المرتضى علي بن الحسين الموسوي",
+  "w": "w. 436 H",
+  "ket": "<p>'Ali bin al-Husain al-Musawi yang bergelar asy-Syarif al-Murtadha dan 'Alamul Huda, murid utama asy-Syaikh al-Mufid di Baghdad. Ia terkenal sebagai mutakallim Imamiyah yang tegas menolak tasybih serta menolak keras anggapan adanya pengubahan (<em>tahrif</em>) Al-Qur'an.</p>"
+ },
+ "at-Tirmidzi": {
+  "ar": "أبو عيسى محمد بن عيسى الترمذي",
+  "w": "w. 279 H",
+  "ket": "<p>Abu 'Isa Muhammad bin 'Isa at-Tirmidzi, imam hadits terkemuka penyusun <em>al-Jami'</em> (<em>Sunan at-Tirmidzi</em>). Melalui kitabnya diriwayatkan hadits perpecahan umat dengan redaksi <em>ma ana 'alaihi wa ashhabi</em> disertai keterangan derajat haditsnya.</p>"
+ },
+ "'Athiyah bin al-Aswad": {
+  "ar": "عطية بن الأسود الحنفي",
+  "w": "abad ke-1 H",
+  "ket": "<p>'Athiyah bin al-Aswad al-Hanafi, salah satu panglima Khawarij yang semula bergabung dengan Nafi' bin al-Azraq, lalu memisahkan diri karena menolak pengafiran atas kaum <em>qa'adah</em>. Ia kemudian bergabung dengan Najdah bin 'Amir di Yamamah sebelum berpisah lagi ke Sijistan dan melahirkan cabang 'Athawiyah.</p>"
+ },
+ "az-Zamakhsyari": {
+  "ar": "أبو القاسم محمود بن عمر الزمخشري",
+  "w": "w. 538 H",
+  "ket": "<p>Abul Qasim Mahmud az-Zamakhsyari dari Khwarazm, pakar bahasa dan penulis tafsir <em>al-Kasysyaf</em>. Seorang Mu'tazili yang terang-terangan; tafsirnya dipakai luas karena keindahan analisis balaghahnya, dengan catatan atas paham i'tizalnya.</p>"
+ },
+ "az-Zubair bin al-'Awwam": {
+  "ar": "الزبير بن العوام الأسدي القرشي",
+  "w": "w. 36 H",
+  "ket": "<p>Sepupu Nabi ﷺ dari jalur bibinya Shafiyyah binti 'Abdul Muththalib, dijuluki <em>Hawariy</em> (pembela setia) Rasulullah ﷺ, dan termasuk sepuluh sahabat yang dijamin surga. Ia mundur dari medan Perang Jamal setelah diingatkan 'Ali tentang sabda Nabi ﷺ, lalu dibunuh secara curang oleh Ibnu Jurmuz di Wadi as-Siba'.</p>"
+ },
+ "Basyar bin Burd": {
+  "ar": "بشار بن برد العقيلي",
+  "w": "w. 167 H",
+  "ket": "<p>Penyair buta kenamaan awal masa 'Abbasiyah di Bashrah. Para penulis firaq seperti al-Baghdadi mencatat sebagian syairnya yang membela pengutamaan api atas tanah, sehingga ia kerap dijadikan contoh nyata hidupnya kembali logika syubhat Iblis.</p>"
+ },
+ "Bayan bin Sam'an": {
+  "ar": "بيان بن سمعان التميمي (النهدي)",
+  "w": "w. 119 H",
+  "ket": "<p>Pendiri aliran Bayaniyah dari kalangan Ghulat di Kufah yang mengklaim menerima wasiat imamah dari Abu Hasyim bin Muhammad bin al-Hanafiyah, bahkan mengaku nabi dan membawa ajaran penyerupaan ekstrem. Ia dihukum mati oleh gubernur Iraq Khalid bin 'Abdullah al-Qasri pada tahun 119 H.</p>"
+ },
+ "Bisyr al-Marisi": {
+  "ar": "أبو عبد الرحمن بشر بن غياث المريسي",
+  "w": "w. 218 H",
+  "ket": "<p>Abu 'Abdurrahman Bisyr bin Ghiyats al-Marisi, ahli kalam dan fikih di Baghdad yang dekat dengan istana al-Ma'mun pada masa <em>mihnah</em>. Dalam soal kehendak Allah yang meliputi kebaikan dan keburukan serta kemakhlukan Al-Qur'an, pandangannya sangat dekat dengan al-Husain an-Najjar dan Jahm bin Shafwan.</p>"
+ },
+ "Bisyr bin al-Mu'tamir": {
+  "ar": "بشر بن المعتمر",
+  "w": "w. 210 H",
+  "ket": "<p>Bisyr bin al-Mu'tamir, pendiri aliran Mu'tazilah Baghdad. Dikenal dengan teori <em>tawallud</em> (perbuatan yang lahir dari perbuatan lain) dan syair-syair kalamnya.</p>"
+ },
+ "Dawud al-Jawaribi": {
+  "ar": "داود الجواربي",
+  "w": "abad ke-2/3 H",
+  "ket": "<p>Dawud al-Jawaribi, salah seorang tokoh yang dinisbahkan sebagai penganut tasybih paling nyata di kalangan Hasyawiyah. Kitab-kitab firaq menukil darinya pernyataan yang menggambarkan Allah dengan anggota tubuh sambil menempelkan ungkapan bahwa jisim-Nya tidak seperti jisim makhluk.</p>"
+ },
+ "Dawud azh-Zhahiri": {
+  "ar": "أبو سليمان داود بن علي الأصفهاني الظاهري",
+  "w": "202–270 H",
+  "ket": "<p>Abu Sulaiman Dawud bin 'Ali al-Ashfahani, pendiri mazhab Zhahiri di Baghdad yang berpegang kuat pada zahir teks Al-Qur'an dan Sunnah serta menolak qiyas fikih. Asy-Syahrastani memasukkannya dalam barisan kaum Salaf yang menetapkan sifat Allah tanpa takwil dan tanpa tasybih.</p>"
+ },
+ "Dawud bin 'Ali al-Ashfahani": {
+  "ar": "داود بن علي الأصفهاني الظاهري",
+  "w": "200–270 H",
+  "ket": "<p>Abu Sulaiman Dawud bin 'Ali al-Ashfahani, pendiri mazhab fikih Zhahiri di Baghdad. Asy-Syahrastani menempatkannya bersama Imam Ahmad bin Hanbal dalam barisan ulama Salaf yang beriman kepada ayat-ayat sifat sebagaimana datangnya tanpa menyerupakan Allah dengan makhluk dan tanpa menyelami takwil spekulatif.</p>"
+ },
+ "Dhirar bin 'Amr": {
+  "ar": "أبو عمرو ضرار بن عمرو الغطفاني",
+  "w": "w. ±200 H",
+  "ket": "<p>Mutakallim awal yang sempat bergaul dengan kalangan Mu'tazilah lalu memisahkan diri karena menyelisihi mereka dalam masalah perbuatan hamba. Ia menyatakan Allah menciptakan perbuatan hamba dan hamba mengusahakannya (<em>kasb</em>), tetapi juga membawa pendapat ganjil seperti menolak hakikat tubuh selain kumpulan sifat.</p>"
+ },
+ "Dzarr bin 'Abdillah al-Hamdani": {
+  "ar": "ذر بن عبد الله الهمداني المرهبي الكوفي",
+  "w": "w. ±90 H",
+  "ket": "<p>Dzarr bin 'Abdillah al-Hamdani, tabi'in Kufah yang masyhur sebagai ahli ibadah, orator fasih, dan perawi hadits yang tsiqah. Bersama putranya 'Amr, ia kerap disebut dalam sejarah <em>irja'</em> awal di Kufah karena sikapnya menahan diri dari mengafirkan pelaku dosa besar.</p>"
+ },
+ "Dzul Khuwaishirah": {
+  "ar": "ذو الخويصرة التميمي (حرقوص بن زهير)",
+  "w": "w. 38 H",
+  "ket": "<p>Lelaki dari Bani Tamim yang memprotes pembagian harta rampasan perang Hunain di hadapan Nabi ﷺ dengan ucapan \"berlaku adillah, wahai Muhammad\". Dalam hadits shahih, Nabi ﷺ mengabarkan bahwa dari benih sikapnya akan lahir kaum yang melesat keluar dari agama seperti anak panah menembus sasaran, yakni kaum Khawarij.</p>"
+ },
+ "Fakhruddin ar-Razi": {
+  "ar": "فخر الدين محمد بن عمر الرازي",
+  "w": "w. 606 H",
+  "ket": "<p>Fakhruddin ar-Razi, ulama besar Asy'ari, mufasir, dan mutakallim dari Rayy, penulis tafsir <em>Mafatih al-Ghaib</em> dan kitab firaq <em>I'tiqadat Firaq al-Muslimin wal-Musyrikin</em>. Ia banyak mengulas dan menimbang kembali metode pengelompokan firqah dalam <em>al-Milal</em>.</p>"
+ },
+ "Fathimah az-Zahra'": {
+  "ar": "فاطمة الزهراء بنت رسول الله صلى الله عليه وسلم",
+  "w": "w. 11 H",
+  "ket": "<p>Putri bungsu Nabi ﷺ, istri 'Ali bin Abi Thalib, dan ibunda al-Hasan serta al-Husain. Ia dijuluki penghulu perempuan penduduk surga; kisahnya meminta bagian tanah Fadak dan penjelasan hadits sedekah para nabi menjadi salah satu bahasan penting dalam sejarah awal Islam.</p>"
+ },
+ "Ghailan ad-Dimasyqi": {
+  "ar": "غيلان بن مسلم الدمشقي",
+  "w": "w. ±106 H",
+  "ket": "<p>Ghailan ad-Dimasyqi, penyebar paham Qadariyah di Syam sesudah Ma'bad al-Juhani. Pernah didebat oleh 'Umar bin 'Abdul 'Aziz, lalu dihukum mati pada masa Hisyam bin 'Abdul Malik setelah kembali menyebarkan pahamnya.</p>"
+ },
+ "Ghalib bin Syadzak": {
+  "ar": "غالب بن شاذك",
+  "w": "abad ke-2/3 H",
+  "ket": "<p>Ghalib bin Syadzak dari Sijistan, pemimpin cabang Athrafiyah yang sealiran dengan Hamziyah dalam paham qadar. Ia memberi uzur kepada penduduk daerah terpencil (<em>ashhabul athraf</em>) yang tidak mengetahui rincian syariat selama mereka menunaikan kewajiban yang dapat diketahui lewat akal.</p>"
+ },
+ "Ghassan al-Kufi": {
+  "ar": "غسان الكوفي",
+  "w": "w. abad ke-2 H",
+  "ket": "<p>Ghassan al-Kufi, pendiri cabang Ghassaniyah dari Murji'ah. Ia mendefinisikan iman sebagai pengenalan dan pengakuan secara global tanpa rincian, serta mengklaim bahwa pandangannya sama dengan mazhab Imam Abu Hanifah—klaim yang dibantah oleh al-Baghdadi dan asy-Syahrastani.</p>"
+ },
+ "Hafsh al-Fard": {
+  "ar": "أبو يحيى حفص الفرد",
+  "w": "w. ±205 H",
+  "ket": "<p>Abu Yahya Hafsh al-Fard, murid dan penerus utama Dhirar bin 'Amr. Semula ia dekat dengan Mu'tazilah di Bashrah sebelum beralih mengikuti Dhirar dalam masalah penciptaan perbuatan hamba dan indera keenam. Riwayat masyhur mencatat perdebatan kerasnya dengan Imam asy-Syafi'i di Mesir tentang kemakhlukan Al-Qur'an.</p>"
+ },
+ "Hafsh bin Abil Miqdam": {
+  "ar": "حفص بن أبي المقدام",
+  "w": "abad ke-2 H",
+  "ket": "<p>Hafsh bin Abil Miqdam, pendiri cabang Hafshiyah yang dinisbahkan kepada Ibadhiyah. Ia berpendapat bahwa batas antara iman dan syirik hanyalah pengenalan kepada Allah semata, sehingga siapa yang mengenal Allah lalu mengingkari rasul atau hari kiamat tetap disebut kafir bukan musyrik — pendapat menyimpang yang ditolak oleh mayoritas Ibadhiyah.</p>"
+ },
+ "Hamdan Qirmit": {
+  "ar": "حمدان بن الأشعث المعروف بقرمط",
+  "w": "abad ke-3 H",
+  "ket": "<p>Pemimpin dakwah Isma'iliyah awal di wilayah Sawad Kufah yang kepadanya dinisbahkan gerakan Qaramithah. Ia dan pengikutnya kemudian pecah dari pimpinan pusat Isma'iliyah yang melahirkan Daulah Fathimiyah, sehingga Qaramithah berkembang menjadi gerakan politik tersendiri yang radikal.</p>"
+ },
+ "Hammad bin Abi Sulaiman": {
+  "ar": "أبو إسماعيل حماد بن أبي سليمان الكوفي",
+  "w": "w. 120 H",
+  "ket": "<p>Abu Isma'il Hammad bin Abi Sulaiman al-Kufi, ahli fikih besar Kufah, murid paling menonjol Ibrahim an-Nakha'i sekaligus guru utama Imam Abu Hanifah selama delapan belas tahun. Ia termasuk perintis rumusan iman kalangan fuqaha Kufah yang kemudian diteruskan mazhab Hanafi.</p>"
+ },
+ "Hamzah bin Adrak": {
+  "ar": "حمزة بن أدرك الخارجي",
+  "w": "w. 213 H",
+  "ket": "<p>Hamzah bin Adrak (juga ditulis Adzarak atau Akrak), pemimpin cabang Hamziyah dari kalangan 'Ajaridah di Sijistan. Ia memimpin pemberontakan bersenjata selama lebih dari dua puluh tahun sejak masa Harun ar-Rasyid (179 H) hingga masa al-Ma'mun, dan memadukan paham Qadariyah dengan sikap keras terhadap anak-anak lawan.</p>"
+ },
+ "Harun ar-Rasyid": {
+  "ar": "هارون الرشيد العباسي",
+  "w": "w. 193 H",
+  "ket": "<p>Khalifah kelima Dinasti 'Abbasiyah (170–193 H) yang memimpin puncak kemakmuran Baghdad. Pada masanya Musa al-Kazhim dibawa dari Madinah ke Bashrah lalu dipenjarakan di Baghdad hingga wafat pada 183 H, peristiwa yang memicu lahirnya aliran Waqifah dan Qath'iyah di kalangan Syiah.</p>"
+ },
+ "Hazim bin 'Ali": {
+  "ar": "حازم بن علي (أو خازم)",
+  "w": "abad ke-2 H",
+  "ket": "<p>Hazim bin 'Ali (dalam <em>Maqalat</em> dan <em>al-Farq</em> nisbah alirannya ditulis Khazimiyah dengan huruf <em>kha'</em>), pendiri cabang Hazimiyah di Sijistan. Ia sependapat dengan Syu'aib dalam menetapkan takdir Allah, namun menonjolkan ajaran <em>muwafah</em> dan bersikap diam tidak mengafirkan Khalifah 'Ali secara terang-terangan.</p>"
+ },
+ "Hisyam al-Futhi": {
+  "ar": "أبو محمد هشام بن عمرو الفوطي",
+  "w": "w. ±218 H",
+  "ket": "<p>Tokoh Mu'tazilah Bashrah pada awal abad ketiga hijriah yang sangat berlebihan dalam paham qadar hingga menyelisihi guru-gurunya sendiri. Ia berpendapat tidak layak mengatakan Allah menyatukan hati hamba, dan menolak bahwa Allah mengetahui sesuatu sebelum sesuatu itu berwujud.</p>"
+ },
+ "Hisyam bin 'Abdul Malik": {
+  "ar": "هشام بن عبد الملك",
+  "w": "w. 125 H",
+  "ket": "<p>Khalifah Bani Umayyah (memerintah 105–125 H). Pada masanya Ghailan ad-Dimasyqi dihukum mati, dan Washil bin 'Atha' menyebarkan dakwahnya dari Bashrah.</p>"
+ },
+ "Hisyam bin 'Amr al-Fuwathi": {
+  "ar": "هشام بن عمرو الفوطي",
+  "w": "w. ±218 H",
+  "ket": "<p>Hisyam bin 'Amr al-Fuwathi, tokoh Mu'tazilah Bashrah dan murid Abul Hudzail al-'Allaf yang amat ekstrem dalam masalah qadar. Ia menolak penyandaran perbuatan seperti menyatukan hati dan mengunci hati kepada Allah di luar bacaan Al-Qur'an, serta mengingkari wujud surga dan neraka pada saat ini.</p>"
+ },
+ "Hisyam bin al-Hakam": {
+  "ar": "أبو محمد هشام بن الحكم الكوفي",
+  "w": "w. ±179 H",
+  "ket": "<p>Tokoh mutakallim Syiah Imamiyah generasi awal di Kufah dan Baghdad, murid Imam Ja'far ash-Shadiq dan terkenal pandai berdebat dengan tokoh-tokoh Mu'tazilah seperti Abul Hudzail al-'Allaf. Sumber firaq klasik menisbahkan kepadanya pemakaian kata <em>jism</em> bagi Allah, yang oleh ulama Imamiyah belakangan ditafsirkan sebagai sekadar \"sesuatu yang maujud\".</p>"
+ },
+ "Hisyam bin Salim al-Jawaliqi": {
+  "ar": "هشام بن سالم الجواليقي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Tokoh mutakallim Syiah awal di Kufah yang bersama Hisyam bin al-Hakam melahirkan sebutan al-Hasyimiyyun dalam kitab-kitab firaq. Al-Asy'ari dan al-Baghdadi menukil darinya paham bahwa Tuhan berbentuk seperti manusia berupa cahaya yang berkilau dan memiliki pancaindra, meski ia menafikan daging dan darah.</p>"
+ },
+ "Hurqush bin Zuhair": {
+  "ar": "حرقوص بن زهير السعدي",
+  "w": "w. 38 H",
+  "ket": "<p>Hurqush bin Zuhair as-Sa'di at-Tamimi (sebagian kitab firaq menisbahkannya al-Bajali), salah satu pemimpin utama Muhakkimah Ula yang terbunuh pada Perang Nahrawan tahun 38 H. Sebagian penulis firaq menyamakannya dengan Dzul Khuwaishirah atau Dzu Tsudayyah, meskipun sejumlah ahli hadits membedakan di antara ketiganya.</p>"
+ },
+ "Ibnu 'Abbas": {
+  "ar": "عبد الله بن عباس بن عبد المطلب",
+  "w": "w. 68 H",
+  "ket": "<p>'Abdullah bin 'Abbas, sepupu Nabi ﷺ yang dijuluki <em>Habrul Ummah</em> dan <em>Tarjumanul Qur'an</em> karena kedalaman ilmunya dalam tafsir dan fikih. Ia meriwayatkan kisah hari Kamis menjelang wafat Nabi ﷺ serta berdebat dengan kaum Khawarij Haruriyah di masa kekhalifahan 'Ali hingga ribuan orang rujuk.</p>"
+ },
+ "Ibnu ar-Rawandi": {
+  "ar": "أبو الحسين أحمد بن يحيى ابن الراوندي",
+  "w": "w. ±298 H",
+  "ket": "<p>Abul Husain Ahmad bin Yahya Ibnu ar-Rawandi, mutakallim yang semula bergabung dengan Mu'tazilah Baghdad lalu berbalik menyerang mereka melalui kitab <em>Fadhihat al-Mu'tazilah</em>. Nukilannya tentang para tokoh Mu'tazilah sering keras dan dibantah oleh al-Khayyath dalam kitab <em>al-Intishar</em>.</p>"
+ },
+ "Ibnu Furak": {
+  "ar": "الأستاذ أبو بكر محمد بن الحسن بن فورك",
+  "w": "w. 406 H",
+  "ket": "<p>Ulama besar mazhab Asy'ari, ahli hadits, dan ushul fikih di Naisabur. Penulis <em>Mujarrad Maqalat al-Asy'ari</em> dan <em>Musykil al-Hadits</em>; ia banyak berdebat melawan kaum Karramiyah di Khurasan hingga wafat pada tahun 406 H.</p>"
+ },
+ "Ibnu Hazm": {
+  "ar": "أبو محمد علي بن أحمد بن حزم الأندلسي",
+  "w": "w. 456 H",
+  "ket": "<p>Abu Muhammad 'Ali bin Ahmad bin Hazm dari Andalus, imam mazhab Zhahiri. Penulis <em>al-Fishal fil Milal wal Ahwa' wan Nihal</em> dan <em>al-Muhalla</em>. Kritiknya terhadap firqah-firqah tajam dan langsung.</p>"
+ },
+ "Ibnu Karram": {
+  "ar": "أبو عبد الله محمد بن كرام السجستاني",
+  "w": "w. 255 H",
+  "ket": "<p>Abu 'Abdillah Muhammad bin Karram as-Sijistani, pendiri aliran Karramiyah yang banyak berkembang di Khurasan. Ia dikenal sangat zuhud, namun pendapat kalamnya tentang iman sebagai pengakuan lisan semata dan penetapan sifat jismiyah banyak dikritik ulama Ahlussunnah.</p>"
+ },
+ "Ibnu Kullab": {
+  "ar": "أبو محمد عبد الله بن سعيد بن كلاب القطان",
+  "w": "w. ±241 H",
+  "ket": "<p>Mutakallim Ahlussunnah di Bashrah yang memelopori pembelaan akidah salaf tentang sifat-sifat Allah dan ketidakmakhlukan Al-Qur'an dengan susunan dalil akal. Ia membedakan antara kalam nafsi yang qadim dan bacaan lafaznya, sehingga menjadi jembatan penting sebelum lahirnya mazhab Asy'ariyah.</p>"
+ },
+ "Ibnu Qibah": {
+  "ar": "أبو جعفر محمد بن عبد الرحمن بن قبة الرازي",
+  "w": "w. ±319 H",
+  "ket": "<p>Abu Ja'far Muhammad bin 'Abdurrahman bin Qibah ar-Razi, mutakallim Imamiyah di Rayy yang semula berlatar belakang Mu'tazilah. Ia banyak menulis risalah bantahan untuk membela konsep imamah dan kema'shuman imam dengan kerangka penalaran kalam.</p>"
+ },
+ "Ibnu Qutaibah": {
+  "ar": "أبو محمد عبد الله بن مسلم بن قتيبة",
+  "w": "213–276 H",
+  "ket": "<p>Abu Muhammad 'Abdullah bin Muslim bin Qutaibah ad-Dinawari, ulama ahli hadits, bahasa, dan sastra di Baghdad. Dalam kitabnya <em>Ta'wil Mukhtalif al-Hadits</em> ia menulis bantahan tajam terhadap an-Nazhzham dan tokoh-tokoh Mu'tazilah yang mencela riwayat para sahabat serta mengingkari hadits-hadits shahih.</p>"
+ },
+ "Ibnu Sina": {
+  "ar": "أبو علي الحسين بن عبد الله بن سينا",
+  "w": "370–428 H",
+  "ket": "<p>Abu 'Ali al-Husain bin 'Abdullah bin Sina, filsuf dan tabib besar asal Bukhara, penulis <em>asy-Syifa'</em>, <em>an-Najah</em>, dan <em>al-Isyarat</em>. Asy-Syahrastani mencurahkan bagian luas di Jilid 3 <em>al-Milal wan-Nihal</em> untuk merangkum pikirannya, dan mengkritiknya dalam <em>Mushara'at al-Falasifah</em>.</p>"
+ },
+ "Ibnu Taimiyah": {
+  "ar": "تقي الدين أحمد بن عبد الحليم بن تيمية",
+  "w": "661–728 H",
+  "ket": "<p>Taqiyuddin Ahmad bin 'Abdul Halim bin Taimiyah al-Harrani ad-Dimasyqi, ulama besar mazhab Hanbali di Damaskus yang luas ilmunya dalam akidah, fikih, dan bantahan terhadap berbagai aliran. Fatwa-fatwa kerasnya mengenai Nushairiyah lahir dalam konteks politik dan akidah Syam abad ke-8 H di tengah ancaman invasi Mongol.</p>"
+ },
+ "Ibnur Rawandi": {
+  "ar": "أبو الحسين أحمد بن يحيى الراوندي",
+  "w": "w. ±298 H",
+  "ket": "<p>Abul Husain Ahmad bin Yahya ar-Rawandi, mutakallim asal Khurasan yang menetap di Baghdad. Semula ia termasuk kalangan Mu'tazilah, kemudian berbalik mengkritik mereka dan menulis berbagai karya kontroversial; dalam soal iman dan kufur ia sejalan dengan Bisyr al-Marisi bahwa iman adalah pembenaran hati dan lisan.</p>"
+ },
+ "Ibnus Subki": {
+  "ar": "تاج الدين عبد الوهاب بن علي السبكي",
+  "w": "727–771 H",
+  "ket": "<p>Tajuddin 'Abdul Wahhab bin 'Ali as-Subki, ahli fikih Syafi'i, ushul fikih, dan sejarawan di Damaskus, penulis <em>Thabaqat asy-Syafi'iyyah al-Kubra</em> dan <em>Jam'ul Jawami'</em>. Ia membela asy-Syahrastani dari tuduhan condong ke Bathiniyah.</p>"
+ },
+ "Ibrahim al-Imam": {
+  "ar": "إبراهيم بن محمد بن علي العباسي (إبراهيم الإمام)",
+  "w": "w. 132 H",
+  "ket": "<p>Putra Muhammad bin 'Ali al-'Abbasi dan kakak Abul 'Abbas as-Saffah. Ia memimpin gerakan dakwah Abbasiyah sepeninggal ayahnya dan mengutus Abu Muslim al-Khurasani ke Khurasan, sebelum ditangkap penguasa Umayyah Marwan bin Muhammad dan wafat di penjara Harran.</p>"
+ },
+ "Ibrahim bin 'Abdullah al-Hasani": {
+  "ar": "إبراهيم بن عبد الله بن الحسن المثنى",
+  "w": "w. 145 H",
+  "ket": "<p>Saudara Muhammad an-Nafs az-Zakiyyah dari keturunan al-Hasan bin 'Ali. Ia memimpin kebangkitan di Bashrah pada tahun 145 H melawan Khalifah Abu Ja'far al-Manshur dan gugur dalam pertempuran di Bakhamra tidak lama setelah saudaranya gugur di Madinah.</p>"
+ },
+ "Ibrahim bin Muhajir": {
+  "ar": "إبراهيم بن مهاجر النيسابوري",
+  "w": "abad ke-4 H",
+  "ket": "<p>Salah seorang syekh Karramiyah terkemuka di Naisabur pada paruh kedua abad ke-4 H. Al-Baghdadi mencatat dalam <em>al-Farq bayna al-Firaq</em> bahwa ia berdebat langsung dengannya pada tahun 370 H mengenai ukuran 'Arsy serta anggapan ganjil bahwa nama-nama Allah adalah sifat baru yang menempel pada jisim qadim.</p>"
+ },
+ "Idris bin 'Abdullah": {
+  "ar": "إدريس بن عبد الله بن الحسن",
+  "w": "w. 175 H",
+  "ket": "<p>Idris bin 'Abdullah bin al-Hasan al-Mutsanna, cucu al-Hasan bin 'Ali. Lolos dari pertempuran Fakh (169 H) lalu pergi ke Maghrib dan dibaiat kabilah Awrabah di Walili (172 H), mendirikan Daulah Idrisiyah. Wafat sekitar 175 H.</p>"
+ },
+ "'Ikrimah": {
+  "ar": "عكرمة مولى ابن عباس",
+  "w": "w. 105 H",
+  "ket": "<p>Abu 'Abdillah 'Ikrimah al-Barbari, budak yang dimerdekakan oleh sahabat Ibnu 'Abbas sekaligus murid utamanya dalam bidang tafsir dan hadits. Riwayatnya dipakai Imam al-Bukhari dalam <em>Shahih</em>-nya; tuduhan sebagian pihak bahwa ia menganut paham Khawarij telah dibantah dan diluruskan oleh banyak imam ahli hadits seperti al-Bukhari dan Ibnu Hajar.</p>"
+ },
+ "'Ilba' bin Dzira'": {
+  "ar": "العلباء بن ذراع الدوسي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Tokoh ghulat yang dinisbahkan kepada kabilah Daus atau Asad, pendiri aliran 'Ilba'iyah yang juga dikenal sebagai Dzammiyah. Ia mengutamakan 'Ali bin Abi Thalib di atas Nabi ﷺ hingga menuhankannya dan mencela Nabi ﷺ, paham yang ditolak tegas oleh Ahlussunnah maupun Syiah arus utama.</p>"
+ },
+ "Imam Ahmad bin Hanbal": {
+  "ar": "أبو عبد الله أحمد بن محمد بن حنبل الشيباني",
+  "w": "164–241 H",
+  "ket": "<p>Abu 'Abdullah Ahmad bin Hanbal, imam ahli hadits dan pendiri mazhab Hanbali. Ia menjadi simbol keteguhan Ahlussunnah pada peristiwa <em>mihnah</em> dalam menolak paham kemakhlukan Al-Qur'an serta menyusun bantahan keras terhadap ajaran Jahmiyah.</p>"
+ },
+ "Imam al-Bukhari": {
+  "ar": "أبو عبد الله محمد بن إسماعيل البخاري",
+  "w": "w. 256 H",
+  "ket": "<p>Abu 'Abdillah Muhammad bin Isma'il al-Bukhari, imam besar ahli hadits asal Bukhara dan penyusun <em>al-Jami' ash-Shahih</em> (<em>Shahih al-Bukhari</em>), kitab hadits paling shahih setelah Al-Qur'an. Riwayatnya tentang peristiwa Qirthas, Saqifah, dan Fadak menjadi pegangan utama ulama Ahlussunnah.</p>"
+ },
+ "Imam an-Nawawi": {
+  "ar": "أبو زكريا يحيى بن شرف النووي",
+  "w": "631–676 H",
+  "ket": "<p>Abu Zakariya Yahya bin Syaraf an-Nawawi dari Nawa, Damaskus, imam mazhab Syafi'i dan ahli hadits terkemuka. Karyanya <em>al-Minhaj</em> (syarah <em>Shahih Muslim</em>), <em>Riyadhush Shalihin</em>, dan <em>al-Arba'in an-Nawawiyah</em> menjadi pegangan luas Ahlussunnah, termasuk ulasannya atas hadits Jibril tentang Islam, Iman, dan Ihsan.</p>"
+ },
+ "Imam asy-Syafi'i": {
+  "ar": "أبو عبد الله محمد بن إدريس الشافعي",
+  "w": "150–204 H",
+  "ket": "<p>Abu 'Abdullah Muhammad bin Idris asy-Syafi'i, pendiri mazhab Syafi'i dan peletak dasar ilmu ushul fikih melalui kitab <em>ar-Risalah</em>. Selama menetap di Mesir, ia dikenal keras membela sunnah dan pernah berdebat langsung melawan Hafsh al-Fard tentang kemakhlukan Al-Qur'an.</p>"
+ },
+ "Imamul Haramain al-Juwaini": {
+  "ar": "إمام الحرمين أبو المعالي عبد الملك الجويني",
+  "w": "w. 478 H",
+  "ket": "<p>Abul Ma'ali 'Abdul Malik bin 'Abdullah al-Juwaini, ulama besar Asy'ari dan Syafi'i dari Naisabur, guru Imam al-Ghazali dan penulis <em>al-Irsyad</em> serta <em>asy-Syamil</em>. Dalam karya awalnya ia menerima teori <em>ahwal</em>, lalu menolaknya di akhir hayat.</p>"
+ },
+ "'Imran bin Hiththan": {
+  "ar": "عمران بن حطان السدوسي",
+  "w": "w. 84 H",
+  "ket": "<p>'Imran bin Hiththan as-Sadusi, penyair ulung, khatib, dan perawi hadits asal Bashrah yang kemudian menganut paham Khawarij Shufriyah. Bait syairnya yang memuji serangan Ibnu Muljam terhadap 'Ali sangat masyhur dan dibantah banyak ulama Ahlussunnah, meski sebagian ahli hadits tetap menerima riwayatnya karena kejujurannya.</p>"
+ },
+ "'Isa bin Musa": {
+  "ar": "عيسى بن موسى العباسي",
+  "w": "w. 167 H",
+  "ket": "<p>Keponakan Khalifah Abu Ja'far al-Manshur yang pernah menjabat gubernur Kufah dan panglima Bani 'Abbasiyah. Ia menumpas gerakan bersenjata Abul Khaththab al-Asadi di Kufah (138 H) serta pemberontakan Muhammad an-Nafs az-Zakiyyah di Madinah (145 H).</p>"
+ },
+ "Ishaq al-Ahmar": {
+  "ar": "إسحاق بن محمد النخعي الأحمر الكوفي",
+  "w": "w. 286 H",
+  "ket": "<p>Ishaq bin Muhammad an-Nakha'i al-Ahmar al-Kufi, tokoh ghulat abad ketiga hijriah yang menjadi rujukan aliran Ishaqiyah. Ibnu Hazm mencatat kitabnya <em>ash-Shirath</em>; bersama pengikut Muhammad bin Nushair ia diperselisihkan dalam hal bobot ajaran tentang unsur ketuhanan dan persekutuan dalam risalah.</p>"
+ },
+ "Ishaq bin Mahmasyadz": {
+  "ar": "أبو يعقوب إسحاق بن محمشاذ النيسابوري",
+  "w": "w. 383 H",
+  "ket": "<p>Abu Ya'qub Ishaq bin Mahmasyadz, pemuka Karramiyah yang sangat disegani di Naisabur pada abad ke-4 H dan dinisbahi cabang Ishaqiyah. Ia dikenal luas sebagai penceramah zuhud yang menarik banyak pengikut di Khurasan serta membela ajaran Muhammad bin Karram.</p>"
+ },
+ "Isma'il bin Ja'far": {
+  "ar": "إسماعيل بن جعفر الصادق",
+  "w": "w. ±138 H",
+  "ket": "<p>Putra sulung Ja'far ash-Shadiq yang wafat sebelum ayahnya. Kelompok Isma'iliyah berpendapat bahwa penetapan imamah tetap berada pada jalurnya dan berpindah kepada putranya, Muhammad bin Isma'il, sehingga memisahkan mereka dari jalur Musa al-Kazhim.</p>"
+ },
+ "Ja'far ash-Shadiq": {
+  "ar": "أبو عبد الله جعفر بن محمد الصادق",
+  "w": "w. 148 H",
+  "ket": "<p>Abu 'Abdillah Ja'far bin Muhammad al-Baqir, imam besar Ahlul Bait di Madinah yang menjadi guru bagi banyak ulama lintas mazhab. Wafatnya menjadi titik percabangan besar antara Imamiyah (melalui Musa al-Kazhim) dan Isma'iliyah (melalui Isma'il bin Ja'far); fikih Imamiyah dikenal dengan sebutan mazhab Ja'fari.</p>"
+ },
+ "Ja'far bin 'Ali al-Hadi": {
+  "ar": "جعفر بن علي الهادي",
+  "w": "w. 271 H",
+  "ket": "<p>Putra 'Ali al-Hadi dan saudara kandung al-Hasan al-'Askari. Setelah kakaknya wafat pada 260 H, ia menuntut hak warisan dan mengklaim imamah sehingga didukung sejumlah cabang Imamiyah saat itu, sementara kaum Itsna 'Asyariyah menolaknya dan memberinya julukan miring.</p>"
+ },
+ "Ja'far bin Harb": {
+  "ar": "أبو الفضل جعفر بن حرب الهمداني",
+  "w": "w. 236 H",
+  "ket": "<p>Abul Fadhl Ja'far bin Harb al-Hamadzani, tokoh Mu'tazilah Baghdad, murid Abu Musa al-Murdar dan guru Abu Ja'far al-Iskafi. Bersama Ja'far bin Mubasysyir ia dijuluki \"dua Ja'far\" (<em>al-Ja'faran</em>). Ia dikenal berilmu luas dan menulis bantahan terhadap kalangan Syiah Imamiyah serta banyak masalah kalam lainnya.</p>"
+ },
+ "Ja'far bin Mubasysyir": {
+  "ar": "أبو محمد جعفر بن مبشر الثقفي",
+  "w": "w. 234 H",
+  "ket": "<p>Abu Muhammad Ja'far bin Mubasysyir ats-Tsaqafi, salah seorang dari \"dua Ja'far\" dalam Mu'tazilah Baghdad, dikenal sangat keras dalam soal ancaman akhirat (<em>wa'id</em>) dan kezuhudannya. Ia memfasikkan pencuri sekecil apa pun, menganggap akal mampu mengetahui kekekalan siksa sebelum datangnya wahyu, dan menolak ijma' sahabat tentang had peminum khamar.</p>"
+ },
+ "Jabir al-Ju'fi": {
+  "ar": "جابر بن يزيد الجعفي",
+  "w": "w. 128 H",
+  "ket": "<p>Jabir bin Yazid al-Ju'fi al-Kufi, perawi asal Kufah yang banyak meriwayatkan dari Muhammad al-Baqir. Mayoritas ahli hadits Ahlussunnah melemahkan riwayatnya karena dituduh menganut paham <em>raj'ah</em> dan meriwayatkan hal-hal ganjil.</p>"
+ },
+ "Jabir bin Zaid": {
+  "ar": "أبو الشعثاء جابر بن زيد الأزدي",
+  "w": "w. 93 H",
+  "ket": "<p>Abusy Sya'tsa' Jabir bin Zaid al-Azdi al-'Umani, tabi'in besar ahli fikih dan hadits di Bashrah yang merupakan murid utama Ibnu 'Abbas. Riwayat haditsnya diterima luas oleh para imam Ahlussunnah, sementara ulama Ibadhiyah memandangnya sebagai imam perintis dan peletak dasar mazhab fikih mereka sebelum kepemimpinan dilanjutkan oleh muridnya, Abu 'Ubaidah Muslim bin Abi Karimah.</p>"
+ },
+ "Jahm bin Shafwan": {
+  "ar": "أبو محرز جهم بن صفوان السمرقندي",
+  "w": "w. 128 H",
+  "ket": "<p>Pendiri Jahmiyah dan juru tulis al-Harits bin Suraij yang memberontak di Khurasan pada akhir masa Bani Umayyah hingga dibunuh Salm bin Ahwaz di Merv tahun 128 H. Ia dikenal dengan paham <em>jabr</em> murni (manusia tak punya ikhtiar), penafian sifat Allah, kebinasaan surga-neraka, serta iman sebatas makrifat.</p>"
+ },
+ "Kahmas": {
+  "ar": "كهمس",
+  "w": "abad ke-2/3 H",
+  "ket": "<p>Nama yang digandengkan bersama Mudhar dalam nukilan kitab-kitab maqalat mengenai paham tasybih dan klaim melihat serta memeluk Tuhan di dunia. Para peneliti mencatat bahwa al-Asy'ari menisbahkannya secara hati-hati kepada sebagian pengikutnya, sehingga harus dibedakan dari perawi hadits terpercaya Kahmas bin al-Hasan al-Bashri.</p>"
+ },
+ "Kaisan": {
+  "ar": "كيسان",
+  "w": "abad ke-1 H",
+  "ket": "<p>Tokoh awal yang kepadanya aliran Kaisaniyah dinisbahkan. Kitab-kitab firaq berbeda riwayat tentang sosoknya: ada yang menyebutnya budak merdeka 'Ali bin Abi Thalib dan murid Muhammad bin al-Hanafiyah, ada pula yang menyebutnya julukan al-Mukhtar ats-Tsaqafi atau nama kepala pengawalnya, Abu 'Amrah Kaisan.</p>"
+ },
+ "Katsir an-Nawwa'": {
+  "ar": "كثير بن إسماعيل النواء الأبتر",
+  "w": "abad ke-2 H",
+  "ket": "<p>Katsir bin Isma'il an-Nawwa' (di sebagian naskah tertulis an-Nawi), dijuluki al-Abtar, tokoh Kufah yang dinisbahkan kepadanya cabang Butriyah dari Zaidiyah. Ia membenarkan kekhilafahan Abu Bakar dan 'Umar atas dasar kerelaan 'Ali bin Abi Thalib serta bersikap menahan diri (<em>tawaqquf</em>) terhadap 'Utsman.</p>"
+ },
+ "Khalaf al-Khariji": {
+  "ar": "خلف الخارجي",
+  "w": "abad ke-2/3 H",
+  "ket": "<p>Khalaf al-Khariji, pendiri cabang Khalafiyah di Kirman dan Makran. Ia berpisah dari Hamzah bin Adrak karena menolak paham Qadariyah dan menegaskan bahwa takdir baik dan buruk diciptakan Allah, sekaligus menyoroti kontradiksi Hamziyah dalam persoalan anak-anak kaum musyrik.</p>"
+ },
+ "Khalid bin 'Abdullah al-Qasri": {
+  "ar": "خالد بن عبد الله القسري",
+  "w": "w. 126 H",
+  "ket": "<p>Gubernur Irak pada masa Khalifah Hisyam bin 'Abdul Malik (105–120 H) yang dikenal tegas menjaga ketertiban wilayahnya. Pada tahun 119 H ia menangkap dan menghukum mati Bayan bin Sam'an bersama al-Mughirah bin Sa'id di Kufah karena ajaran ekstrem keduanya.</p>"
+ },
+ "Kutsayyir 'Azzah": {
+  "ar": "كثير بن عبد الرحمن الخزاعي (كثير عزة)",
+  "w": "w. 105 H",
+  "ket": "<p>Penyair Arab terkemuka pada masa Bani Umayyah yang terkenal dengan syair-syairnya tentang 'Azzah. Dalam akidah ia mengikuti Kaisaniyah, menggubah bait-bait terkenal yang memuji Muhammad bin al-Hanafiyah serta meyakini kegaibannya di Gunung Radhwa.</p>"
+ },
+ "Ma'bad al-Juhani": {
+  "ar": "معبد بن عبد الله الجهني",
+  "w": "w. ±80 H",
+  "ket": "<p>Ma'bad al-Juhani, orang pertama yang dikenal berbicara tentang penafian qadar di Bashrah, sebagaimana disebut dalam pembuka <em>Shahih Muslim</em> (kisah Yahya bin Ya'mar). Ia dihukum mati sekitar tahun 80 H setelah ikut dalam pemberontakan Ibnul Asy'ats.</p>"
+ },
+ "Ma'bad bin 'Abdurrahman": {
+  "ar": "معبد بن عبد الرحمن",
+  "w": "abad ke-2 H",
+  "ket": "<p>Ma'bad bin 'Abdurrahman, tokoh pendiri cabang Ma'badiyah dari Tsa'alibah. Ia menentang pendapat Tsa'labah tentang pemungutan zakat dari budak dan penyalurannya kepada mereka, sekaligus menolak pendapat Akhnasiyah yang membolehkan pernikahan perempuan Muslimah dengan lawan seagama yang mereka anggap musyrik.</p>"
+ },
+ "Mahmud al-Ghaznawi": {
+  "ar": "السلطان يمين الدولة محمود بن سبكتكين الغزنوي",
+  "w": "w. 421 H",
+  "ket": "<p>Penguasa besar Dinasti Ghaznawiyah (memerintah 388–421 H) yang menguasai Khurasan, Afghanistan, dan sebagian India utara. Pada awal kekuasaannya ia sempat mendukung kalangan Karramiyah di Naisabur sebelum kemudian mengekang mereka karena kegaduhan dan penentangan para ulama.</p>"
+ },
+ "Maimun bin Khalid": {
+  "ar": "ميمون بن خالد",
+  "w": "abad ke-2 H",
+  "ket": "<p>Maimun bin Khalid, pendiri cabang Maimuniyah dari kalangan 'Ajaridah di Khurasan. Ia menyelisihi rekan-rekan sekelompoknya dengan menganut paham Qadariyah ala Mu'tazilah dalam masalah perbuatan hamba. Jangan tertukar dengan Maimun lain yang berselisih dengan Ibrahim dalam kasus jual beli budak di bahasan Baihasiyah.</p>"
+ },
+ "Malik al-Asytar": {
+  "ar": "مالك بن الحارث الأشتر النخعي",
+  "w": "w. 38 H",
+  "ket": "<p>Malik bin al-Harits al-Asytar an-Nakha'i, panglima perang pemberani dan pendukung setia Khalifah 'Ali bin Abi Thalib. Dalam Perang Shiffin ia nyaris menembus pusat pasukan Syam sebelum dipaksa ditarik mundur akibat desakan kelompok yang menolak melanjutkan perang. Ia wafat dalam perjalanan saat diutus memimpin Mesir pada tahun 38 H.</p>"
+ },
+ "Malik bin Anas": {
+  "ar": "مالك بن أنس الأصبحي",
+  "w": "93–179 H",
+  "ket": "<p>Abu 'Abdillah Malik bin Anas, imam negeri Hijrah (Madinah) dan pendiri mazhab Maliki, penyusun kitab <em>al-Muwaththa'</em>. Ucapannya yang terkenal tentang ayat <em>istiwa'</em>—bahwa istiwa' itu diketahui maknanya, bagaimananya tidak diketahui, mengimaninya wajib, dan menanyakannya bid'ah—menjadi kaidah penting kaum Salaf dalam memahami ayat sifat.</p>"
+ },
+ "Marwan bin al-Hakam": {
+  "ar": "مروان بن الحكم بن أبي العاص الأموي",
+  "w": "w. 65 H",
+  "ket": "<p>Sepupu Khalifah 'Utsman bin 'Affan yang menjabat sekretaris di masa kekhalifahannya, lalu kelak menjadi khalifah keempat Bani Umayyah dan pendiri cabang Marwaniyah (memerintah 64–65 H). Namanya banyak disorot para pengkritik 'Utsman dalam kisruh politik menjelang fitnah besar.</p>"
+ },
+ "Marwan bin Muhammad": {
+  "ar": "مروان بن محمد بن مروان",
+  "w": "w. 132 H",
+  "ket": "<p>Marwan bin Muhammad (Marwan II), khalifah terakhir Bani Umayyah yang memerintah tahun 127–132 H. Masa pemerintahannya yang singkat diwarnai pemberontakan Khawarij Shufriyah dan Ibadhiyah di Irak, Jazirah, Yaman, dan Hijaz, serta kebangkitan gerakan Bani 'Abbasiyah yang akhirnya menumbangkannya di Mesir pada tahun 132 H.</p>"
+ },
+ "Mis'ar bin Fadaki": {
+  "ar": "مسعر بن فدكي التميمي",
+  "w": "abad ke-1 H",
+  "ket": "<p>Mis'ar bin Fadaki at-Tamimi, salah satu tokoh paling keras yang mendesak Khalifah 'Ali menerima tahkim di Shiffin lalu berbalik memberontak. Al-Asy'ari mencatat ia memimpin rombongan Khawarij dari Bashrah menuju Nahrawan dan terlibat dalam pembunuhan 'Abdullah bin Khabbab, lalu mundur menjelang pertempuran.</p>"
+ },
+ "Mu'ammar bin 'Abbad": {
+  "ar": "معمر بن عباد السلمي",
+  "w": "w. 215 H",
+  "ket": "<p>Tokoh Mu'tazilah Bashrah pada masa Harun ar-Rasyid dan al-Ma'mun yang dikenal dengan teori <em>ma'ani</em> (makna-makna tak berujung) untuk menjelaskan sebab perbedaan sifat benda-benda di alam. Banyak pendapatnya dinilai ganjil bahkan oleh sesama Mu'tazilah.</p>"
+ },
+ "Mu'ammar bin 'Abbad as-Sulami": {
+  "ar": "أبو المعتمر معمر بن عباد السلمي",
+  "w": "w. 215 H",
+  "ket": "<p>Abu al-Mu'tamir Mu'ammar bin 'Abbad as-Sulami, tokoh besar Mu'tazilah Bashrah yang sangat mendalam membahas hakikat jisim, <em>'aradh</em>, dan jiwa. Dikenal sebagai pendiri teori <em>al-ma'ani</em> yang berantai tanpa ujung dan berpandangan bahwa Allah hanya menciptakan jisim, sedangkan <em>'aradh</em> lahir dari tabiat jisim itu sendiri.</p>"
+ },
+ "Mu'awiyah bin Abi Sufyan": {
+  "ar": "معاوية بن أبي سفيان الأموي",
+  "w": "w. 60 H",
+  "ket": "<p>Sahabat penulis wahyu, gubernur Syam sejak masa 'Umar dan 'Utsman, lalu menjadi khalifah pertama Bani Umayyah setelah perdamaian tahun 41 H (<em>'Amul Jama'ah</em>) bersama al-Hasan bin 'Ali. Perselisihannya dengan 'Ali di Shiffin dinilai Ahlussunnah sebagai ijtihad yang keliru namun tanpa memfasikkan.</p>"
+ },
+ "Mudhar": {
+  "ar": "مضر",
+  "w": "abad ke-2/3 H",
+  "ket": "<p>Salah satu nama yang disebut al-Asy'ari dan asy-Syahrastani dalam riwayat tentang kelompok Hasyawiyah di Bashrah. Sebagian pengikut yang dinisbahkan kepadanya diriwayatkan membolehkan penyentuhan, jabat tangan, dan pelukan dengan Tuhan bagi orang-orang mukhlis di dunia dan akhirat.</p>"
+ },
+ "Muhammad al-Baqir": {
+  "ar": "أبو جعفر محمد بن علي الباقر",
+  "w": "w. 114 H",
+  "ket": "<p>Abu Ja'far Muhammad bin 'Ali Zainal 'Abidin, ulama besar tabi'in di Madinah yang dijuluki al-Baqir (penyingkap ilmu). Dihormati para ahli hadits Ahlussunnah sebagai periwayat tepercaya, dan diyakini sebagai imam kelima oleh Imamiyah Itsna 'Asyariyah serta Isma'iliyah.</p>"
+ },
+ "Muhammad al-Jawad": {
+  "ar": "أبو جعفر محمد بن علي الجواد التقي",
+  "w": "w. 220 H",
+  "ket": "<p>Putra 'Ali ar-Ridha yang bergelar al-Jawad dan at-Taqi, imam kesembilan dalam keyakinan Imamiyah Itsna 'Asyariyah. Karena ayahnya wafat ketika beliau masih kanak-kanak (sekitar delapan tahun), status imamahnya sempat menimbulkan perdebatan internal di kalangan Syiah tentang syarat usia baligh bagi seorang imam.</p>"
+ },
+ "Muhammad al-Mahdi al-Muntazhar": {
+  "ar": "أبو القاسم محمد بن الحسن المهدي المنتظر",
+  "w": "l. ±255 H",
+  "ket": "<p>Putra al-Hasan al-'Askari yang oleh Imamiyah Itsna 'Asyariyah diyakini sebagai imam kedua belas, al-Hujjah, al-Qa'im, dan al-Mahdi al-Muntazhar. Menurut keyakinan mereka, beliau menjalani <em>ghaibah shughra</em> (260–329 H) melalui empat utusan khusus lalu memasuki <em>ghaibah kubra</em> hingga kelak muncul menegakkan keadilan.</p>"
+ },
+ "Muhammad an-Nafs az-Zakiyyah": {
+  "ar": "محمد بن عبد الله بن الحسن المثنى (النفس الزكية)",
+  "w": "w. 145 H",
+  "ket": "<p>Muhammad bin 'Abdullah al-Mahdh, keturunan al-Hasan bin 'Ali yang dikenal alim, zuhud, dan sempat diharapkan banyak kalangan menjadi pemimpin umat. Ia bangkit melawan Khalifah Abu Ja'far al-Manshur di Madinah pada tahun 145 H hingga gugur dalam pertempuran, disusul saudaranya Ibrahim di Bashrah.</p>"
+ },
+ "Muhammad an-Nasafi": {
+  "ar": "محمد بن أحمد النسفي (البردعي)",
+  "w": "w. 332 H",
+  "ket": "<p>Dai besar Isma'iliyah di wilayah Khurasan dan Transoksiana (Ma Wara'an Nahr) pada masa Daulah Samaniyah. Penulis kitab <em>al-Mahshul</em> yang memadukan ajaran Isma'iliyah awal dengan filsafat Neoplatonisme tentang Akal Pertama dan Jiwa Semesta.</p>"
+ },
+ "Muhammad bin 'Ali al-'Abbasi": {
+  "ar": "محمد بن علي بن عبد الله بن العباس",
+  "w": "w. 125 H",
+  "ket": "<p>Cucu sahabat 'Abdullah bin 'Abbas dan ayah dari khalifah as-Saffah serta al-Manshur. Bermarkas di al-Humaimah, ia menghimpun jaringan dakwah rahasia dari pecahan Hasyimiyah dan mengirim para juru dakwah ke Khurasan untuk merintis berdirinya Daulah Abbasiyah.</p>"
+ },
+ "Muhammad bin 'Isa Barghuts": {
+  "ar": "أبو عبد الله محمد بن عيسى الملقب ببرغوث",
+  "w": "w. ±240 H",
+  "ket": "<p>Abu 'Abdullah Muhammad bin 'Isa yang dijuluki Barghuts, tokoh utama cabang Barghutsiyah dari aliran Najjariyah. Ia sepakat dengan al-Husain an-Najjar dalam sebagian besar pokok ajaran, namun menolak menyebut pengusaha perbuatan (<em>muktasib</em>) sebagai pelaku hakiki dan menisbahkan akibat turunan pada tabiat benda ciptaan Allah.</p>"
+ },
+ "Muhammad bin al-Haisham": {
+  "ar": "أبو عبد الله محمد بن الهيصم",
+  "w": "w. 409 H",
+  "ket": "<p>Abu 'Abdillah Muhammad bin al-Haisham, tokoh Karramiyah generasi mutakhir di Naisabur yang dinisbahi cabang Haishamiyah. Ia berupaya melunakkan ungkapan-ungkapan tajsim pendahulunya dengan menafikan batas ruang dan sentuhan fisik terhadap 'Arsy, sehingga asy-Syahrastani menilainya sebagai cabang Karramiyah yang paling dekat kepada Ahlussunnah.</p>"
+ },
+ "Muhammad bin al-Hanafiyah": {
+  "ar": "محمد بن علي بن أبي طالب (ابن الحنفية)",
+  "w": "w. 81 H",
+  "ket": "<p>Putra 'Ali bin Abi Thalib dari Khaulah binti Ja'far al-Hanafiyah. Dikenal alim dan warak; al-Mukhtar ats-Tsaqafi dan kelompok Kaisaniyah mengklaimnya sebagai imam dan Mahdi sesudah tragedi Karbala, meski beliau sendiri dikenal berlepas diri dari sikap melampaui batas para pengikutnya.</p>"
+ },
+ "Muhammad bin al-Hasan asy-Syaibani": {
+  "ar": "أبو عبد الله محمد بن الحسن الشيباني",
+  "w": "132–189 H",
+  "ket": "<p>Imam Abu 'Abdillah Muhammad bin al-Hasan asy-Syaibani, murid besar Imam Abu Hanifah dan Abu Yusuf, guru Imam asy-Syafi'i, serta pembuku utama fikih mazhab Hanafi melalui kitab-kitab <em>Zahir ar-Riwayah</em>. Ia termasuk imam Ahlussunnah yang kerap ikut disebut dalam daftar fuqaha Kufah.</p>"
+ },
+ "Muhammad bin al-Qasim ath-Thalaqani": {
+  "ar": "محمد بن القاسم بن علي العلوي صاحب الطالقان",
+  "w": "abad ke-3 H",
+  "ket": "<p>Pemimpin kebangkitan 'Alawi dari keturunan 'Ali Zainal 'Abidin yang muncul di Thalaqan, Khurasan, pada masa Khalifah al-Mu'tashim (219 H). Ia ditangkap dan dibawa ke Samarra lalu menghilang dari tahanan, sehingga sebagian Jarudiyah menganggapnya masih hidup dan menantinya.</p>"
+ },
+ "Muhammad bin an-Nu'man": {
+  "ar": "أبو جعفر محمد بن علي بن النعمان الأحول",
+  "w": "w. ±160 H",
+  "ket": "<p>Abu Ja'far Muhammad bin 'Ali bin an-Nu'man al-Ahwal al-Kufi, mutakallim Syiah terkemuka murid Muhammad al-Baqir dan Ja'far ash-Shadiq. Lawan-lawannya menjulukinya <em>Syaithan ath-Thaq</em> karena ketajamannya berdebat di pasar ath-Thaq Kufah, sedangkan kalangan Syiah menyebutnya <em>Mu'min ath-Thaq</em>.</p>"
+ },
+ "Muhammad bin Isma'il": {
+  "ar": "محمد بن إسماعيل بن جعفر الصادق",
+  "w": "w. ±193 H",
+  "ket": "<p>Putra Isma'il bin Ja'far dan cucu Ja'far ash-Shadiq yang menjadi poros aliran Mubarakiyah serta cikal bakal silsilah Isma'iliyah. Sebagian pengikutnya berhenti pada beliau dan meyakini ghaibah serta kembalinya sebagai al-Qa'im, sementara cabang Isma'iliyah selanjutnya meneruskan imamah pada keturunannya.</p>"
+ },
+ "Muhammad bin Ja'far ad-Dibaj": {
+  "ar": "محمد بن جعفر الصادق الملقب بالديباج",
+  "w": "w. 203 H",
+  "ket": "<p>Putra Ja'far ash-Shadiq yang dijuluki ad-Dibaj karena ketampanan dan kemuliaannya; aliran Syumaithiyah meyakini imamah berpindah kepadanya dan keturunannya. Ia sempat dibaiat di Makkah pada masa al-Ma'mun tahun 199 H sebelum akhirnya berdamai dan wafat di Jurjan.</p>"
+ },
+ "Muhammad bin Karram": {
+  "ar": "أبو عبد الله محمد بن كرام السجستاني",
+  "w": "w. 255 H",
+  "ket": "<p>Pendiri aliran Karramiyah asal Sijistan yang berpakaian zuhud dan menyebarkan ajarannya di Khurasan dan Ghur hingga wafat di Baitul Maqdis tahun 255 H. Ia menyatakan iman cukup dengan ikrar lisan, serta menisbahkan sifat-sifat jisim dan persentuhan dengan 'Arsy kepada Allah.</p>"
+ },
+ "Muhammad bin Maslamah": {
+  "ar": "محمد بن مسلمة الأنصاري",
+  "w": "w. 43 H",
+  "ket": "<p>Muhammad bin Maslamah al-Anshari <em>radhiyallahu 'anhu</em>, sahabat Nabi ﷺ dari kalangan Anshar yang ikut Perang Badar dan dipercaya oleh Khalifah 'Umar sebagai pengawas para gubernur. Pada masa fitnah sesudah terbunuhnya 'Utsman, ia memilih menyendiri di ar-Rabadzah dan mematahkan pedangnya agar tidak terlibat dalam perang sesama Muslim.</p>"
+ },
+ "Muhammad bin Nushair": {
+  "ar": "محمد بن نصير النميري",
+  "w": "w. ±270 H",
+  "ket": "<p>Tokoh abad ketiga hijriah yang hidup sejaman dengan al-Hasan al-'Askari. Dalam kitab-kitab firaq klasik, aliran Nushairiyah dinisbahkan kepadanya sebagai salah satu cabang ghulat yang meyakini penampakan sifat ketuhanan pada diri para imam.</p>"
+ },
+ "Muhammad bin Syabib": {
+  "ar": "محمد بن شبيب البصري",
+  "w": "w. ±230 H",
+  "ket": "<p>Muhammad bin Syabib al-Bashri, mutakallim Murji'ah Qadariyah murid an-Nazhzham dan guru sebagian tokoh kalam Baghdad. Ia mendefinisikan iman sebagai pengenalan dan pengakuan terhadap Allah, para rasul, dan ajaran yang disepakati kaum Muslimin, serta berpendapat bahwa iman dapat terbagi dan bertingkat-tingkat.</p>"
+ },
+ "Muharib bin Ditsar": {
+  "ar": "أبو مطرف محارب بن دثار السدوسي الكوفي",
+  "w": "w. 116 H",
+  "ket": "<p>Abu Mutharrif Muharib bin Ditsar as-Sadusi, tabi'in terpercaya dan hakim (qadhi) Kufah yang terkenal adil serta menjadi perawi dalam Shahih al-Bukhari dan Muslim. Dalam naskah digital <em>al-Milal</em> namanya tertulis keliru sebagai \"Muharib bin Ziyad\".</p>"
+ },
+ "Mukram bin 'Abdullah al-Bajali": {
+  "ar": "مكرم بن عبد الله البجلي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Mukram bin 'Abdullah al-Bajali (disebut juga Abu Mukram dalam <em>Maqalat</em> dan <em>al-Farq</em>), pendiri cabang Mukramiyah dari Tsa'alibah. Ia berpendapat bahwa pelaku dosa besar kafir bukan karena perbuatan maksiatnya semata, melainkan karena ketidaktahuannya kepada Allah saat bermaksiat, serta mengusung konsep <em>iman al-muwafah</em> (iman diukur pada akhir hayat).</p>"
+ },
+ "Muqatil bin Sulaiman": {
+  "ar": "مقاتل بن سليمان البلخي",
+  "w": "w. 150 H",
+  "ket": "<p>Abul Hasan Muqatil bin Sulaiman al-Balkhi, mufasir awal dari Khurasan yang banyak dikritik para ahli hadits dan penulis firaq karena tuduhan <em>tasybih</em> dan <em>irja'</em>. Asy-Syahrastani meluruskan bahwa nukilan yang benar darinya bukanlah penghapusan hukuman maksiat sama sekali, melainkan siksa sementara di atas shirath sebelum masuk surga.</p>"
+ },
+ "Musa al-Kazhim": {
+  "ar": "أبو الحسن موسى بن جعفر الكاظم",
+  "w": "w. 183 H",
+  "ket": "<p>Putra Ja'far ash-Shadiq yang dikenal karena kesabaran dan keluasan ibadahnya. Wafat di tahanan Baghdad pada masa Harun ar-Rasyid; diyakini sebagai imam ketujuh dalam silsilah Imamiyah Itsna 'Asyariyah, sedangkan kelompok yang berhenti pada beliau dikenal sebagai Waqifah atau Musawiyah.</p>"
+ },
+ "Mush'ab bin az-Zubair": {
+  "ar": "مصعب بن الزبير بن العوام",
+  "w": "w. 72 H",
+  "ket": "<p>Adik 'Abdullah bin az-Zubair dan gubernur Irak atas namanya. Pada tahun 67 H ia memimpin pasukan dari Bashrah untuk memerangi al-Mukhtar ats-Tsaqafi hingga menewaskannya di Kufah, lalu ia sendiri gugur dalam pertempuran melawan 'Abdul Malik bin Marwan.</p>"
+ },
+ "Muwais bin 'Imran": {
+  "ar": "مويس بن عمران البصري",
+  "w": "w. awal abad ke-3 H",
+  "ket": "<p>Mutakallim Bashrah dari kalangan Murji'ah Qadariyah yang disebut asy-Syahrastani sejalan dengan Abu Tsauban dalam definisi iman serta berpandangan bahwa bila Allah mengampuni seorang pelaku dosa di akhirat, Dia akan mengampuni pula semua orang yang serupa dengannya.</p>"
+ },
+ "Nafi' bin al-Azraq": {
+  "ar": "أبو راشد نافع بن الأزرق الحنفي",
+  "w": "w. 65 H",
+  "ket": "<p>Abu Rasyid Nafi' bin al-Azraq al-Hanafi, pendiri aliran Azariqah yang merupakan cabang Khawarij paling keras. Ia memimpin pemberontakan dari Bashrah menuju Ahwaz dan Persia pada masa 'Abdullah bin az-Zubair, memelopori pengafiran atas sesama Khawarij yang duduk tidak ikut berperang (<em>qa'adah</em>), serta terbunuh dalam pertempuran di Dulab tahun 65 H.</p>"
+ },
+ "Najdah bin 'Amir": {
+  "ar": "نجدة بن عامر الحنفي",
+  "w": "w. 72 H",
+  "ket": "<p>Najdah bin 'Amir al-Hanafi, pendiri cabang Najadat 'Adziriyah di Yamamah. Ia semula hendak bergabung dengan Azariqah, tetapi memisahkan diri setelah menolak sikap ekstrem Nafi' bin al-Azraq terhadap <em>qa'adah</em>. Ia sempat menguasai Yamamah, Bahrain, dan sebagian wilayah Hijaz sebelum terbunuh oleh pengikutnya sendiri, Abu Fudaik, pada tahun 72 H.</p>"
+ },
+ "Nashr bin Sayyar": {
+  "ar": "نصر بن سيار الليثي الكناني",
+  "w": "w. 131 H",
+  "ket": "<p>Nashr bin Sayyar al-Laitsi al-Kinani, gubernur terakhir Bani Umayyah di Khurasan pada masa Marwan bin Muhammad. Ia menghadapi tekanan berlipat dari perselisihan suku Arab, pemberontakan Khawarij Syaibaniyah, dan gerakan revolusi Abu Muslim al-Khurasani hingga wafat di Sawah saat mundur ke arah barat tahun 131 H.</p>"
+ },
+ "Nizar bin al-Mustanshir": {
+  "ar": "نزار بن المستنصر بالله",
+  "w": "w. 488 H",
+  "ket": "<p>Putra sulung Khalifah Fathimiyah al-Mustanshir Billah yang ditetapkan sebagai putra mahkota namun tersingkir dalam perebutan takhta di Kairo pada 487 H. Al-Hasan ash-Shabbah di Alamut tetap mengakui imamahnya, sehingga melahirkan cabang Isma'iliyah Nizariyah yang bertahan hingga kini.</p>"
+ },
+ "Nu'aim bin Hammad": {
+  "ar": "أبو عبد الله نعيم بن حماد الخزاعي المروزي",
+  "w": "w. 228 H",
+  "ket": "<p>Abu 'Abdillah Nu'aim bin Hammad al-Khuza'i, ahli hadits dan penyusun <em>Kitab al-Fitan</em> yang bermukim di Mesir dan wafat di penjara Baghdad saat peristiwa <em>mihnah</em> kemakhlukan Al-Qur'an. Sebagian penulis firaq menyandarkan tasybih kepadanya, tetapi para ahli hadits membelanya dari tuduhan penyerupaan yang ekstrem sembari mencatat sebagian kelemahan hafalannya.</p>"
+ },
+ "Nuruddin as-Salimi": {
+  "ar": "نور الدين عبد الله بن حميد السالمي",
+  "w": "1286–1332 H",
+  "ket": "<p>Nuruddin 'Abdullah bin Humaid as-Salimi, ulama besar, sejarawan, dan pembaru keilmuan Ibadhiyah di Oman pada abad ke-14 H. Karya-karyanya seperti <em>Tuhfatul A'yan</em>, <em>Masyariq Anwaril 'Uqul</em>, dan <em>Jauharun Nizham</em> menjadi rujukan utama dalam memahami ajaran Ibadhiyah arus utama dari sumber mereka sendiri.</p>"
+ },
+ "Pythagoras": {
+  "ar": "فيثاغورس الساموسي",
+  "w": "w. ±495 SM",
+  "ket": "<p>Filsuf dan ahli matematika Yunani kuno dari Samos yang memandang bilangan sebagai hakikat dasar segala sesuatu di alam semesta. Pemikirannya tentang bilangan satu hingga empat (<em>tetractys</em>) kelak banyak memengaruhi tradisi filsafat dan risalah bilangan di dunia Islam.</p>"
+ },
+ "Qais bin Abi Hazim": {
+  "ar": "قيس بن أبي حازم البجلي",
+  "w": "w. ±98 H",
+  "ket": "<p>Qais bin Abi Hazim al-Bajali, tabi'in senior Kufah (<em>mukhadhram</em>) yang hidup sejak masa Nabi ﷺ dan meriwayatkan hadits dari sepuluh sahabat yang dijamin surga. Riwayatnya diterima luas dalam kitab-kitab hadits shahih, meski sebagian ulama mencatat sikap kehati-hatian dan keengganannya terlibat dalam konflik bersenjata sesama sahabat.</p>"
+ },
+ "Qatadah": {
+  "ar": "قتادة بن دعامة السدوسي",
+  "w": "w. 117 H",
+  "ket": "<p>Abul Khaththab Qatadah bin Di'amah as-Sadusi, tabi'in ahli tafsir dan hadits di Bashrah, murid al-Hasan al-Bashri. Sebagian riwayat menyebut dialah yang pertama menamai kelompok 'Amr bin 'Ubaid sebagai Mu'tazilah.</p>"
+ },
+ "Qathari bin al-Fuja'ah": {
+  "ar": "قطري بن الفجاءة المازني",
+  "w": "w. ±78 H",
+  "ket": "<p>Abu Na'amah Qathari bin al-Fuja'ah al-Mazini, panglima perang, orator, dan penyair ulung yang dibaiat oleh Azariqah menggantikan Nafi' bin al-Azraq. Selama belasan tahun ia memimpin perlawanan gerilya di Persia dan Kirman melawan pasukan al-Muhallab bin Abi Shufrah hingga akhirnya terdesak ke Thabaristan dan terbunuh sekitar tahun 78 H.</p>"
+ },
+ "Qudaid bin Ja'far": {
+  "ar": "قديد بن جعفر",
+  "w": "w. abad ke-2 H",
+  "ket": "<p>Nama yang dicantumkan asy-Syahrastani di penghujung daftar para ulama hadits dan fikih yang pernah dinisbahi <em>irja'</em> karena tidak mengafirkan pelaku dosa besar serta tidak memvonis mereka kekal di neraka.</p>"
+ },
+ "Rasyid ath-Thusi": {
+  "ar": "رشيد الطوسي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Rasyid ath-Thusi dari wilayah Thus di Khurasan, pendiri cabang Rasyidiyah (dikenal pula sebagai 'Usyriyah) dari Tsa'alibah. Ia mempertahankan pendapat kewajiban setengah sepersepuluh (5%) untuk hasil pertanian yang diairi sungai dan saluran air, seraya berdalih bahwa selama ulama Tsa'alibah terdahulu tidak dibara'ahi, amalan mereka tetap boleh diikuti.</p>"
+ },
+ "Sa'd bin 'Ubadah": {
+  "ar": "سعد بن عبادة الخزرجي الأنصاري",
+  "w": "w. ±15 H",
+  "ket": "<p>Pemuka kabilah Khazraj dari kalangan Anshar di Madinah. Pada hari wafat Nabi ﷺ, kaum Anshar berkumpul di Saqifah Bani Sa'idah dan sempat mencalonkannya sebagai pemimpin sebelum mayoritas sahabat bersepakat membaiat Abu Bakr ash-Shiddiq.</p>"
+ },
+ "Sa'd bin Abi Waqqash": {
+  "ar": "سعد بن أبي وقاص الزهري",
+  "w": "w. 55 H",
+  "ket": "<p>Abu Ishaq Sa'd bin Abi Waqqash <em>radhiyallahu 'anhu</em>, salah seorang dari sepuluh sahabat yang dijamin surga, paman Nabi ﷺ dari pihak ibu, dan panglima penaklukan Irak dalam Perang Qadisiyah. Ketika terjadi fitnah besar di kalangan sahabat, ia memilih mengasingkan diri dari peperangan sebagaimana pesan kehati-hatian yang ia pegang.</p>"
+ },
+ "Sa'id bin Jubair": {
+  "ar": "أبو عبد الله سعيد بن جبير الأسدي الكوفي",
+  "w": "45–95 H",
+  "ket": "<p>Abu 'Abdillah Sa'id bin Jubair, pemuka tabi'in Kufah, ahli tafsir dan fikih yang menjadi murid paling utama sahabat Ibnu 'Abbas. Ia wafat dibunuh oleh al-Hajjaj bin Yusuf pada tahun 95 H; namanya masuk dalam daftar ahli hadits yang pernah dikaitkan dengan <em>irja'</em> awal karena tidak mengafirkan pelaku dosa besar.</p>"
+ },
+ "Salm bin Ahwaz al-Mazini": {
+  "ar": "سلم بن أحوز المازني",
+  "w": "w. ±130 H",
+  "ket": "<p>Salm bin Ahwaz al-Mazini, panglima pasukan Nashr bin Sayyar (gubernur Khurasan pada akhir masa Bani Umayyah). Ia menangkap Jahm bin Shafwan bersama kelompok al-Harits bin Suraij dan mengeksekusi Jahm di Marw sekitar tahun 128 H.</p>"
+ },
+ "Shalih bin 'Umar ash-Shalihi": {
+  "ar": "صالح بن عمر الصالحي (أبو الحسين الصالحي)",
+  "w": "w. abad ke-3 H",
+  "ket": "<p>Shalih bin 'Umar ash-Shalihi (disebut Abul Husain ash-Shalihi dalam <em>Maqalat</em>), pendiri cabang Shalihiyah yang memadukan paham <em>qadar</em> dan <em>irja'</em>. Ia membatasi iman semata-mata pada pengenalan kepada Allah secara mutlak dan kufur pada ketidaktahuan terhadap-Nya, bahkan menganggap shalat bukan ibadah melainkan sekadar ketaatan.</p>"
+ },
+ "Shalih bin Musarrih": {
+  "ar": "صالح بن مسرح التميمي",
+  "w": "w. 76 H",
+  "ket": "<p>Shalih bin Musarrih at-Tamimi, tokoh Khawarij yang dikenal tekun beribadah dan mengajar Al-Qur'an di kawasan al-Jazirah. Ia memberontak pada tahun 76 H di masa al-Hajjaj, terluka parah dalam pertempuran di dekat Jalula', dan mewasiatkan kepemimpinan pasukannya kepada Syabib bin Yazid.</p>"
+ },
+ "Shalih Qubbah": {
+  "ar": "صالح قبة",
+  "w": "w. abad ke-3 H",
+  "ket": "<p>Shalih Qubbah, mutakallim Qadariyah-Murji'ah abad ke-3 H yang sezaman dengan an-Nazhzham dan al-Jahizh. Selain memadukan <em>qadar</em> dan <em>irja'</em> bersama kelompok Abu Tsauban, ia juga dikenal dalam kitab-kitab kalam karena sejumlah pendapat uniknya mengenai hukum sebab-akibat.</p>"
+ },
+ "Sufyan ats-Tsauri": {
+  "ar": "سفيان بن سعيد الثوري",
+  "w": "97–161 H",
+  "ket": "<p>Abu 'Abdillah Sufyan bin Sa'id ats-Tsauri, imam besar ahli hadits, fikih, dan zuhud dari Kufah. Ia termasuk pemuka kaum Salaf yang menetapkan sifat-sifat Allah sebagaimana datangnya dalam Al-Qur'an dan Sunnah tanpa menyerupakan Allah dengan makhluk dan tanpa menyelami takwil yang dipaksakan.</p>"
+ },
+ "Sulaiman bin Jarir": {
+  "ar": "سليمان بن جرير الزيدي",
+  "w": "abad ke-2 H",
+  "ket": "<p>Mutakallim Zaidiyah asal Irak yang menjadi pendiri cabang Sulaimaniyah (Jaririyah). Ia berpendapat imamah sah melalui syura dan akad dua tokoh umat serta membenarkan kekhilafahan Abu Bakar dan 'Umar, tetapi mencela 'Utsman dan mengkritik keras paham <em>bada'</em> serta <em>taqiyyah</em>.</p>"
+ },
+ "Syabib bin Yazid asy-Syaibani": {
+  "ar": "أبو الصحاري شبيب بن يزيد الشيباني",
+  "w": "w. 77 H",
+  "ket": "<p>Abush Shahari Syabib bin Yazid bin Nu'aim asy-Syaibani, panglima Khawarij paling disegani pada masa al-Hajjaj. Menggantikan Shalih bin Musarrih, ia berkali-kali mengalahkan pasukan Umayyah hingga sempat memasuki Kufah sebelum akhirnya tenggelam di sungai Dujail (Ahwaz) pada tahun 77 H.</p>"
+ },
+ "Syaiban bin Salamah": {
+  "ar": "شيبان بن سلمة الخارجي",
+  "w": "w. 130 H",
+  "ket": "<p>Syaiban bin Salamah, pemimpin cabang Syaibaniyah dari Tsa'alibah yang memberontak di Khurasan pada akhir masa Bani Umayyah. Ia sempat bersekutu dengan Abu Muslim al-Khurasani dan 'Ali al-Kirmani melawan gubernur Umayyah Nashr bin Sayyar sebelum akhirnya terbunuh sekitar tahun 130 H. Keterlibatannya memicu perdebatan sengit soal sah tidaknya taubatnya.</p>"
+ },
+ "Syu'aib bin Muhammad": {
+  "ar": "شعيب بن محمد",
+  "w": "abad ke-2 H",
+  "ket": "<p>Syu'aib bin Muhammad, pendiri cabang Syu'aibiyah dari kalangan 'Ajaridah. Semula satu barisan dengan Maimun bin Khalid, lalu berlepas diri darinya setelah perdebatan tentang kehendak Allah yang bermula dari urusan utang-piutang; ia menegaskan Allah pencipta amal hamba dan hamba memiliki usaha.</p>"
+ },
+ "Syu'bah bin al-Hajjaj": {
+  "ar": "شعبة بن الحجاج العتكي",
+  "w": "w. 160 H",
+  "ket": "<p>Abu Bistham Syu'bah bin al-Hajjaj, dijuluki Amirul Mukminin dalam bidang hadits di Bashrah dan perintis disiplin kritik perawi (<em>al-jarh wat-ta'dil</em>). Dimasukkan sebagian penulis ke daftar <em>tasyayyu'</em> semata karena penghormatannya kepada 'Ali, padahal ia salah satu pilar hadits Ahlussunnah.</p>"
+ },
+ "Thalhah bin 'Ubaidillah": {
+  "ar": "طلحة بن عبيد الله التيمي القرشي",
+  "w": "w. 36 H",
+  "ket": "<p>Salah satu dari sepuluh sahabat yang dijamin masuk surga dan anggota dewan syura enam sahabat. Ia berangkat ke Bashrah bersama az-Zubair dan 'Aisyah menuntut pengusutan pembunuh 'Utsman, lalu gugur terkena panah dalam peristiwa Perang Jamal pada tahun 36 H.</p>"
+ },
+ "Thalq bin Habib": {
+  "ar": "طلق بن حبيب العنزي البصري",
+  "w": "w. ±90–100 H",
+  "ket": "<p>Thalq bin Habib al-'Anazi, tabi'in ahli ibadah dan qari terkenal di Bashrah yang masyhur dengan rumusan takwa yang indah. Sebagian ulama hadits mencatat adanya kecenderungan <em>irja'</em> pada ucapannya, sementara asy-Syahrastani menempatkannya di barisan ulama hadits yang menolak takfir atas dosa besar.</p>"
+ },
+ "Tsa'labah bin 'Amir": {
+  "ar": "ثعلبة بن عامر",
+  "w": "abad ke-2 H",
+  "ket": "<p>Tsa'labah bin 'Amir, pendiri cabang Tsa'alibah. Semula ia satu barisan dengan 'Abdul Karim bin 'Ajrad sebelum berpisah karena perbedaan pendapat mengenai status hukum anak-anak sebelum balig. Dari alirannya bercabang sejumlah kelompok kecil di kawasan Persia dan Khurasan, antara lain Akhnasiyah, Ma'badiyah, Rasyidiyah, Syaibaniyah, dan Mukramiyah.</p>"
+ },
+ "Tsumamah bin Asyras": {
+  "ar": "أبو معن ثمامة بن أشرس النميري",
+  "w": "w. 213 H",
+  "ket": "<p>Tokoh Mu'tazilah yang sangat dekat dengan istana al-Ma'mun dan berperan besar mendekatkan paham i'tizal ke kekuasaan. Dalam kalam ia berpendapat perbuatan yang lahir lewat sebab-akibat (<em>mutawallidat</em>) tidak memiliki pelaku, dan kaum kafir serta anak-anak kecil yang mati sebelum balig menjadi tanah di akhirat.</p>"
+ },
+ "'Ubaid al-Mukta'ib": {
+  "ar": "عبيد المكتئب",
+  "w": "w. abad ke-2 H",
+  "ket": "<p>'Ubaid al-Mukta'ib (sebagian naskah menyebutnya al-Mukattib), tokoh pendiri cabang 'Ubaidiyah dari Murji'ah. Ia berpendapat bahwa semua dosa selain syirik pasti diampuni bagi orang yang wafat di atas tauhid, dan dinisbahkan pula kepadanya sejumlah pernyataan yang condong kepada penyerupaan (<em>tasybih</em>).</p>"
+ },
+ "'Ubaidah bin Hilal al-Yasykuri": {
+  "ar": "عبيدة بن هلال اليشكري",
+  "w": "w. ±78 H",
+  "ket": "<p>'Ubaidah bin Hilal al-Yasykuri, salah satu panglima perang, orator, dan penyair terkemuka di barisan Azariqah sejak masa Nafi' bin al-Azraq hingga Qathari bin al-Fuja'ah. Setelah berselisih dengan Qathari, ia menyingkir ke benteng Qumis lalu dikepung pasukan Sufyan bin al-Abrad hingga terbunuh sekitar tahun 78 H.</p>"
+ },
+ "'Ubaidullah al-Mahdi": {
+  "ar": "عبيد الله المهدي بالله",
+  "w": "w. 322 H",
+  "ket": "<p>Pendiri Daulah Fathimiyah di Ifriqiyah (Tunisia modern) pada tahun 297 H/909 M yang mengakhiri masa para imam tersembunyi (<em>al-a'immah al-masturin</em>) dalam sejarah Isma'iliyah. Nasabnya kepada Isma'il bin Ja'far diyakini kaum Isma'iliyah namun diperselisihkan oleh para sejarawan Sunni dan 'Abbasiyah.</p>"
+ },
+ "Ubayy bin Ka'b": {
+  "ar": "أبي بن كعب الأنصاري الخزرجي",
+  "w": "w. ±30 H",
+  "ket": "<p>Abul Mundzir Ubayy bin Ka'b al-Anshari, sahabat terkemuka dari kalangan Anshar, juru tulis wahyu, dan dijuluki pemimpin para ahli qira'ah (<em>sayyidul qurra'</em>). Nabi ﷺ memujinya sebagai sahabat yang paling ahli dalam bacaan Al-Qur'an.</p>"
+ },
+ "'Umar bin 'Ubaidillah bin Ma'mar": {
+  "ar": "عمر بن عبيد الله بن معمر التيمي",
+  "w": "w. 82 H",
+  "ket": "<p>'Umar bin 'Ubaidillah bin Ma'mar at-Taimi al-Qurasyi, panglima perang dan dermawan terkemuka dari Bani Taim. Pada tahun 73 H ia diutus Khalifah 'Abdul Malik bin Marwan memimpin pasukan ke Bahrain dan berhasil menumpas pemberontakan Abu Fudaik. Dalam sebagian naskah cetak nisbahnya keliru tertulis at-Tamimi.</p>"
+ },
+ "'Umar bin al-Khaththab": {
+  "ar": "أبو حفص عمر بن الخطاب العدوي",
+  "w": "w. 23 H",
+  "ket": "<p>Khalifah Rasyid kedua (memerintah 13–23 H), sahabat utama yang dijuluki <em>al-Faruq</em>. Pada masanya wilayah Islam meluas ke Syam, Mesir, Iraq, dan Persia, lembaga negara dan peradilan ditata dengan rapi, sementara perbedaan para sahabat tetap terbatas pada cabang fikih tanpa menyentuh pokok akidah.</p>"
+ },
+ "'Urwah bin Hudair": {
+  "ar": "عروة بن حدير (عروة بن أدية)",
+  "w": "w. ±58 H",
+  "ket": "<p>'Urwah bin Hudair — juga dikenal sebagai 'Urwah bin Udayyah, saudara Mirdas Abu Bilal — disebut dalam riwayat sebagai orang pertama yang menghunus pedang menolak tahkim di Shiffin. Ia selamat dari Perang Nahrawan, dikenal sangat tekun berpuasa dan shalat malam, lalu dihukum mati pada masa Bani Umayyah karena sikap kerasnya.</p>"
+ },
+ "Usamah bin Zaid": {
+  "ar": "أسامة بن زيد بن حارثة الكلبي",
+  "w": "w. 54 H",
+  "ket": "<p>Sahabat muda kesayangan Nabi ﷺ, putra Zaid bin Haritsah. Menjelang wafat, Nabi ﷺ mengangkatnya pada usia belasan tahun sebagai panglima pasukan menuju perbatasan Syam; setelah beliau wafat, Abu Bakr ash-Shiddiq tetap memberangkatkan pasukan itu demi melaksanakan perintah Nabi ﷺ.</p>"
+ },
+ "'Utsman bin 'Affan": {
+  "ar": "أبو عمرو عثمان بن عفان الأموي",
+  "w": "w. 35 H",
+  "ket": "<p>Khalifah Rasyid ketiga (memerintah 23–35 H) yang dijuluki <em>Dzun-Nurain</em> karena menikahi dua putri Nabi ﷺ. Pada masanya Al-Qur'an disatukan dalam satu mushaf rujukan dan dakwah meluas hingga Afrika Utara serta Khurasan, sebelum ia wafat terbunuh secara zalim oleh kaum pemberontak di rumahnya.</p>"
+ },
+ "'Utsman bin Abish Shalt": {
+  "ar": "عثمان بن أبي الصلت",
+  "w": "abad ke-2 H",
+  "ket": "<p>'Utsman bin Abish Shalt (disebut pula ash-Shalt bin Abish Shalt), pendiri cabang Shaltiyah dari kalangan 'Ajaridah. Ia dikenal dengan pendapatnya yang berlepas diri dari anak-anak kecil milik orang yang masuk Islam hingga mereka dewasa, diajak kepada Islam, dan menyatakannya sendiri.</p>"
+ },
+ "'Utsman bin Hayyan al-Muzani": {
+  "ar": "عثمان بن حيان المزني",
+  "w": "abad ke-1 H",
+  "ket": "<p>'Utsman bin Hayyan al-Muzani, gubernur Madinah pada masa Khalifah al-Walid bin 'Abdul Malik (93–96 H). Ia menangkap Abu Baihas yang bersembunyi di Madinah, kerap berbincang dengannya di penjara karena terpikat kecerdasannya, sebelum akhirnya melaksanakan perintah khalifah untuk menghukum matinya.</p>"
+ },
+ "'Utsman bin Khalid ath-Thawil": {
+  "ar": "عثمان بن خالد الطويل",
+  "w": "abad ke-2 H",
+  "ket": "<p>'Utsman bin Khalid ath-Thawil, salah seorang murid utama Washil bin 'Atha' yang diutus menyebarkan ajaran Mu'tazilah ke Armenia. Ia menjadi mata rantai penting karena darinyalah Abul Hudzail al-'Allaf mengambil ilmu kalam Mu'tazilah di Bashrah.</p>"
+ },
+ "Waki' bin al-Jarrah": {
+  "ar": "وكيع بن الجراح الرؤاسي",
+  "w": "w. 197 H",
+  "ket": "<p>Abu Sufyan Waki' bin al-Jarrah al-Kufi, imam besar ahli hadits di Kufah dan guru Imam asy-Syafi'i serta Ahmad bin Hanbal. Dikenal sangat kuat hafalannya dan zuhud; penyebutannya dalam daftar rijal Syiah oleh sebagian penulis firaq dibantah keras oleh para ahli hadits Ahlussunnah.</p>"
+ },
+ "Washil bin 'Atha'": {
+  "ar": "أبو حذيفة واصل بن عطاء الغزال",
+  "w": "80–131 H",
+  "ket": "<p>Abu Hudzaifah Washil bin 'Atha', lahir di Madinah lalu menetap di Bashrah dan menghadiri majelis al-Hasan al-Bashri. Dikenal sebagai perintis Mu'tazilah dengan pendapat <em>al-manzilah bainal manzilatain</em>. Ia cadel pada huruf ra' dan terkenal pandai menyusun khutbah tanpa huruf itu. Dijuluki al-Ghazzal karena sering duduk di pasar pemintal benang.</p>"
+ },
+ "Yahya bin 'Umar al-Kufi": {
+  "ar": "يحيى بن عمر بن يحيى بن الحسين بن زيد",
+  "w": "w. 250 H",
+  "ket": "<p>Cicit Zaid bin 'Ali yang bangkit di Kufah pada tahun 250 H pada masa Khalifah al-Musta'in dan gugur dalam pertempuran melawan pasukan Muhammad bin 'Abdullah bin Thahir. Sebagian pengikut Jarudiyah pada masanya mengingkari kematiannya dan menantikannya kembali.</p>"
+ },
+ "Yahya bin Ashdam": {
+  "ar": "يحيى بن أصدم",
+  "w": "abad ke-2 H",
+  "ket": "<p>Yahya bin Ashdam (dalam sebagian naskah disebut Yahya bin Ashda' atau Ashram), pendiri kelompok kecil Bid'iyah yang dicatat asy-Syahrastani sebagai cabang terakhir Tsa'alibah. Ia memelopori pemastian bahwa pengikut akidahnya pasti masuk surga tanpa ucapan <em>insya Allah</em>, karena menurutnya pengecualian itu menandakan keraguan dalam keyakinan.</p>"
+ },
+ "Yahya bin Khalid al-Barmaki": {
+  "ar": "يحيى بن خالد البرمكي",
+  "w": "w. 190 H",
+  "ket": "<p>Wazir agung dan guru Harun ar-Rasyid dari keluarga Barmakiyah yang memegang kendali besar pemerintahan 'Abbasiyah sebelum jatuh pada 187 H. Sejumlah sumber sejarah dan kitab firaq mengaitkannya bersama as-Sindi bin Syahak dengan pengawasan ketat dan wafatnya Musa al-Kazhim di tahanan Baghdad.</p>"
+ },
+ "Yahya bin Zaid": {
+  "ar": "يحيى بن زيد بن علي بن الحسين",
+  "w": "w. 125 H",
+  "ket": "<p>Putra Zaid bin 'Ali yang melanjutkan perjuangan ayahnya ke Khurasan setelah peristiwa Kufah (122 H). Ia gugur dalam pertempuran melawan pasukan gubernur Khurasan Nashr bin Sayyar di wilayah Juzjan pada tahun 125 H dan dipandang sebagai imam Zaidiyah sesudah ayahnya.</p>"
+ },
+ "Yazid bin Unaisah": {
+  "ar": "يزيد بن أبي أنيسة",
+  "w": "abad ke-2 H",
+  "ket": "<p>Yazid bin Unaisah (atau Ibnu Abi Unaisah), tokoh sempalan ekstrem yang mula-mula hidup di Bashrah lalu pindah ke Persia. Ia mengklaim akan diutus seorang nabi dari bangsa non-Arab yang membawa kitab baru dan menghapus syariat Nabi Muhammad ﷺ — ajaran menyimpang yang ditolak dan dikafirkan secara bulat oleh seluruh ulama Ibadhiyah arus utama.</p>"
+ },
+ "Yunus bin 'Abdurrahman": {
+  "ar": "يونس بن عبد الرحمن القمي",
+  "w": "w. 208 H",
+  "ket": "<p>Faqih dan mutakallim terkemuka Imamiyah Qath'iyah pada masa Musa al-Kazhim dan 'Ali ar-Ridha, maula keluarga Yaqthin. Ia terkenal menentang kaum Waqifah dengan julukan tajam <em>al-kilab al-mamthurah</em>, dan namanya juga dikaitkan oleh kitab firaq klasik dengan sub-aliran Yunusiyah.</p>"
+ },
+ "Yunus bin 'Aun an-Numairi": {
+  "ar": "يونس بن عون النميري (يونس السمري)",
+  "w": "w. abad ke-2 H",
+  "ket": "<p>Yunus bin 'Aun an-Numairi—disebut Yunus as-Samari dalam <em>Maqalat al-Islamiyyin</em>—adalah pendiri cabang Yunusiyah. Ia merumuskan iman sebagai pengenalan kepada Allah, ketundukan tanpa kesombongan, dan kecintaan hati, serta menganggap amal lahiriah bukan bagian dari hakikat iman.</p>"
+ },
+ "Yusuf bin 'Umar ats-Tsaqafi": {
+  "ar": "يوسف بن عمر الثقفي",
+  "w": "w. 127 H",
+  "ket": "<p>Gubernur Irak pada masa Khalifah Hisyam bin 'Abdul Malik yang memerangi dan menumpas kebangkitan Zaid bin 'Ali di Kufah pada tahun 122 H, lalu memerintahkan penyaliban jenazahnya.</p>"
+ },
+ "Zaid bin 'Ali": {
+  "ar": "زيد بن علي بن الحسين بن علي بن أبي طالب",
+  "w": "w. 122 H",
+  "ket": "<p>Zaid bin 'Ali Zainal 'Abidin, cicit 'Ali bin Abi Thalib dan imam yang dinisbahi aliran Zaidiyah. Dikenal alim dalam fikih dan hadits; ia bangkit melawan Bani Umayyah di Kufah pada masa Hisyam bin 'Abdul Malik hingga gugur pada 122 H. Sebagian pengikutnya meninggalkannya karena ia menolak mencela Abu Bakr dan 'Umar.</p>"
+ },
+ "Zaid bin Hushain ath-Tha'i": {
+  "ar": "زيد بن حصين الطائي",
+  "w": "w. 38 H",
+  "ket": "<p>Zaid bin Hushain ath-Tha'i as-Sinbisi, tokoh terkemuka Muhakkimah Ula yang semula mendesak tahkim di Shiffin lalu menolak hasilnya. Di rumahnya di Kufah para pemuka Haruriyah berkumpul dan membaiat 'Abdullah bin Wahb ar-Rasibi sebagai pemimpin. Ia ikut bertempur dan terbunuh dalam Perang Nahrawan tahun 38 H.</p>"
+ },
+ "Ziyad bin 'Abdurrahman": {
+  "ar": "زياد بن عبد الرحمن الشيباني",
+  "w": "abad ke-2 H",
+  "ket": "<p>Abu Khalid Ziyad bin 'Abdurrahman asy-Syaibani, ahli fikih dan pemimpin arus utama Tsa'alibah yang para pengikutnya disebut Ziyadiyah. Ia mewajibkan zakat sepersepuluh penuh (10%) bagi tanaman yang diairi sungai dan kanal, serta berlepas diri dari Syaiban bin Salamah ketika Syaiban membantu Abu Muslim al-Khurasani.</p>"
+ },
+ "Ziyad bin Abihi": {
+  "ar": "زياد بن أبيه (زياد بن أبي سفيان)",
+  "w": "w. 53 H",
+  "ket": "<p>Ziyad bin Abihi, negarawan cakap yang diangkat Khalifah Mu'awiyah bin Abi Sufyan menjadi gubernur Bashrah lalu seluruh Irak. Ia dikenal sangat tegas dalam memadamkan kerusuhan dan pergerakan bersenjata Khawarij di wilayah Irak serta menjaga ketertiban kota-kota garnisun pada awal masa Bani Umayyah.</p>"
+ },
+ "Ziyad bin al-Ashfar": {
+  "ar": "زياد بن الأصفر",
+  "w": "abad ke-1 H",
+  "ket": "<p>Ziyad bin al-Ashfar, tokoh yang disebut asy-Syahrastani dan sejumlah kitab firaq klasik sebagai pendiri cabang Shufriyah Ziyadiyah. Aliran ini mengambil sikap lebih lunak daripada Azariqah: tidak mengafirkan <em>qa'adah</em>, tidak membunuh anak-anak lawan, membolehkan <em>taqiyyah</em> dalam ucapan, serta membedakan dosa besar yang memiliki had dari dosa besar yang tidak berhad.</p>"
+ },
+ "Zurarah bin A'yan": {
+  "ar": "زرارة بن أعين الشيباني الكوفي",
+  "w": "w. 150 H",
+  "ket": "<p>Faqih dan mutakallim terkemuka Syiah Kufah pada masa Muhammad al-Baqir dan Ja'far ash-Shadiq. Ia sempat bingung menentukan imam sesudah wafatnya ash-Shadiq antara 'Abdullah al-Afthah dan Musa al-Kazhim, sementara kitab firaq juga mencatat kelompok Zurariyah yang menisbahkan pendapat tentang sifat Allah kepadanya.</p>"
+ }
 }
