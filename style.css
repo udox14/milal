@@ -217,7 +217,14 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
 .viz{margin:1.4em 0 1.6em;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .viz>figcaption,.viz>.vcap{font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3);margin-top:10px;line-height:1.5}
 .viz>.vt{font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--ink-2);letter-spacing:.02em;margin:0 0 12px}
-.viz svg{display:block;width:100%;height:auto;max-width:540px;margin:0 auto}
+.viz svg{display:block;width:100%;height:auto;max-width:760px;margin:0 auto;cursor:zoom-in}
+.vzwrap{position:relative}
+.vzbtn{display:none;margin:8px 0 0 auto;font-family:var(--f-ui);font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
+dialog.vzdlg{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--surface);color:var(--ink)}
+dialog.vzdlg::backdrop{background:rgba(0,0,0,.5)}
+.vzdlg-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--surface);font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--ink-2)}
+.vzdlg-body{overflow:auto;height:calc(100dvh - 52px);padding:12px}
+.vzdlg-body svg{display:block;width:max(100%,860px);height:auto;margin:0 auto;max-width:1200px}
 .sv-box{fill:var(--surface-2);stroke:var(--line);stroke-width:1.2}
 .sv-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.4}
 .sv-q{fill:color-mix(in srgb,var(--q) 14%,var(--surface));stroke:var(--q);stroke-width:1.4}
@@ -294,7 +301,9 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
   .matan.jalalain p{font-size:calc(1.4rem * var(--scale))}
   .matan.hasyiyah p{font-size:calc(1.32rem * var(--scale))}
   .viz{padding:12px 8px}
-  .sv-t{font-size:15.5px}.sv-s{font-size:13px}.sv-n{font-size:12px}.sv-cn{font-size:13px}.sv-lb{font-size:15px}
+  .vzwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+  .vzwrap svg{min-width:600px}
+  .vzbtn{display:block}
   .mft table,.mft tbody,.mft tr,.mft td{display:block;width:auto!important}
   .mft tr:first-child{display:none}
   .mft tr{border-top:1px solid var(--line);padding:8px 2px}

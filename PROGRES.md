@@ -1,7 +1,7 @@
 # PROGRES Syarah *al-Milal wan-Nihal*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-05 11:50 WIB_
+_Diperbarui build.py, 2026-12-05 12:10 WIB_
 
 - Halaman berterjemah: **238 / 238** · bersyarah: **238**
 - Takhrij riwayat tercatat: 86 · bab.json selesai: B00, B01, B02, B03, B04, B05, B06, B07, B08, B09, B10, B11, B12, B13, B14, B15, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25, B26, B27, B28, B29, B30, B31, B32, B33
@@ -107,3 +107,8 @@ Total **535 tokoh unik** (300 dari Jilid 1 + 161 unik Jilid 2 + 74 unik Jilid 3;
 
 
 
+
+## Perapian SVG & pembaca (2026-12-05)
+
+- **±45 SVG diperbaiki** setelah pemeriksaan visual 274 diagram: teks tumpang-tindih/terpotong, label menabrak garis, timbangan & piramida dibangun ulang, peta ditata ulang. Detektor tumpang-tindih/keluar-viewBox = 0 temuan di 274/274; `cek_mutu.py N --lengkap` 0–33 dan `buku` tetap 0.
+- **Pembaca:** SVG desktop melebar sampai 760px; di ponsel SVG tidak dikecilkan (min 600px, geser ke samping) dan ada tombol **Perbesar** yang membuka diagram di dialog layar penuh. Teks SVG tidak lagi diperbesar lewat CSS ponsel (itu yang bikin teks meluber).

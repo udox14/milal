@@ -75,6 +75,10 @@
     <p class="fnsrc">Catatan.</p>
   </div>
 </dialog>
+<dialog id="vzDlg" class="vzdlg" closedby="any" aria-label="Visual diperbesar">
+  <div class="vzdlg-head"><span id="vzDlgT"></span><form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div>
+  <div class="vzdlg-body" id="vzDlgB"></div>
+</dialog>
 <dialog id="tkDlg" class="fndlg tkdlg" closedby="any" aria-labelledby="tkDlgTitle">
   <div class="fndlg-in">
     <div class="fndlg-head">
@@ -227,6 +231,8 @@ function openFn(num){
 }
 const tkDlg=$('tkDlg');
 function openTk(key){const t=TOKOH[key];if(!t||!tkDlg)return;$('tkDlgTitle').textContent=key;$('tkDlgW').textContent=t.w||'';$('tkDlgAr').textContent=t.ar||'';$('tkDlgK').innerHTML=t.ket||'';tkDlg.showModal();}
+const vzDlg=$('vzDlg');
+function openViz(fig){if(!vzDlg)return;const t=fig.querySelector('.vt');$('vzDlgT').textContent=t?t.textContent:'';const b=$('vzDlgB');b.innerHTML='';const s=fig.querySelector('svg').cloneNode(true);b.appendChild(s);vzDlg.showModal();b.scrollLeft=0;}
 function splitParas(html){
   const m=String(html||'').match(/<p\b[^>]*>[\s\S]*?<\/p>/gi);
   return m||[];
@@ -289,6 +295,7 @@ function render(i,push){
     s.addEventListener('click',()=>openFn(num));
     s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openFn(num);}});
   });
+  view.querySelectorAll('figure.viz').forEach(f=>{const s=f.querySelector(':scope>svg');if(!s)return;const w=document.createElement('div');w.className='vzwrap';s.parentNode.insertBefore(w,s);w.appendChild(s);const btn=document.createElement('button');btn.type='button';btn.className='vzbtn';btn.textContent='Perbesar';btn.addEventListener('click',()=>openViz(f));w.after(btn);s.addEventListener('click',()=>openViz(f));});
   view.querySelectorAll('b.tkh').forEach(b=>{b.setAttribute('role','button');b.setAttribute('tabindex','0');const o=()=>openTk(b.dataset.t);b.addEventListener('click',o);b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();o();}});});
   const pv=UNITS[cur-1],nx=UNITS[cur+1];
   $('prevBtn').disabled=!pv;$('nextBtn').disabled=!nx;$('prevT').textContent=unitName(pv);$('nextT').textContent=unitName(nx);
