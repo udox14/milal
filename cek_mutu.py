@@ -11,7 +11,7 @@
 SETIAP HALAMAN WAJIB LENGKAP (keputusan Udox): matan + terjemah utuh, ringkasan, kosakata, penjelasan mendalam
 dengan minimal satu SVG, peta posisi, tanggapan Ahlussunnah dengan dalil, catatan tahqiq, pelajaran, miskonsepsi.
 Kedalaman TANPA tier: ambang dihitung dari L (panjang matan halaman) dan jenis (jn):
-firqah / tokoh / masalah / munazharah / bayan. Angka di AMBANG (DRAF sampai sampel disetujui Udox).
+firqah / tokoh / masalah / munazharah / bayan. Angka di AMBANG (DIKUNCI v1.0).
 
 Memeriksa:
   1. Isian wajib; terjemah utuh (rasio panjang), pasangan paragraf 1-ke-1
@@ -32,7 +32,7 @@ import alat
 ROOT = pathlib.Path(__file__).resolve().parent
 SY = ROOT / "syarah"
 
-# ------------------------------------------------------------------ AMBANG (DRAF v0.1 — 2026-12-05, dikunci setelah sampel disetujui Udox)
+# ------------------------------------------------------------------ AMBANG (DIKUNCI v1.0 — 2026-12-05)
 AMBANG = {
     #               ex: rasio x L, min, plafon | h4 dasar + L/per | nt .kr min | is min, rasio | ah min, rasio
     "firqah":     dict(ex_r=0.90, ex_min=2400, ex_cap=12000, h4_base=3, h4_per=1800, kr_nt=1, is_min=500, is_r=0.10, ah_min=700, ah_r=0.25),

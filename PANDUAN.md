@@ -1,6 +1,6 @@
 # PANDUAN Syarah *al-Milal wan-Nihal*
 
-> **Status: DRAF v0.1 (2026-12-05).** Dikunci setelah sampel pertama (`syarah/02/bab.json` + `02-002` Washiliyah) disetujui Udox. Sesudah dikunci, panduan ini, `AGENTS.md`, dan `AMBANG` di `cek_mutu.py` hanya diubah atas permintaan Udox.
+> **Status: DIKUNCI v1.0 (2026-12-05)** setelah sampel (`syarah/02/bab.json` + `syarah/02/02-002.json` Washiliyah) disetujui Udox. Sampel itu adalah **acuan emas**: tiru struktur, kedalaman, nada, dan cara memakai kitab pembanding. Panduan ini, `AGENTS.md`, dan `AMBANG` di `cek_mutu.py` hanya diubah atas permintaan Udox.
 
 ## 1. Tujuan
 
@@ -34,6 +34,8 @@ Pembaca sasaran: guru dan siswa MA, santri, dan pembaca umum yang serius. Dikerj
 | `data.json` | kerangka: 34 bab, 238 halaman | jangan (hasil `sumber/parse.py`) |
 | `syarah/buku.json` | pengantar buku + peta seluruh kitab | ya, sekali |
 | `syarah/tokoh.json` | daftar tokoh untuk popup | **ya, bertambah** |
+| `syarah/tokoh-tambahan/BB.json` | tokoh baru per bab saat banyak agen bekerja paralel (format sama dengan tokoh.json) | ya; digabung oleh `gabung_tokoh.py` |
+| `gabung_tokoh.py` | memindahkan isi `tokoh-tambahan/` ke `tokoh.json` (dijalankan satu agen saja, di akhir) | tidak |
 | `syarah/NN/bab.json` | isian halaman pembuka bab | **ya** |
 | `syarah/NN/NN-UUU.json` | isian satu halaman | **ya, ini kerjanya** |
 | `alat.py` | pustaka bersama (tidak dijalankan langsung) | tidak |
@@ -306,7 +308,7 @@ Isi yang diharapkan (pilih yang relevan, minimal 400 huruf):
 - [ ] `git add -A && git commit && git push`
 - [ ] Lapor ke Udox
 
-## 13. Keputusan (DRAF, 2026-12-05)
+## 13. Keputusan (DIKUNCI v1.0, 2026-12-05)
 
 1. Sumber matan: edisi 'Abdul 'Aziz al-Wakil (Mu'assasat al-Halabi, 3 jilid) dari korpus OpenITI (`0548Shahrastani.MilalWaNihal.Shamela0011812-ara1`), dipilih karena berharakat tanda baca dan bersub-judul. Nomor rujukan catatan kaki muhaqqiq dibuang.
 2. Halaman: satu firqah/tokoh/masalah per halaman; yang panjang dipecah di batas alami, yang pendek digabung dengan saudaranya (±2.200 huruf, maks ±3.600) → **238 halaman** dalam **34 bab**.

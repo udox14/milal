@@ -59,6 +59,10 @@ def merge(J, MB, U):
     errors, warns, done_units = [], [], []
     BK = jload(P('syarah', 'buku.json'), errors, 'buku.json') if os.path.exists(P('syarah', 'buku.json')) else {}
     TK = jload(P('syarah', 'tokoh.json'), errors, 'tokoh.json') if os.path.exists(P('syarah', 'tokoh.json')) else {}
+    for g in sorted(glob.glob(P('syarah', 'tokoh-tambahan', '*.json'))):
+        X = jload(g, errors, 'tokoh-tambahan/' + os.path.basename(g)) or {}
+        for k, v in X.items():
+            if TK is not None: TK.setdefault(k, v)
     for d in sorted(glob.glob(P('syarah', '[0-9][0-9]'))):
         kn = int(os.path.basename(d))
         if kn >= len(MB): errors.append('syarah/%s: bab tidak ada' % os.path.basename(d)); continue

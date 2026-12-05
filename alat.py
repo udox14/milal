@@ -179,8 +179,18 @@ def banding_bab(kn):
 
 # ------------------------------------------------------------------ tokoh
 def tokoh():
+    """syarah/tokoh.json + syarah/tokoh-tambahan/*.json (berkas tambahan per bab, dipakai saat banyak agen bekerja paralel;
+    digabung ke tokoh.json dengan `python3 gabung_tokoh.py`). Kunci yang sudah ada di tokoh.json tidak ditimpa."""
+    import glob
     f = P('syarah', 'tokoh.json')
-    return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    T = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    for g in sorted(glob.glob(P('syarah', 'tokoh-tambahan', '*.json'))):
+        try:
+            for k, v in json.load(open(g, encoding='utf-8')).items():
+                T.setdefault(k, v)
+        except Exception:
+            pass
+    return T
 
 # ------------------------------------------------------------------ penanda catatan tahqiq yang diperketat
 # Catatan tahqiq (kr) wajib di SETIAP halaman. Bila matan memuat kata kunci di bawah, kr harus lebih panjang dan

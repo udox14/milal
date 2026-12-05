@@ -2,7 +2,7 @@
 
 Matan asy-Syahrastani (ed. al-Wakil) dengan terjemah utuh dan penjelasan per firqah/tokoh: peta posisi, tanggapan Ahlussunnah, catatan tahqiq, dan pembanding Maqalat al-Islamiyyin, al-Farq bayna al-Firaq, serta al-Fishal. Untuk pembaca Maktabah/Kitabuna.
 
-Mulai di sini: **`AGENTS.md` → `PANDUAN.md` → `PROGRES.md`**.
+Mulai di sini: **`AGENTS.md` → `PANDUAN.md` → `PROGRES.md`**. Eksekusi per jilid dengan banyak agen: **`PROMPT-JILID.md`**.
 
 ```
 python3 ambil.py --daftar          # peta seluruh kitab (34 bab)

@@ -38,5 +38,5 @@ Aturan ini melengkapi `PANDUAN.md` dan `PROGRES.md` (ketiganya wajib dibaca di a
 - Ejaan: **Al-Qur'an**, **taubat**, nama firqah sesuai daftar istilah baku di `PROGRES.md`. Transliterasi gaya seri (PANDUAN §8).
 - Kosakata `mf`: persis `<table><tr><th>Lafaz</th><th>Arti</th><th>Keterangan</th></tr>…`, **tanpa** `<thead>`/`<tbody>`; `mfn` = jumlah baris data.
 - Peta posisi `pp`: header persis PANDUAN §6.
-- Tokoh: `<b class="tkh" data-t="Kunci">` dan kunci wajib ada di `syarah/tokoh.json`.
+- Tokoh: `<b class="tkh" data-t="Kunci">` dan kunci wajib ada di `syarah/tokoh.json` (atau, saat kerja paralel, di berkas `syarah/tokoh-tambahan/NN-PAKET.json` milik agen itu; digabung dengan `gabung_tokoh.py`).
 - Larangan: `<a href="#…">`; mengubah atau menghapus penanda ayat/sub-judul di `mt`; mengubah `data.json` dengan tangan.
