@@ -1,4 +1,4 @@
-Total: 34 bab, 238 halaman, 645920 huruf matan (rata-rata 2713/halaman)
+Total: 34 bab, 238 halaman, 645909 huruf matan (rata-rata 2713/halaman)
 FN-SPASI dibuang: …ة يهدون بالحق وبه يعدلون}⟨4⟩ وأخبر الن…
 FN-SPASI dibuang: …: {أنظرني إلى يوم يبعثون}⟨3⟩، {قال فإن…
 FN-SPASI dibuang: …ن، إلى يوم الوقت المعلوم}⟨4⟩. وما الحك…
@@ -233,20 +233,20 @@ B04 Shifatiyah                                            11 hlm   3 judul  L  2
 B05 Khawarij                                               9 hlm  17 judul  L  1637– 3799  hlm cetak 1/114
 B06 Murji'ah                                               3 hlm   6 judul  L  1391– 3160  hlm cetak 1/139
 B07 Syiah                                                 24 hlm  31 judul  L  1512– 4400  hlm cetak 1/146
-B08 Ahlul Furu': Ijtihad dan Para Mujtahid                 4 hlm   5 judul  L  2143– 4211  hlm cetak 2/3
+B08 Ahlul Furu': Ijtihad dan Para Mujtahid                 4 hlm   5 judul  L  2144– 4192  hlm cetak 2/3
 B09 Pengantar Ahlul Kitab                                  1 hlm   0 judul  L  3166– 3166  hlm cetak 2/13
-B10 Yahudi                                                 5 hlm   4 judul  L  2056– 2959  hlm cetak 2/15
+B10 Yahudi                                                 5 hlm   4 judul  L  2056– 2960  hlm cetak 2/15
 B11 Nasrani                                                4 hlm   3 judul  L  2223– 3192  hlm cetak 2/25
 B12 Pengantar Pemilik Syubhat Kitab                        2 hlm   0 judul  L  2058– 2624  hlm cetak 2/34
-B13 Majusi                                                 5 hlm   4 judul  L  1644– 4233  hlm cetak 2/38
-B14 Tsanawiyah (Kaum Dualis)                               6 hlm   6 judul  L  1111– 3156  hlm cetak 2/49
-B15 Pengantar Ahlul Ahwa' dan Shabi'ah                     1 hlm   1 judul  L  2920– 2920  hlm cetak 2/61
-B16 Ashhabur Ruhaniyyat dan Munazharah dengan Hunafa      21 hlm   3 judul  L  2181– 3384  hlm cetak 2/64
-B17 Ashhabul Hayakil dan Ashhabul Asykhash                 3 hlm   3 judul  L  1257– 3860  hlm cetak 2/107
-B18 Harnaniyah                                             2 hlm   3 judul  L  1222– 2172  hlm cetak 2/112
-B19 Pengantar Para Filsuf                                  1 hlm   0 judul  L  3483– 3483  hlm cetak 2/116
+B13 Majusi                                                 5 hlm   4 judul  L  1644– 4231  hlm cetak 2/38
+B14 Tsanawiyah (Kaum Dualis)                               6 hlm   6 judul  L  1113– 3156  hlm cetak 2/49
+B15 Pengantar Ahlul Ahwa' dan Shabi'ah                     1 hlm   1 judul  L  2919– 2919  hlm cetak 2/61
+B16 Ashhabur Ruhaniyyat dan Munazharah dengan Hunafa      21 hlm   3 judul  L  2181– 3383  hlm cetak 2/64
+B17 Ashhabul Hayakil dan Ashhabul Asykhash                 3 hlm   3 judul  L  1261– 3862  hlm cetak 2/107
+B18 Harnaniyah                                             2 hlm   3 judul  L  1220– 2172  hlm cetak 2/112
+B19 Pengantar Para Filsuf                                  1 hlm   0 judul  L  3486– 3486  hlm cetak 2/116
 B20 Tujuh Hakim Pilar Hikmah                              18 hlm   8 judul  L  1656– 3521  hlm cetak 2/119
-B21 Hukama Ushul dan Para Penyair-Hakim                   11 hlm  14 judul  L  1114– 3976  hlm cetak 2/153
+B21 Hukama Ushul dan Para Penyair-Hakim                   11 hlm  14 judul  L  1114– 3979  hlm cetak 2/153
 B22 Filsuf Yunani Belakangan: Aristoteles dan Penerusnya  18 hlm  24 judul  L  1416– 4098  hlm cetak 2/178
 B23 Filsuf Islam: Ibnu Sina tentang Mantiq                 7 hlm   1 judul  L  1956– 3876  hlm cetak 3/3
 B24 Ibnu Sina tentang Ilahiyat                            14 hlm  10 judul  L  1597– 4732  hlm cetak 3/17
@@ -259,4 +259,4 @@ B30 Ashhabur Ruhaniyyat India                              2 hlm   4 judul  L  1
 B31 Penyembah Bintang                                      1 hlm   2 judul  L  1394– 1394  hlm cetak 3/103
 B32 Penyembah Berhala India                                2 hlm   5 judul  L  1521– 2130  hlm cetak 3/104
 B33 Para Hakim India                                       2 hlm   2 judul  L  1730– 2510  hlm cetak 3/107
-BERGESER (sudah disyarah): 01-002, 02-001, 02-009, 02-013, 02-014, 07-016, 07-018, 07-019
+BERGESER (sudah disyarah): 08-003
