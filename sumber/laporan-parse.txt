@@ -1,4 +1,4 @@
-Total: 34 bab, 238 halaman, 645909 huruf matan (rata-rata 2713/halaman)
+Total: 34 bab, 238 halaman, 645950 huruf matan (rata-rata 2714/halaman)
 FN-SPASI dibuang: …ة يهدون بالحق وبه يعدلون}⟨4⟩ وأخبر الن…
 FN-SPASI dibuang: …: {أنظرني إلى يوم يبعثون}⟨3⟩، {قال فإن…
 FN-SPASI dibuang: …ن، إلى يوم الوقت المعلوم}⟨4⟩. وما الحك…
@@ -242,7 +242,7 @@ B13 Majusi                                                 5 hlm   4 judul  L  1
 B14 Tsanawiyah (Kaum Dualis)                               6 hlm   6 judul  L  1113– 3156  hlm cetak 2/49
 B15 Pengantar Ahlul Ahwa' dan Shabi'ah                     1 hlm   1 judul  L  2919– 2919  hlm cetak 2/61
 B16 Ashhabur Ruhaniyyat dan Munazharah dengan Hunafa      21 hlm   3 judul  L  2181– 3383  hlm cetak 2/64
-B17 Ashhabul Hayakil dan Ashhabul Asykhash                 3 hlm   3 judul  L  1261– 3862  hlm cetak 2/107
+B17 Ashhabul Hayakil dan Ashhabul Asykhash                 3 hlm   3 judul  L  1261– 3903  hlm cetak 2/107
 B18 Harnaniyah                                             2 hlm   3 judul  L  1220– 2172  hlm cetak 2/112
 B19 Pengantar Para Filsuf                                  1 hlm   0 judul  L  3486– 3486  hlm cetak 2/116
 B20 Tujuh Hakim Pilar Hikmah                              18 hlm   8 judul  L  1656– 3521  hlm cetak 2/119
@@ -259,4 +259,3 @@ B30 Ashhabur Ruhaniyyat India                              2 hlm   4 judul  L  1
 B31 Penyembah Bintang                                      1 hlm   2 judul  L  1394– 1394  hlm cetak 3/103
 B32 Penyembah Berhala India                                2 hlm   5 judul  L  1521– 2130  hlm cetak 3/104
 B33 Para Hakim India                                       2 hlm   2 judul  L  1730– 2510  hlm cetak 3/107
-BERGESER (sudah disyarah): 08-003
