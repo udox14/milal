@@ -321,3 +321,13 @@ Isi yang diharapkan (pilih yang relevan, minimal 400 huruf):
 9. SVG kreatif dengan katalog bentuk dan aturan keragaman (§10).
 10. Tema: **Zamrud Tinta + Kunyit** (`--accent:#1C5A52`, `--gold:#A8680F`), terang dan gelap.
 11. 3 jilid HTML mengikuti 3 jilid cetakan al-Wakil (Jilid 1: Bab 0–7; Jilid 2: Bab 8–22; Jilid 3: Bab 23–33).
+
+## 14. Eksekusi satu jilid dengan banyak agen
+
+Cakupan jilid ada di `jilid.json` (Jilid 1 = Bab 0–7 + `buku.json`; Jilid 2 = Bab 8–22; Jilid 3 = Bab 23–33). Yang sudah ada (cek `ambil.py --daftar`) tidak ditulis ulang.
+
+1. **Orkestrator** membaca dokumen ini, `AGENTS.md`, `PROGRES.md`, dan acuan emas (`syarah/02/bab.json`, `syarah/02/02-002.json`), lalu membagi kerja.
+2. **Tahap A**: satu sub-agen per bab menulis `bab.json` (lulus `cek_mutu.py N`). Jilid 1: satu sub-agen menulis `buku.json` (lulus `cek_mutu.py buku`).
+3. **Tahap B**: bahasan dibagi menjadi paket 3–5 bahasan berurutan dalam satu bab, satu sub-agen per paket. Sub-agen membaca dokumen yang sama dan acuan emas, mengikuti §3 untuk tiap bahasan, dan **hanya** menyentuh berkas bahasannya + `syarah/tokoh-tambahan/NN-PAKET.json` (tokoh barunya). Tidak mengedit `tokoh.json`, `PROGRES.md`, `sumber/`, alat, atau dokumen aturan. Melaporkan istilah baku baru, salah ketik sumber, dan hal yang ragu ke orkestrator.
+4. **Tahap C (orkestrator)**: koreksi sumber bila perlu (tanpa `--paksa`) → `python3 gabung_tokoh.py` → `cek_mutu.py N --lengkap` = 0 untuk tiap bab (perbaiki `[SVG ULANG]` dan `[BOILERPLATE]` di perbatasan paket) → `build.py` (tiap file jilid < 10 MB) → **audit acak minimal 5 bahasan** dari paket berbeda dibandingkan acuan emas, tulis ulang yang di bawah standar → perbarui `PROGRES.md`.
+5. **Git**: commit per bab begitu bab itu lulus `--lengkap`, lalu push ke `main`. Bila sub-agen punya workspace sendiri, ia commit hanya berkas paketnya lalu `git pull --rebase && git push`.
